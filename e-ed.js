@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         E-ED Skipper by Real
 // @namespace    http://tampermonkey.net/
-// @version      9.2
+// @version      9.3
 // @description  fixed various problems, new history, remove unused UIs
 // @match        https://e-ed.e-tech.ac.th/*
 // @run-at       document-start
@@ -2440,7 +2440,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     ui.list.innerHTML = "";
 
     const activeLessonId = String(getCurrentLessonIdFromUrl() || "");
-    
+
     const validIds = new Set(histories.map((h) => String(h.quizId)));
     for (const id of [...ui.expandedHistoryIds]) {
       if (!validIds.has(id)) ui.expandedHistoryIds.delete(id);
@@ -3727,6 +3727,15 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     return `${normStr(qPayload.questionText)}|${qPayload.questionImgUrls.join(",")}|${normalizedChoices}`;
   }
 
+  function isPreTestItem(item) {
+    if (!item || item.item_type !== "Q") return false;
+    const typeQuiz = normStr(item.type_quiz);
+    const lessonType = normStr(item.lesson_type);
+    if (typeQuiz === "pre" || lessonType === "pre") return true;
+    if (typeQuiz === "post" || lessonType === "post") return false;
+    return /ก่อนเรียน|pre[\s\-_]?test/i.test(String(item.title || ""));
+  }
+
   function mapLessons(apiData, subjectId) {
     const lessons = [];
     const sections = Array.isArray(apiData)
@@ -3741,6 +3750,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       if (section && Array.isArray(section.child)) {
         section.child.forEach((item) => {
           const isQuiz = item.item_type === "Q";
+          const isPreTest = isPreTestItem(item);
           const targetUrl = isQuiz
             ? "/subject/" + subjectId + "/quiz/" + item.itemid
             : "/subject/" + subjectId + "/topic/" + item.itemid + "/lesson";
@@ -3751,12 +3761,17 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
               ? (Number(item.stu_score || 0) / Number(item.item_score)) * 100
               : 0;
           const bestQuizPct = Math.max(stuPct, calcPct);
+          const passThreshold = Number(
+            item.percent_pass ?? MIN_PASS_SCORE_PERCENT,
+          );
 
           const isViewSuccess =
             String(item.view_success || "").toUpperCase() === "Y";
 
           const isComplete = isQuiz
-            ? bestQuizPct >= MIN_PASS_SCORE_PERCENT
+            ? isPreTest
+              ? isViewSuccess
+              : bestQuizPct >= passThreshold
             : isViewSuccess ||
               item.item_complete === "Y" ||
               Number(item.percent) >= 100;
@@ -3765,10 +3780,13 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
             id: String(item.itemid),
             title: item.title,
             type: item.item_type,
+            typeQuiz: item.type_quiz || "",
             lessonType: item.lesson_type || "",
+            isPreTest,
+            passThreshold,
             studentPercent: bestQuizPct,
             url: targetUrl,
-            viewSuccess: isQuiz ? false : isViewSuccess,
+            viewSuccess: !isQuiz || isPreTest ? isViewSuccess : false,
             canView: true,
             complete: isComplete,
           });
@@ -3806,6 +3824,12 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         .replace(/\s+/g, " ")
         .trim();
 
+      const isQuizKind = kind === "quiz";
+      const isPreTest =
+        isQuizKind &&
+        !/หลังเรียน|post[\s\-_]?test/i.test(title) &&
+        /ก่อนเรียน|pre[\s\-_]?test/i.test(title);
+
       const rowContainer = a.closest("li") || a.parentElement || a;
       const uiComplete = Boolean(
         a.querySelector(
@@ -3821,10 +3845,13 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       uiLessons.push({
         id,
         title,
-        type: kind === "quiz" ? "Q" : "L",
-        lessonType: "",
+        type: isQuizKind ? "Q" : "L",
+        typeQuiz: isPreTest ? "Pre" : "",
+        lessonType: isPreTest ? "Pre" : "",
+        isPreTest,
+        passThreshold: MIN_PASS_SCORE_PERCENT,
         url: urlPath,
-        viewSuccess: kind === "quiz" ? false : uiComplete,
+        viewSuccess: !isQuizKind || isPreTest ? uiComplete : false,
         canView: true,
         complete: uiComplete,
       });
@@ -3843,15 +3870,29 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       const uiMatch = uiMap.get(apiItem.id);
       if (!uiMatch) return apiItem;
       uiMap.delete(apiItem.id);
+
+      const hasExplicitApiType =
+        normStr(apiItem.typeQuiz) !== "" ||
+        normStr(apiItem.lessonType) === "pre" ||
+        normStr(apiItem.lessonType) === "post";
+      const isPreTest = hasExplicitApiType
+        ? Boolean(apiItem.isPreTest)
+        : Boolean(apiItem.isPreTest || uiMatch.isPreTest);
+
       return {
         ...apiItem,
         title: uiMatch.title || apiItem.title,
         url: uiMatch.url || apiItem.url,
+        isPreTest,
+        viewSuccess:
+          apiItem.type !== "Q" || isPreTest
+            ? Boolean(apiItem.viewSuccess || uiMatch.viewSuccess)
+            : false,
         canView: true,
         complete:
-          apiItem.type === "Q"
-            ? Boolean(apiItem.complete)
-            : Boolean(apiItem.complete || uiMatch.complete),
+          apiItem.type !== "Q" || isPreTest
+            ? Boolean(apiItem.complete || uiMatch.complete)
+            : Boolean(apiItem.complete),
       };
     });
 
@@ -3865,7 +3906,9 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   function isLessonAlreadyDoneOrQueued(lesson, tasks = getStoredTasks()) {
     if (!lesson) return true;
     if (lesson.complete) return true;
-    if (lesson.type !== "Q" && lesson.viewSuccess) return true;
+    if ((lesson.type !== "Q" || lesson.isPreTest) && lesson.viewSuccess) {
+      return true;
+    }
     const task = tasks?.[String(lesson.id)];
     if (!task) return false;
     const status = String(task.status || "");
@@ -6522,21 +6565,33 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
       const quizId = getCurrentLessonIdFromUrl() || location.pathname;
       const subjectIdForQuiz = getSubjectId();
+      let isCurrentPreTest = false;
+      let passThreshold = MIN_PASS_SCORE_PERCENT;
+
       if (subjectIdForQuiz && getCurrentLessonIdFromUrl()) {
         const latestLessons = await fetchCourseLessons(subjectIdForQuiz, true);
         const currentQuiz = latestLessons.find(
           (l) => l.id === String(getCurrentLessonIdFromUrl()),
         );
-        if (currentQuiz && isLessonAlreadyDoneOrQueued(currentQuiz)) {
-          setAutoBtnText("Auto: Quiz already finished! Skipping...");
-          await new Promise((r) => setTimeout(r, 250));
-          isTaskRunning = false;
-          await goToNextLesson(getCurrentLessonIdFromUrl());
-          return;
+        if (currentQuiz) {
+          isCurrentPreTest = Boolean(currentQuiz.isPreTest);
+          if (Number(currentQuiz.passThreshold) > 0) {
+            passThreshold = Number(currentQuiz.passThreshold);
+          }
+          if (isLessonAlreadyDoneOrQueued(currentQuiz)) {
+            setAutoBtnText("Auto: Quiz already finished! Skipping...");
+            await new Promise((r) => setTimeout(r, 250));
+            isTaskRunning = false;
+            await goToNextLesson(getCurrentLessonIdFromUrl());
+            return;
+          }
         }
+      } else {
+        isCurrentPreTest = /ก่อนเรียน|pre[\s\-_]?test/i.test(
+          resolveQuizLessonTitle(quizId),
+        );
       }
 
-      const passThreshold = MIN_PASS_SCORE_PERCENT;
       const quizStartTime = Date.now();
       const attemptIndex = getQuizEscalationAttempts(quizId);
       let memory = getQuizMemory(quizId);
@@ -7018,6 +7073,57 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         subjectCode: resolveCurrentSubjectCode(),
         passThreshold,
       };
+
+      if (isCurrentPreTest) {
+        let preTestDone = Boolean(result && Number.isFinite(result.percent));
+        if (subjectIdForQuiz && getCurrentLessonIdFromUrl()) {
+          const refreshedLessons = await fetchCourseLessons(
+            subjectIdForQuiz,
+            true,
+          );
+          const updatedPreTest = refreshedLessons.find(
+            (l) => l.id === String(getCurrentLessonIdFromUrl()),
+          );
+          if (updatedPreTest?.viewSuccess || updatedPreTest?.complete) {
+            preTestDone = true;
+          }
+        }
+
+        if (preTestDone) {
+          const scoreVal =
+            result && Number.isFinite(result.percent)
+              ? Number(result.percent)
+              : null;
+          upsertLessonHistoryEntry(
+            quizId,
+            { ...lessonHistoryMeta, passed: true },
+            {
+              attemptNum,
+              isRetry: isEliminationMode,
+              timestamp: Date.now(),
+              score: scoreVal,
+              rawScore: result?.score ?? null,
+              rawTotal: result?.total ?? null,
+              passThreshold,
+              qNumber: targetQObj ? targetQObj.qNumber : null,
+              questionText: targetQObj ? targetQObj.questionText : "",
+              choiceIndex: pickedIdx >= 0 ? pickedIdx + 1 : null,
+              choiceText: pickedChoiceText,
+              outcome: "Pre-test Done ✓ (view_success)",
+              state: "done",
+              model: activeModelProfile.textLabel,
+            },
+          );
+          clearQuizProgressState(quizId);
+          setAutoBtnText(
+            "Auto: Pre-test submitted (view_success)! Advancing...",
+          );
+          await new Promise((r) => setTimeout(r, 400));
+          isTaskRunning = false;
+          await goToNextLesson(getCurrentLessonIdFromUrl());
+          return;
+        }
+      }
 
       if (result && result.passed === true && Number.isFinite(result.percent)) {
         const passScore = Number(result.percent);
