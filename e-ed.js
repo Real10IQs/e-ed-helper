@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         E-ED Skipper by Real
 // @namespace    http://tampermonkey.net/
-// @version      9.1
-// @description  Multi-course auto-completion, pinned Local AI solver with certainty-guided per-question elimination, and realistic pacing timer.
+// @version      9.2
+// @description  fixed various problems, new history, remove unused UIs
 // @match        https://e-ed.e-tech.ac.th/*
 // @run-at       document-start
 // @require      https://cdn.jsdelivr.net/npm/mathjs@13.2.0/lib/browser/math.min.js
@@ -79,7 +79,10 @@
       ? String(GM_info.script.version)
       : "...");
 
-  if (!pageWindow.__EED_REMOTE_VERSION__ && typeof GM_xmlhttpRequest === "function") {
+  if (
+    !pageWindow.__EED_REMOTE_VERSION__ &&
+    typeof GM_xmlhttpRequest === "function"
+  ) {
     GM_xmlhttpRequest({
       method: "GET",
       url: "https://api.github.com/repos/Real10IQs/e-ed-helper/releases/latest",
@@ -107,9 +110,12 @@
   const AUTO_RUN_KEY = "EED_AUTO_RUN_ACTIVE";
   const TASKS_KEY = "EED_BACKGROUND_TASKS";
   const SUBJECTS_KEY = "EED_SUBJECT_LIST";
+  const SUBJECT_TAGS_KEY = "EED_SUBJECT_TAGS";
   const SUBJECT_ATTEMPTS_KEY = "EED_SUBJECT_ATTEMPTS";
   const QUIZ_ESCALATION_KEY = "EED_QUIZ_ESCALATIONS";
   const QUIZ_MEMORY_KEY = "EED_QUIZ_MEMORY";
+  const QUIZ_HISTORY_KEY = "EED_QUIZ_HISTORY";
+  const MAX_HISTORY_LESSONS = 5;
   const TARGET_SUBJECT_KEY = "EED_TARGET_SUBJECT_ID";
   const DASHBOARD_RELOAD_KEY = "EED_DASHBOARD_SNIFF_RELOAD";
   const WIDGET_POS_KEY = "EED_WIDGET_POS";
@@ -222,16 +228,21 @@
   let sniffedHeartbeatPayload = null;
   let lastSniffedQuizResult = null;
   let lastModalScoreSnapshot = "";
+  let lastBrokenYouTubeError = null;
   let courseLessons = [];
   let lessonsLoaded = false;
   let lessonsPromise = null;
   let dashboardApiUrl = null;
+  const subjectProgressCache = new Map();
 
   let capturedRecId = null;
   let capturedOpenId = null;
   const capturedHeaders = {};
 
-  let syncCountdownSec = 30;
+  const HEARTBEAT_INTERVAL_SEC = 10;
+  const HEARTBEAT_STEP_SEC = 15;
+  let syncCountdownSec = HEARTBEAT_INTERVAL_SEC;
+
   let forceSamplingOnRetry = false;
 
   let activeModelProfile = {
@@ -294,6 +305,115 @@
     return (Number.isFinite(cid) && cid > 0) || Boolean(s.fromUI);
   }
 
+  function getSubjectTagKeys(subjOrId) {
+    const keys = new Set();
+    if (subjOrId && typeof subjOrId === "object") {
+      if (Number(subjOrId.course_id) > 0) {
+        keys.add(`id:${Number(subjOrId.course_id)}`);
+      }
+      if (normStr(subjOrId.code)) {
+        keys.add(`code:${normStr(subjOrId.code)}`);
+      }
+      if (normStr(subjOrId.name_th)) {
+        keys.add(`th:${normStr(subjOrId.name_th)}`);
+      }
+      if (
+        Number.isFinite(Number(subjOrId.uiIndex)) &&
+        Number(subjOrId.uiIndex) >= 0
+      ) {
+        keys.add(`ui:${Number(subjOrId.uiIndex)}`);
+      }
+    } else if (subjOrId !== null && subjOrId !== undefined) {
+      const str = String(subjOrId).trim();
+      if (str) {
+        if (/^\d+$/.test(str)) keys.add(`id:${Number(str)}`);
+        keys.add(`code:${normStr(str)}`);
+        keys.add(str);
+      }
+    }
+    return [...keys];
+  }
+
+  function getSubjectTags() {
+    try {
+      return JSON.parse(sessionStorage.getItem(SUBJECT_TAGS_KEY) || "{}");
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function getSubjectTag(subjOrId) {
+    const tags = getSubjectTags();
+    for (const k of getSubjectTagKeys(subjOrId)) {
+      if (tags[k]) return tags[k];
+    }
+    return null;
+  }
+
+  function setSubjectTag(subjOrId, status, reason = "") {
+    const tags = getSubjectTags();
+    const entry = {
+      status,
+      reason,
+      updatedAt: Date.now(),
+    };
+    const keys = new Set(getSubjectTagKeys(subjOrId));
+
+    const cid =
+      typeof subjOrId === "object"
+        ? Number(subjOrId.course_id || 0)
+        : Number(subjOrId || 0);
+    if (cid > 0) {
+      if (status === "completed") {
+        subjectProgressCache.set(cid, 100);
+      }
+      const storedSubj = getStoredSubjects().find(
+        (s) => Number(s.course_id) === cid,
+      );
+      if (storedSubj) {
+        for (const k of getSubjectTagKeys(storedSubj)) keys.add(k);
+      }
+    }
+
+    for (const k of keys) {
+      tags[k] = entry;
+    }
+    sessionStorage.setItem(SUBJECT_TAGS_KEY, JSON.stringify(tags));
+
+    if (cid > 0) {
+      const list = getStoredSubjects();
+      const idx = list.findIndex((s) => Number(s.course_id) === cid);
+      if (idx >= 0) {
+        if (status === "completed") list[idx].percent_learn = 100;
+        list[idx].eedTag = status;
+        sessionStorage.setItem(SUBJECTS_KEY, JSON.stringify(list));
+      }
+    }
+
+    applySubjectTagsToDashboardDOM();
+    if (eedUI.panel) renderProgressionWidget();
+  }
+
+  function applySubjectTagsToDashboardDOM() {
+    if (!isDashboardRoute(location.pathname)) return;
+    const subjects = getStoredSubjects();
+    for (const subj of subjects) {
+      const tag = getSubjectTag(subj);
+      if (!tag) continue;
+      const live = findLiveDashboardCardForSubject(subj);
+      if (live && live.cardEl) {
+        live.cardEl.dataset.eedStatus = tag.status;
+        if (tag.status === "broken") {
+          live.cardEl.style.opacity = "0.55";
+          live.cardEl.style.outline = "2px solid #f38ba8";
+        } else if (tag.status === "completed") {
+          live.cardEl.style.opacity = "0.75";
+          live.cardEl.style.outline = "2px solid #a6e3a1";
+        }
+      }
+    }
+  }
+
   function getStoredSubjects() {
     try {
       const list = JSON.parse(sessionStorage.getItem(SUBJECTS_KEY) || "[]");
@@ -305,29 +425,64 @@
 
   function saveStoredSubjects(rawSubjects) {
     if (!Array.isArray(rawSubjects)) return;
+    const existingById = new Map(
+      getStoredSubjects().map((s) => [Number(s.course_id), s]),
+    );
+
     const validSubjects = rawSubjects
       .filter(isValidEnrolledSubject)
-      .map((s) => ({
-        course_type: "subject",
-        course_id: Number(s.course_id || 0),
-        open_id: s.open_id ? String(s.open_id) : "",
-        code: String(s.code || "").trim(),
-        name_th: String(s.name_th || "").trim(),
-        name_en: String(s.name_en || "").trim(),
-        register:
-          typeof s.register === "boolean"
-            ? s.register
-            : String(s.register) === "true",
-        recid: Number(s.recid || 0),
-        percent_pass: Number(s.percent_pass ?? MIN_PASS_SCORE_PERCENT),
-        percent_learn: Number(s.percent_learn ?? 0),
-        percent_score: Number(s.percent_score ?? 0),
-        subject_score_stu: Number(s.subject_score_stu ?? 0),
-        subject_score_total: Number(s.subject_score_total ?? 0),
-        subject_scroe_persen: Number(s.subject_scroe_persen ?? 0),
-        uiIndex: Number.isFinite(Number(s.uiIndex)) ? Number(s.uiIndex) : -1,
-        fromUI: Boolean(s.fromUI),
-      }));
+      .map((s) => {
+        const cid = Number(s.course_id || 0);
+        const existing = existingById.get(cid);
+        const tag = getSubjectTag(s);
+        const cachedLearn = cid > 0 ? subjectProgressCache.get(cid) : undefined;
+        const incomingLearn = Number(s.percent_learn ?? 0);
+        const learnPct =
+          tag?.status === "completed"
+            ? 100
+            : cachedLearn !== undefined
+              ? cachedLearn
+              : incomingLearn > 0
+                ? incomingLearn
+                : Number(existing?.percent_learn ?? 0);
+
+        return {
+          course_type: "subject",
+          course_id: cid,
+          open_id: s.open_id ? String(s.open_id) : existing?.open_id || "",
+          code: String(s.code || existing?.code || "").trim(),
+          name_th: String(s.name_th || existing?.name_th || "").trim(),
+          name_en: String(s.name_en || existing?.name_en || "").trim(),
+          register:
+            typeof s.register === "boolean"
+              ? s.register
+              : String(s.register) === "true",
+          recid: Number(s.recid || existing?.recid || 0),
+          percent_pass: Number(
+            s.percent_pass ?? existing?.percent_pass ?? MIN_PASS_SCORE_PERCENT,
+          ),
+          percent_learn: learnPct,
+          percent_score: Number(
+            s.percent_score ?? existing?.percent_score ?? 0,
+          ),
+          subject_score_stu: Number(
+            s.subject_score_stu ?? existing?.subject_score_stu ?? 0,
+          ),
+          subject_score_total: Number(
+            s.subject_score_total ?? existing?.subject_score_total ?? 0,
+          ),
+          subject_scroe_persen: Number(
+            s.subject_scroe_persen ?? existing?.subject_scroe_persen ?? 0,
+          ),
+          uiIndex: Number.isFinite(Number(s.uiIndex))
+            ? Number(s.uiIndex)
+            : Number.isFinite(Number(existing?.uiIndex))
+              ? Number(existing.uiIndex)
+              : -1,
+          fromUI: Boolean(s.fromUI || existing?.fromUI),
+          eedTag: tag?.status || s.eedTag || existing?.eedTag || "",
+        };
+      });
 
     if (validSubjects.length > 0) {
       sessionStorage.setItem(SUBJECTS_KEY, JSON.stringify(validSubjects));
@@ -371,13 +526,6 @@
         btnText,
       );
 
-      const bodyText = (
-        cardEl.querySelector(".card-body")?.textContent || ""
-      ).trim();
-      const uiComplete =
-        /100\s*%|ผ่านแล้ว|completed/i.test(bodyText) &&
-        !cardEl.querySelector("button.btn-register.btn-light");
-
       uiCards.push({
         uiIndex: idx,
         code,
@@ -385,7 +533,6 @@
         name_en: nameEn,
         register: isRegistered,
         btnText,
-        uiComplete,
         cardEl,
         btnEl,
       });
@@ -428,9 +575,12 @@
       const apiMatch = matchIdx >= 0 ? validApi[matchIdx] : null;
       if (matchIdx >= 0) usedApiIndices.add(matchIdx);
 
-      return {
+      const cid = Number(apiMatch?.course_id || 0);
+      const cachedLearn = cid > 0 ? subjectProgressCache.get(cid) : undefined;
+
+      const mergedObj = {
         course_type: "subject",
-        course_id: Number(apiMatch?.course_id || 0),
+        course_id: cid,
         open_id: apiMatch?.open_id || "",
         code: ui.code || apiMatch?.code || "",
         name_th: ui.name_th || apiMatch?.name_th || "",
@@ -438,9 +588,10 @@
         register: ui.register,
         recid: Number(apiMatch?.recid || 0),
         percent_pass: Number(apiMatch?.percent_pass ?? MIN_PASS_SCORE_PERCENT),
-        percent_learn: ui.uiComplete
-          ? 100
-          : Number(apiMatch?.percent_learn ?? 0),
+        percent_learn:
+          cachedLearn !== undefined
+            ? cachedLearn
+            : Number(apiMatch?.percent_learn ?? 0),
         percent_score: Number(apiMatch?.percent_score ?? 0),
         subject_score_stu: Number(apiMatch?.subject_score_stu ?? 0),
         subject_score_total: Number(apiMatch?.subject_score_total ?? 0),
@@ -450,9 +601,19 @@
         _uiCardEl: ui.cardEl,
         _uiBtnEl: ui.btnEl,
       };
+
+      const tag = getSubjectTag(mergedObj);
+      if (tag?.status === "completed") {
+        mergedObj.percent_learn = 100;
+      } else if (mergedObj.percent_learn >= MIN_PASS_VIEW_PERCENT) {
+        setSubjectTag(mergedObj, "completed", "100% progress");
+      }
+
+      return mergedObj;
     });
 
     saveStoredSubjects(reconciled);
+    applySubjectTagsToDashboardDOM();
     return reconciled;
   }
 
@@ -494,28 +655,33 @@
     return Math.max(pScore, pTypoScore, Math.round(calcScore));
   }
 
-  function getCurrentPassThreshold() {
-    const subjectId = getSubjectId();
-    if (subjectId) {
-      const subj = getStoredSubjects().find(
-        (s) => Number(s.course_id) === Number(subjectId),
-      );
-      if (subj && Number(subj.percent_pass) > 0) {
-        return Math.max(MIN_PASS_SCORE_PERCENT, Number(subj.percent_pass));
-      }
-    }
-    return MIN_PASS_SCORE_PERCENT;
-  }
-
   function isSubjectComplete(subj) {
     if (!subj || !isValidEnrolledSubject(subj)) return true;
-    const requiredScore = Math.max(
-      MIN_PASS_SCORE_PERCENT,
-      Number(subj.percent_pass || MIN_PASS_SCORE_PERCENT),
+    const tag = getSubjectTag(subj);
+    if (tag?.status === "completed") return true;
+    const cid = Number(subj.course_id || 0);
+    const cachedLearn = cid > 0 ? subjectProgressCache.get(cid) : undefined;
+    const viewPct =
+      cachedLearn !== undefined ? cachedLearn : Number(subj.percent_learn || 0);
+    return viewPct >= MIN_PASS_VIEW_PERCENT;
+  }
+
+  function isSubjectBroken(subj) {
+    if (!subj) return false;
+    return getSubjectTag(subj)?.status === "broken";
+  }
+
+  function hasActiveTasksForSubject(subjectId, tasks = getStoredTasks()) {
+    const cid = Number(subjectId || 0);
+    if (!cid) return false;
+    return Object.values(tasks).some(
+      (t) =>
+        t &&
+        Number(t.subjectId) === cid &&
+        Number(t.percent) < 100 &&
+        t.status !== "Completed" &&
+        !String(t.status || "").includes("Unfinishable"),
     );
-    const viewPct = Number(subj.percent_learn || 0);
-    const scorePct = getSubjectScorePercent(subj);
-    return viewPct >= MIN_PASS_VIEW_PERCENT && scorePct >= requiredScore;
   }
 
   function getSubjectAttemptKey(subj) {
@@ -556,21 +722,140 @@
 
   function resetSubjectAttempts() {
     sessionStorage.removeItem(SUBJECT_ATTEMPTS_KEY);
+    sessionStorage.removeItem(SUBJECT_TAGS_KEY);
     sessionStorage.removeItem(QUIZ_ESCALATION_KEY);
     sessionStorage.removeItem(QUIZ_MEMORY_KEY);
     sessionStorage.removeItem(TARGET_SUBJECT_KEY);
     sessionStorage.removeItem(DASHBOARD_RELOAD_KEY);
+    subjectProgressCache.clear();
     forceSamplingOnRetry = false;
   }
 
   function getNextIncompleteSubject(subjects = getStoredSubjects()) {
+    const tasks = getStoredTasks();
     for (const s of subjects) {
       if (!isValidEnrolledSubject(s)) continue;
+      if (isSubjectBroken(s)) continue;
       if (isSubjectComplete(s)) continue;
+      if (hasActiveTasksForSubject(s.course_id, tasks)) continue;
       if (getSubjectAttemptCount(s) >= MAX_SUBJECT_PASS_RETRIES) {
         continue;
       }
       return s;
+    }
+    return null;
+  }
+
+  function scrapeSubjectProgressFromDOM() {
+    const exactEl = document.querySelector(
+      "#content > section > div.subject-progress__stats > article:nth-child(1) > div > div > div:nth-child(3) > span.subject-stat-card__value.subject-stat-card__value--accent",
+    );
+    const statEl =
+      exactEl ||
+      document.querySelector(
+        ".subject-progress__stats article:first-child .subject-stat-card__value--accent, .subject-progress__stats .subject-stat-card__value--accent",
+      );
+    if (!statEl) return null;
+    const rawText = (statEl.textContent || "").trim();
+    const match = rawText.match(/(\d+(?:\.\d+)?)\s*%/);
+    if (!match) return null;
+    const val = Math.round(Number(match[1]));
+    return Number.isFinite(val) && val >= 0 && val <= 100 ? val : null;
+  }
+
+  function applyProgressPercentDataToSubject(subjectId, rawData) {
+    if (!subjectId || !rawData || typeof rawData !== "object") return null;
+    const data = Array.isArray(rawData)
+      ? rawData[0]
+      : rawData.data && typeof rawData.data === "object"
+        ? rawData.data
+        : rawData;
+    if (!data || typeof data !== "object") return null;
+
+    const learnPct = Number(
+      data.learn_percent ?? data.percent_learn ?? data.percent ?? -1,
+    );
+    if (!Number.isFinite(learnPct) || learnPct < 0) return null;
+
+    const cid = Number(subjectId);
+    subjectProgressCache.set(cid, learnPct);
+
+    const list = getStoredSubjects();
+    const idx = list.findIndex((s) => Number(s.course_id) === cid);
+    if (idx >= 0) {
+      list[idx].percent_learn = learnPct;
+      if (data.score_percent !== undefined) {
+        list[idx].percent_score = Number(data.score_percent);
+      }
+      if (data.score_student !== undefined) {
+        list[idx].subject_score_stu = Number(data.score_student);
+      }
+      if (data.score_total !== undefined) {
+        list[idx].subject_score_total = Number(data.score_total);
+      }
+      sessionStorage.setItem(SUBJECTS_KEY, JSON.stringify(list));
+    }
+
+    if (learnPct >= MIN_PASS_VIEW_PERCENT) {
+      setSubjectTag(cid, "completed", "100% progress");
+    }
+    return learnPct;
+  }
+
+  async function fetchSubjectProgressPercent(
+    subjectId,
+    recId = null,
+    forceRefresh = false,
+  ) {
+    if (!subjectId) return null;
+    const cid = Number(subjectId);
+    if (!forceRefresh && subjectProgressCache.has(cid)) {
+      return { learn_percent: subjectProgressCache.get(cid) };
+    }
+
+    let tokens = {};
+    try {
+      tokens = getTokens();
+    } catch (_) {
+      return null;
+    }
+
+    const storedSubj = getStoredSubjects().find(
+      (s) => Number(s.course_id) === cid,
+    );
+    const effectiveRecId =
+      recId ||
+      storedSubj?.recid ||
+      capturedRecId ||
+      sniffedHeartbeatPayload?.recid;
+
+    const baseUrl = `https://e-ed.e-tech.ac.th/api/me/progress-percent/${subjectId}`;
+    const urls = effectiveRecId
+      ? [`${baseUrl}?recid=${effectiveRecId}`, baseUrl]
+      : [baseUrl];
+
+    for (const url of urls) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 5000);
+      try {
+        const res = await _origFetch(url, {
+          method: "GET",
+          headers: buildEedApiHeaders(tokens),
+          credentials: "include",
+          signal: controller.signal,
+        });
+        clearTimeout(timer);
+        if (!res.ok) continue;
+        const data = await res.json();
+        const learnPct = applyProgressPercentDataToSubject(subjectId, data);
+        return {
+          ...data,
+          learn_percent:
+            learnPct !== null ? learnPct : Number(data?.learn_percent ?? 0),
+        };
+      } catch (_) {
+        clearTimeout(timer);
+      }
     }
     return null;
   }
@@ -698,21 +983,7 @@
       ),
     ];
 
-    const reqHeaders = {
-      accept: "application/json, text/plain, */*",
-      authorization: `Bearer ${tokens.auth}`,
-      "x-xsrf-token": tokens.xsrf,
-      "x-csrf-token":
-        capturedHeaders["x-csrf-token"] ||
-        document
-          .querySelector('meta[name="csrf-token"]')
-          ?.getAttribute("content") ||
-        "",
-      "app-time": String(Math.floor(Date.now() / 1000)),
-    };
-    if (capturedHeaders["app-no"]) {
-      reqHeaders["app-no"] = capturedHeaders["app-no"];
-    }
+    const reqHeaders = buildEedApiHeaders(tokens);
 
     for (const url of candidateUrls) {
       try {
@@ -735,12 +1006,14 @@
       ? targetPath
       : new URL(targetPath, location.origin).pathname;
 
-    const link = document.querySelector(
-      `a[href$="${cleanTarget}"], a[href*="${cleanTarget}"]`,
-    );
-    if (link) {
-      link.click();
-      return;
+    if (cleanTarget === "/") {
+      const homeLink = document.querySelector(
+        `a[href="/"], a[href="${location.origin}/"]`,
+      );
+      if (homeLink) {
+        homeLink.click();
+        return;
+      }
     }
 
     history.pushState({}, "", cleanTarget);
@@ -800,7 +1073,6 @@
   function captureQuizResultFromPayload(obj, sourceUrl = "") {
     if (!obj || typeof obj !== "object" || Array.isArray(obj)) return;
 
-    // Ignore nested video/learn progress objects (e.g. set_learn_progress.percent = 0)
     if (
       obj.view_time !== undefined ||
       obj.full_time !== undefined ||
@@ -861,7 +1133,7 @@
         obj.pass !== undefined ||
         obj.is_pass !== undefined)
     ) {
-      const passThreshold = getCurrentPassThreshold();
+      const passThreshold = MIN_PASS_SCORE_PERCENT;
       const serverPass =
         typeof obj.pass === "boolean"
           ? obj.pass
@@ -879,6 +1151,21 @@
         timestamp: Date.now(),
       };
     }
+  }
+
+  function handleInterceptedProgressPercent(urlStr, resData = null) {
+    if (!urlStr || !urlStr.includes("/progress-percent/")) return;
+    try {
+      const parsedUrl = new URL(urlStr, location.origin);
+      const urlRecId = Number(parsedUrl.searchParams.get("recid"));
+      if (urlRecId > 1) {
+        capturedRecId = urlRecId;
+      }
+      const match = parsedUrl.pathname.match(/\/progress-percent\/(\d+)/);
+      if (match && resData && typeof resData === "object") {
+        applyProgressPercentDataToSubject(match[1], resData);
+      }
+    } catch (_) {}
   }
 
   function parseObjectForCredentials(obj, sourceUrl = "") {
@@ -973,6 +1260,37 @@
     } catch (_) {}
   }
 
+  window.addEventListener("message", (event) => {
+    try {
+      const origin = String(event.origin || "");
+      if (
+        !origin.includes("youtube.com") &&
+        !origin.includes("youtube-nocookie.com")
+      ) {
+        return;
+      }
+      const data =
+        typeof event.data === "string" ? JSON.parse(event.data) : event.data;
+      if (!data || typeof data !== "object") return;
+
+      if (data.event === "onError") {
+        lastBrokenYouTubeError = {
+          code: Number(data.info ?? -1),
+          timestamp: Date.now(),
+        };
+      } else if (data.event === "infoDelivery" && data.info) {
+        const errCode =
+          data.info.errorCode ?? data.info.videoData?.errorCode ?? null;
+        if (errCode !== null && errCode !== undefined) {
+          lastBrokenYouTubeError = {
+            code: Number(errCode),
+            timestamp: Date.now(),
+          };
+        }
+      }
+    } catch (_) {}
+  });
+
   const _origFetch = pageWindow.fetch.bind(pageWindow);
   pageWindow.fetch = async function (...args) {
     const [resource, config] = args;
@@ -983,6 +1301,7 @@
 
     if (isEedRequest) {
       handleInterceptedCourseItems(urlStr);
+      handleInterceptedProgressPercent(urlStr);
       if (resource instanceof Request && resource.headers) {
         captureHeadersFromConfig(resource.headers);
       }
@@ -1013,6 +1332,7 @@
           const resData = await clone.json();
           parseObjectForCredentials(resData, urlStr);
           handleInterceptedCourseItems(urlStr, resData);
+          handleInterceptedProgressPercent(urlStr, resData);
         } catch (_) {}
       }
     }
@@ -1046,6 +1366,7 @@
   _xhrProto.open = function (method, url) {
     this._eedUrl = url || "";
     handleInterceptedCourseItems(this._eedUrl);
+    handleInterceptedProgressPercent(this._eedUrl);
     return _xhrOpen.apply(this, arguments);
   };
 
@@ -1064,6 +1385,7 @@
         const resData = JSON.parse(this.responseText);
         parseObjectForCredentials(resData, this._eedUrl);
         handleInterceptedCourseItems(this._eedUrl, resData);
+        handleInterceptedProgressPercent(this._eedUrl, resData);
       } catch (_) {}
     });
     return _xhrSend.call(this, body);
@@ -1101,6 +1423,27 @@
     throw new Error(
       "No token yet. Please manually open a lesson or refresh once to register your session.",
     );
+  }
+
+  function buildEedApiHeaders(tokens, extra = {}) {
+    const headers = {
+      accept: "application/json, text/plain, */*",
+      authorization: `Bearer ${tokens.auth || ""}`,
+      "x-xsrf-token": tokens.xsrf || "",
+      "x-csrf-token":
+        capturedHeaders["x-csrf-token"] ||
+        document
+          .querySelector('meta[name="csrf-token"]')
+          ?.getAttribute("content") ||
+        "",
+      "app-time": String(Math.floor(Date.now() / 1000)),
+      ...extra,
+    };
+    const appNo =
+      capturedHeaders["app-no"] ||
+      document.querySelector('meta[name="app-no"]')?.getAttribute("content");
+    if (appNo) headers["app-no"] = appNo;
+    return headers;
   }
 
   function getOpenIdFromToken(token) {
@@ -1144,26 +1487,9 @@
       retryCount++;
 
       try {
-        const reqHeaders = {
-          accept: "application/json, text/plain, */*",
+        const reqHeaders = buildEedApiHeaders(tokens, {
           "content-type": "application/json",
-          authorization: `Bearer ${tokens.auth || ""}`,
-          "x-xsrf-token": tokens.xsrf || "",
-          "x-csrf-token":
-            capturedHeaders["x-csrf-token"] ||
-            document
-              .querySelector('meta[name="csrf-token"]')
-              ?.getAttribute("content") ||
-            "",
-          "app-time": String(Math.floor(Date.now() / 1000)),
-        };
-
-        const appNoHeader =
-          capturedHeaders["app-no"] ||
-          document
-            .querySelector('meta[name="app-no"]')
-            ?.getAttribute("content");
-        if (appNoHeader) reqHeaders["app-no"] = appNoHeader;
+        });
 
         const hbRes = await _origFetch(
           "https://e-ed.e-tech.ac.th/api/heartbeat",
@@ -1215,6 +1541,15 @@
 
   function saveStoredTasks(tasks) {
     sessionStorage.setItem(TASKS_KEY, JSON.stringify(tasks));
+  }
+
+  function removeTaskById(id) {
+    const tasks = getStoredTasks();
+    if (tasks && Object.prototype.hasOwnProperty.call(tasks, id)) {
+      delete tasks[id];
+      saveStoredTasks(tasks);
+      renderProgressionWidget();
+    }
   }
 
   function clearAllTasks() {
@@ -1307,15 +1642,21 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .row[data-state="uncached"] { --c: #6c7086; --cb: rgba(108, 112, 134, 0.16); }
 .row[data-selected="true"] { border-color: rgba(166, 227, 161, 0.45); }
 
-.row-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.row-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .name-wrap { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; }
-.name { min-width: 0; text-align: left; font-weight: 600; color: #cdd6f4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.name { min-width: 0; flex: 1; text-align: left; font-weight: 600; color: #cdd6f4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .name:hover { color: #b4befe; }
 .role-tag {
   flex: none; font-size: 10px; font-weight: 600; color: #a6adc8;
   background: #24273a; padding: 1px 6px; border-radius: 5px;
 }
 .pct { flex: none; font-weight: 700; color: var(--c); font-size: 11.5px; }
+.row-del {
+  flex: none; width: 20px; height: 20px; border-radius: 6px;
+  display: grid; place-items: center; font-size: 13px; font-weight: 700; line-height: 1;
+  color: #6c7086; transition: background 0.15s ease, color 0.15s ease;
+}
+.row-del:hover { background: rgba(243, 139, 168, 0.16); color: #f38ba8; }
 .bar { height: 6px; background: #11111b; border-radius: 3px; overflow: hidden; margin: 7px 0 6px; }
 .bar > i { display: block; height: 100%; width: 0; background: var(--c); border-radius: 3px; transition: width 0.3s ease; }
 .row-bot { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
@@ -1327,6 +1668,54 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .hist-detail strong { color: #cdd6f4; font-weight: 600; }
+
+.hist-toolbar {
+  flex: none; background: rgba(49, 50, 68, 0.55); border: 1px solid #313244;
+  border-radius: 10px; padding: 8px 10px; font-size: 11px; color: #bac2de;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.hist-toolbar-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.hist-toolbar-info strong { color: #cdd6f4; font-weight: 700; }
+.hist-toolbar-sub { font-size: 10px; color: #6c7086; }
+.hist-toolbar-actions { display: flex; align-items: center; gap: 5px; flex: none; }
+.act-btn.armed { background: #f38ba8; color: #11111b; }
+
+.hist-lesson {
+  --c: #89b4fa; --cb: rgba(137, 180, 250, 0.14);
+  flex: none; background: #181825; border: 1px solid #313244; border-radius: 10px;
+  box-shadow: inset 3px 0 0 var(--c); overflow: hidden;
+}
+.hist-lesson[data-state="done"] { --c: #a6e3a1; --cb: rgba(166, 227, 161, 0.14); }
+.hist-lesson[data-state="blocked"] { --c: #f38ba8; --cb: rgba(243, 139, 168, 0.14); }
+
+.hist-lesson-head {
+  display: flex; align-items: center; gap: 6px; padding: 8px 9px 8px 11px;
+  cursor: pointer; user-select: none; transition: background 0.15s ease;
+}
+.hist-lesson-head:hover { background: rgba(49, 50, 68, 0.45); }
+.hist-chev { flex: none; width: 12px; font-size: 11px; color: #a6adc8; text-align: center; }
+.hist-lesson-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.hist-lesson-title-row { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.hist-lesson-title {
+  min-width: 0; flex: 1; font-weight: 600; font-size: 12px; color: #cdd6f4;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.hist-lesson-sub { display: flex; align-items: center; gap: 6px; font-size: 10.5px; color: #a6adc8; }
+.hist-status-pill {
+  flex: none; font-size: 10.5px; font-weight: 700; color: var(--c); background: var(--cb);
+  padding: 2px 7px; border-radius: 999px; white-space: nowrap;
+}
+.hist-lesson-body {
+  border-top: 1px solid #24273a; padding: 7px 8px 8px;
+  display: flex; flex-direction: column; gap: 6px; background: rgba(17, 17, 27, 0.35);
+}
+.hist-attempt {
+  --c: #89b4fa; --cb: rgba(137, 180, 250, 0.14);
+  background: #1e1e2e; border: 1px solid #313244; border-radius: 8px;
+  padding: 7px 9px 7px 11px; box-shadow: inset 3px 0 0 var(--c);
+}
+.hist-attempt[data-state="done"] { --c: #a6e3a1; --cb: rgba(166, 227, 161, 0.14); }
+.hist-attempt[data-state="blocked"] { --c: #f38ba8; --cb: rgba(243, 139, 168, 0.14); }
 
 .model-actions { display: flex; align-items: center; gap: 5px; flex: none; }
 .act-btn {
@@ -1433,8 +1822,11 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     auto: null,
     rows: new Map(),
     titles: new Map(),
-    filter: "all",
+    filter: "videos",
     clearTimer: null,
+    expandedHistoryIds: new Set(),
+    histClearArmed: false,
+    histClearTimer: null,
   };
 
   const eedClamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
@@ -1716,12 +2108,9 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       </button>
     </header>
     <div class="tabs" role="tablist">
-      <button class="tab" role="tab" type="button" data-f="all"><span>All</span><b>0</b></button>
-      <button class="tab" role="tab" type="button" data-f="active"><span>Running</span><b>0</b></button>
-      <button class="tab" role="tab" type="button" data-f="done"><span>Done</span><b>0</b></button>
-      <button class="tab" role="tab" type="button" data-f="blocked"><span>Blocked</span><b>0</b></button>
+      <button class="tab" role="tab" type="button" data-f="videos"><span>Videos</span><b>0</b></button>
       <button class="clear" type="button">Clear all</button>
-      <button class="tab tab-history" role="tab" type="button" data-f="history"><span>History</span><b>0</b></button>
+      <button class="tab tab-history" role="tab" type="button" data-f="history"><span>History</span><b>0/${MAX_HISTORY_LESSONS}</b></button>
       <button class="tab tab-models" role="tab" type="button" data-f="models"><span>Models</span><b>0/${AI_CONFIG.modelCatalog.length}</b></button>
     </div>
     <div class="empty" hidden></div>
@@ -1818,7 +2207,11 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     const name = eedEl("button", "name");
     name.type = "button";
     const pct = eedEl("span", "pct");
-    top.append(name, pct);
+    const delBtn = eedEl("button", "row-del", "\u00d7");
+    delBtn.type = "button";
+    delBtn.title = "Clear video from queue";
+    delBtn.setAttribute("aria-label", "Clear video from queue");
+    top.append(name, pct, delBtn);
 
     const bar = eedEl("div", "bar");
     bar.setAttribute("role", "progressbar");
@@ -1834,7 +2227,11 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
     row.append(top, bar, bot);
     name.addEventListener("click", () => eedRevealLesson(id));
-    row._r = { name, pct, bar, fill, chip, time };
+    delBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      removeTaskById(id);
+    });
+    row._r = { name, pct, delBtn, bar, fill, chip, time };
     return row;
   }
 
@@ -1856,17 +2253,109 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     );
   }
 
-  function getActiveLessonHistoryContext() {
-    const currentId = getCurrentLessonIdFromUrl() || location.pathname;
-    const mem = getQuizMemory(currentId);
-    const entries = Array.isArray(mem?.attemptHistory)
-      ? mem.attemptHistory
-      : [];
-    return { currentId, mem, entries };
+  function getStoredLessonHistories() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(QUIZ_HISTORY_KEY) || "[]");
+      if (!Array.isArray(raw)) return [];
+      return raw
+        .filter((item) => item && item.quizId && Array.isArray(item.entries))
+        .slice(0, MAX_HISTORY_LESSONS);
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function saveStoredLessonHistories(list) {
+    try {
+      const trimmed = Array.isArray(list)
+        ? list.slice(0, MAX_HISTORY_LESSONS)
+        : [];
+      localStorage.setItem(QUIZ_HISTORY_KEY, JSON.stringify(trimmed));
+    } catch (_) {}
+  }
+
+  function upsertLessonHistoryEntry(quizId, meta, entry) {
+    if (!quizId || !entry) return;
+    const idStr = String(quizId);
+    const list = getStoredLessonHistories();
+    const existingIdx = list.findIndex((item) => String(item.quizId) === idStr);
+    const scoreNum =
+      entry.score !== null && Number.isFinite(Number(entry.score))
+        ? Number(entry.score)
+        : null;
+
+    if (existingIdx >= 0) {
+      const [existing] = list.splice(existingIdx, 1);
+      if (meta?.lessonTitle && !/^Lesson \d+$/.test(meta.lessonTitle)) {
+        existing.lessonTitle = meta.lessonTitle;
+      }
+      if (meta?.subjectCode) {
+        existing.subjectCode = meta.subjectCode;
+      }
+      if (meta?.passThreshold !== undefined) {
+        existing.passThreshold = Number(meta.passThreshold);
+      }
+      existing.updatedAt = entry.timestamp || Date.now();
+
+      if (entry.attemptNum === 1 && existing.entries.length > 0) {
+        existing.entries = [entry];
+        existing.bestScore = scoreNum !== null ? scoreNum : -1;
+        existing.passed = Boolean(meta?.passed);
+      } else {
+        existing.entries.push(entry);
+        if (scoreNum !== null) {
+          existing.bestScore = Math.max(
+            Number(existing.bestScore ?? -1),
+            scoreNum,
+          );
+        }
+        if (meta?.passed) {
+          existing.passed = true;
+        }
+      }
+      list.unshift(existing);
+    } else {
+      list.unshift({
+        quizId: idStr,
+        lessonTitle: meta?.lessonTitle || `Lesson ${idStr}`,
+        subjectCode: meta?.subjectCode || "",
+        bestScore: scoreNum !== null ? scoreNum : -1,
+        passThreshold: Number(meta?.passThreshold ?? MIN_PASS_SCORE_PERCENT),
+        passed: Boolean(meta?.passed),
+        updatedAt: entry.timestamp || Date.now(),
+        entries: [entry],
+      });
+    }
+
+    if (list.length > MAX_HISTORY_LESSONS) {
+      list.length = MAX_HISTORY_LESSONS;
+    }
+    saveStoredLessonHistories(list);
+    if (eedUI.panel) renderProgressionWidget();
+  }
+
+  function removeLessonHistory(quizId) {
+    const idStr = String(quizId);
+    const next = getStoredLessonHistories().filter(
+      (item) => String(item.quizId) !== idStr,
+    );
+    eedUI.expandedHistoryIds.delete(idStr);
+    saveStoredLessonHistories(next);
+    renderProgressionWidget();
+  }
+
+  function clearAllLessonHistories() {
+    try {
+      localStorage.removeItem(QUIZ_HISTORY_KEY);
+    } catch (_) {}
+    eedUI.expandedHistoryIds.clear();
+    eedUI.histClearArmed = false;
+    clearTimeout(eedUI.histClearTimer);
+    renderProgressionWidget();
   }
 
   function eedBuildHistoryCard(entry) {
-    const row = eedEl("article", "row");
+    const row = eedEl("article", "hist-attempt");
     row.dataset.state = entry.state || "active";
 
     const top = eedEl("div", "row-top");
@@ -1920,7 +2409,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     const time = eedEl(
       "span",
       "time",
-      `${eedFmtClock(entry.timestamp)} • Need ${entry.passThreshold ?? getCurrentPassThreshold()}%`,
+      `${eedFmtClock(entry.timestamp)} • Need ${entry.passThreshold ?? MIN_PASS_SCORE_PERCENT}%`,
     );
     bot.append(chip, time);
 
@@ -1934,14 +2423,14 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       ui.rows.delete(id);
     }
 
-    const { currentId, mem, entries } = getActiveLessonHistoryContext();
-    if (entries.length === 0) {
+    const histories = getStoredLessonHistories();
+    if (histories.length === 0) {
       ui.list.innerHTML = "";
       ui.list.hidden = true;
       ui.empty.hidden = false;
       eedSetText(
         ui.empty,
-        "No retry history recorded for this lesson. History clears automatically once the lesson passes.",
+        `No quiz history yet. Up to ${MAX_HISTORY_LESSONS} most recent lessons are kept automatically.`,
       );
       return;
     }
@@ -1950,30 +2439,158 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     ui.list.hidden = false;
     ui.list.innerHTML = "";
 
-    const passThreshold = getCurrentPassThreshold();
-    const bestScore = Math.max(0, Number(mem?.bestScore ?? 0));
-    const lessonTitle =
-      getLessonTitleFromDOM(currentId) || `Lesson ${currentId}`;
-    const retryCount = Math.max(0, entries.length - 1);
+    const activeLessonId = String(getCurrentLessonIdFromUrl() || "");
+    
+    const validIds = new Set(histories.map((h) => String(h.quizId)));
+    for (const id of [...ui.expandedHistoryIds]) {
+      if (!validIds.has(id)) ui.expandedHistoryIds.delete(id);
+    }
 
-    const banner = eedEl("div", "hw-banner");
-    const bannerTop = eedEl("div", "hw-banner-top");
-    const titleSpan = eedEl("span");
-    titleSpan.innerHTML = `Lesson: <strong>${lessonTitle.replace(/</g, "&lt;")}</strong>`;
-    const countSpan = eedEl(
-      "span",
-      null,
-      `${retryCount} ${retryCount === 1 ? "retry" : "retries"}`,
+    const toolbar = eedEl("div", "hist-toolbar");
+    const infoBox = eedEl("div", "hist-toolbar-info");
+    const mainInfo = eedEl("div");
+    mainInfo.innerHTML = `Saved: <strong>${histories.length} / ${MAX_HISTORY_LESSONS} lessons</strong>`;
+    const subInfo = eedEl(
+      "div",
+      "hist-toolbar-sub",
+      "Oldest lesson auto-clears after 5",
     );
-    bannerTop.append(titleSpan, countSpan);
+    infoBox.append(mainInfo, subInfo);
 
-    const subLine = eedEl("div");
-    subLine.innerHTML = `Best Score: <strong>${bestScore}%</strong> / ${passThreshold}% required • Auto-clears on pass`;
-    banner.append(bannerTop, subLine);
-    ui.list.appendChild(banner);
+    const actions = eedEl("div", "hist-toolbar-actions");
 
-    [...entries].reverse().forEach((entry) => {
-      ui.list.appendChild(eedBuildHistoryCard(entry));
+    if (histories.length > 1) {
+      const allExpanded = histories.every((h) =>
+        ui.expandedHistoryIds.has(String(h.quizId)),
+      );
+      const toggleAllBtn = eedEl(
+        "button",
+        "act-btn dl-model",
+        allExpanded ? "Collapse all" : "Expand all",
+      );
+      toggleAllBtn.type = "button";
+      toggleAllBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (allExpanded) {
+          ui.expandedHistoryIds.clear();
+        } else {
+          histories.forEach((h) => ui.expandedHistoryIds.add(String(h.quizId)));
+        }
+        renderProgressionWidget();
+      });
+      actions.appendChild(toggleAllBtn);
+    }
+
+    const clearHistBtn = eedEl(
+      "button",
+      "act-btn del-model" + (ui.histClearArmed ? " armed" : ""),
+      ui.histClearArmed ? "Confirm?" : "Clear all",
+    );
+    clearHistBtn.type = "button";
+    clearHistBtn.title = "Clear all saved quiz history";
+    clearHistBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (ui.histClearArmed) {
+        clearAllLessonHistories();
+        return;
+      }
+      ui.histClearArmed = true;
+      clearTimeout(ui.histClearTimer);
+      ui.histClearTimer = setTimeout(() => {
+        ui.histClearArmed = false;
+        if (eedUI.panel) renderProgressionWidget();
+      }, 3000);
+      renderProgressionWidget();
+    });
+    actions.appendChild(clearHistBtn);
+
+    toolbar.append(infoBox, actions);
+    ui.list.appendChild(toolbar);
+
+    histories.forEach((lessonHist) => {
+      const idStr = String(lessonHist.quizId);
+      const isExpanded = ui.expandedHistoryIds.has(idStr);
+      const bestScore = Number(lessonHist.bestScore ?? -1);
+      const passThreshold = Number(
+        lessonHist.passThreshold ?? MIN_PASS_SCORE_PERCENT,
+      );
+      const lessonState = lessonHist.passed
+        ? "done"
+        : bestScore >= 0
+          ? "active"
+          : "blocked";
+
+      const card = eedEl("section", "hist-lesson");
+      card.dataset.state = lessonState;
+
+      const head = eedEl("div", "hist-lesson-head");
+      const chev = eedEl("span", "hist-chev", isExpanded ? "▾" : "▸");
+
+      const meta = eedEl("div", "hist-lesson-meta");
+      const titleRow = eedEl("div", "hist-lesson-title-row");
+      const titleEl = eedEl(
+        "span",
+        "hist-lesson-title",
+        lessonHist.lessonTitle,
+      );
+      titleEl.title = lessonHist.lessonTitle;
+      titleRow.appendChild(titleEl);
+
+      if (lessonHist.subjectCode) {
+        titleRow.appendChild(eedEl("span", "role-tag", lessonHist.subjectCode));
+      }
+      if (idStr === activeLessonId) {
+        titleRow.appendChild(eedEl("span", "role-tag", "Current"));
+      }
+
+      const attemptCount = lessonHist.entries.length;
+      const subLine = eedEl(
+        "div",
+        "hist-lesson-sub",
+        `${attemptCount} ${attemptCount === 1 ? "attempt" : "attempts"} • Need ${passThreshold}% • ${eedFmtClock(lessonHist.updatedAt)}`,
+      );
+      meta.append(titleRow, subLine);
+
+      const statusText = lessonHist.passed
+        ? `Passed ${Math.max(0, bestScore)}%`
+        : bestScore >= 0
+          ? `Best ${bestScore}%`
+          : "No score";
+      const statusPill = eedEl("span", "hist-status-pill", statusText);
+
+      const delLessonBtn = eedEl("button", "row-del", "\u00d7");
+      delLessonBtn.type = "button";
+      delLessonBtn.title = "Remove this lesson from history";
+      delLessonBtn.setAttribute(
+        "aria-label",
+        "Remove this lesson from history",
+      );
+      delLessonBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        removeLessonHistory(idStr);
+      });
+
+      head.addEventListener("click", () => {
+        if (ui.expandedHistoryIds.has(idStr)) {
+          ui.expandedHistoryIds.delete(idStr);
+        } else {
+          ui.expandedHistoryIds.add(idStr);
+        }
+        renderProgressionWidget();
+      });
+
+      head.append(chev, meta, statusPill, delLessonBtn);
+      card.appendChild(head);
+
+      if (isExpanded) {
+        const body = eedEl("div", "hist-lesson-body");
+        [...lessonHist.entries].reverse().forEach((entry) => {
+          body.appendChild(eedBuildHistoryCard(entry));
+        });
+        card.appendChild(body);
+      }
+
+      ui.list.appendChild(card);
     });
   }
 
@@ -2214,25 +2831,21 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     );
     ui.sync.hidden = typeof syncCountdownSec === "undefined";
 
-    if (ui.filter === "blocked" && stats.blocked === 0) ui.filter = "all";
     const downloadedCount = AI_CONFIG.modelCatalog.filter(
       (m) => downloadedModelsMap.get(m.repoId)?.isDownloaded,
     ).length;
-    const historyCount = getActiveLessonHistoryContext().entries.length;
+    const historyLessonCount = getStoredLessonHistories().length;
 
     const counts = {
-      all: String(stats.count),
-      active: String(stats.active),
-      done: String(stats.done),
-      blocked: String(stats.blocked),
-      history: String(historyCount),
+      videos: String(stats.count),
+      history: `${historyLessonCount}/${MAX_HISTORY_LESSONS}`,
       models: `${downloadedCount}/${AI_CONFIG.modelCatalog.length}`,
     };
+
     for (const [f, btn] of Object.entries(ui.tabs)) {
       eedSetText(btn.querySelector("b"), counts[f] ?? "0");
       btn.setAttribute("aria-selected", String(ui.filter === f));
     }
-    ui.tabs.blocked.hidden = stats.blocked === 0;
     ui.clearBtn.hidden =
       stats.count === 0 || ui.filter === "models" || ui.filter === "history";
 
@@ -2254,7 +2867,6 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     const entries = ids
       .map((id, i) => ({ id, i, task: tasks[id] || {} }))
       .map((e) => ({ ...e, state: eedTaskState(e.task) }))
-      .filter((e) => ui.filter === "all" || e.state === ui.filter)
       .sort((a, b) => rank[a.state] - rank[b.state] || a.i - b.i);
 
     const keep = new Set(entries.map((e) => e.id));
@@ -2271,9 +2883,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     if (isEmpty) {
       eedSetText(
         ui.empty,
-        stats.count === 0
-          ? "No videos in the queue. Start auto-run and they will show up here."
-          : "No videos in this view.",
+        "No videos in the queue. Start auto-run and they will show up here.",
       );
     }
 
@@ -2479,11 +3089,12 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   }
 
   function showCompletionPopup(customTitle = "All courses completed") {
-    const p = eedEl(
-      "p",
-      null,
-      "All enrolled subjects have reached at least 60% score and 100% view progress.",
-    );
+    const brokenCount = getStoredSubjects().filter(isSubjectBroken).length;
+    const msg =
+      brokenCount > 0
+        ? `All available subjects reached 100% progress (${brokenCount} broken subject(s) were tagged and skipped).`
+        : "All enrolled subjects have reached 100% progress.";
+    const p = eedEl("p", null, msg);
     eedShowModal({
       tone: "ok",
       icon: "\u2713",
@@ -2495,9 +3106,6 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   // #endregion
 
   // #region Background Heartbeat Pulse Loop
-  const HEARTBEAT_INTERVAL_SEC = 10;
-  const HEARTBEAT_STEP_SEC = 15;
-
   function startGlobalBackgroundPulseLoop() {
     setInterval(() => {
       const tasks = getStoredTasks();
@@ -2667,9 +3275,32 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
                   }),
                 },
               ).catch(() => {});
+
+              if (task.subjectId) {
+                const stillActiveInSubj = Object.values(tasks).some(
+                  (t) =>
+                    t &&
+                    String(t.id) !== String(id) &&
+                    Number(t.subjectId) === Number(task.subjectId) &&
+                    Number(t.percent) < 100 &&
+                    t.status !== "Completed" &&
+                    !String(t.status || "").includes("Unfinishable"),
+                );
+                if (!stillActiveInSubj) {
+                  subjectProgressCache.delete(Number(task.subjectId));
+                  await fetchSubjectProgressPercent(
+                    task.subjectId,
+                    task.recid,
+                    true,
+                  );
+                }
+              }
             }
           } else if (hbData && hbData.success === false) {
             task.status = "Unfinishable Error";
+            if (task.subjectId) {
+              setSubjectTag(task.subjectId, "broken", "Heartbeat rejected");
+            }
           }
         } catch (_) {
           task.status = "Error";
@@ -3098,21 +3729,48 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
   function mapLessons(apiData, subjectId) {
     const lessons = [];
-    if (!Array.isArray(apiData)) return lessons;
+    const sections = Array.isArray(apiData)
+      ? apiData
+      : Array.isArray(apiData?.data)
+        ? apiData.data
+        : Array.isArray(apiData?.items)
+          ? apiData.items
+          : [];
 
-    apiData.forEach((section) => {
+    sections.forEach((section) => {
       if (section && Array.isArray(section.child)) {
         section.child.forEach((item) => {
-          let targetUrl =
-            item.item_type === "Q"
-              ? "/subject/" + subjectId + "/quiz/" + item.itemid
-              : "/subject/" + subjectId + "/topic/" + item.itemid + "/lesson";
+          const isQuiz = item.item_type === "Q";
+          const targetUrl = isQuiz
+            ? "/subject/" + subjectId + "/quiz/" + item.itemid
+            : "/subject/" + subjectId + "/topic/" + item.itemid + "/lesson";
+
+          const stuPct = Number(item.student_percent ?? 0);
+          const calcPct =
+            Number(item.item_score) > 0
+              ? (Number(item.stu_score || 0) / Number(item.item_score)) * 100
+              : 0;
+          const bestQuizPct = Math.max(stuPct, calcPct);
+
+          const isViewSuccess =
+            String(item.view_success || "").toUpperCase() === "Y";
+
+          const isComplete = isQuiz
+            ? bestQuizPct >= MIN_PASS_SCORE_PERCENT
+            : isViewSuccess ||
+              item.item_complete === "Y" ||
+              Number(item.percent) >= 100;
+
           lessons.push({
             id: String(item.itemid),
             title: item.title,
             type: item.item_type,
+            lessonType: item.lesson_type || "",
+            studentPercent: bestQuizPct,
             url: targetUrl,
-            complete: item.item_complete === "Y" || Number(item.percent) >= 100,
+            viewSuccess: isQuiz ? false : isViewSuccess,
+            canView: true,
+            complete: isComplete,
           });
         });
       }
@@ -3148,21 +3806,26 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         .replace(/\s+/g, " ")
         .trim();
 
-      const rowContainer = a.closest("li, .sidebar-item, .menu-sub") || a;
+      const rowContainer = a.closest("li") || a.parentElement || a;
       const uiComplete = Boolean(
         a.querySelector(
           ".fa-check, .fa-circle-check, .text-success, [data-complete='true']",
         ) ||
+        a.classList.contains("text-success") ||
+        a.classList.contains("completed") ||
+        a.classList.contains("done") ||
         rowContainer.classList.contains("completed") ||
-        rowContainer.classList.contains("done") ||
-        /100\s*%/.test(rowContainer.textContent || ""),
+        rowContainer.classList.contains("done"),
       );
 
       uiLessons.push({
         id,
         title,
         type: kind === "quiz" ? "Q" : "L",
+        lessonType: "",
         url: urlPath,
+        viewSuccess: kind === "quiz" ? false : uiComplete,
+        canView: true,
         complete: uiComplete,
       });
     }
@@ -3184,7 +3847,11 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         ...apiItem,
         title: uiMatch.title || apiItem.title,
         url: uiMatch.url || apiItem.url,
-        complete: Boolean(apiItem.complete || uiMatch.complete),
+        canView: true,
+        complete:
+          apiItem.type === "Q"
+            ? Boolean(apiItem.complete)
+            : Boolean(apiItem.complete || uiMatch.complete),
       };
     });
 
@@ -3195,11 +3862,30 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     return merged;
   }
 
-  async function fetchCourseLessons(subjectId) {
+  function isLessonAlreadyDoneOrQueued(lesson, tasks = getStoredTasks()) {
+    if (!lesson) return true;
+    if (lesson.complete) return true;
+    if (lesson.type !== "Q" && lesson.viewSuccess) return true;
+    const task = tasks?.[String(lesson.id)];
+    if (!task) return false;
+    const status = String(task.status || "");
+    if (status.includes("Unfinishable")) return true;
+    if (Number(task.percent) >= 100 || status === "Completed") return true;
+    if (Number(task.viewTime || 0) >= 1 || Number(task.percent || 0) > 0) {
+      return true;
+    }
+    return false;
+  }
+
+  async function fetchCourseLessons(subjectId, forceRefresh = false) {
     if (!subjectId) return [];
-    if (lessonsLoaded && courseLessons.length > 0) {
+    if (!forceRefresh && lessonsLoaded && courseLessons.length > 0) {
       courseLessons = reconcileLessonsWithUI(courseLessons, subjectId);
       return courseLessons;
+    }
+    if (forceRefresh) {
+      lessonsLoaded = false;
+      lessonsPromise = null;
     }
     if (lessonsPromise) return lessonsPromise;
 
@@ -3217,10 +3903,9 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
           "/v2Items" +
           (realRecId ? "?recid=" + realRecId : "");
         const res = await _origFetch(url, {
-          headers: {
-            authorization: `Bearer ${tokens.auth}`,
-            "x-xsrf-token": tokens.xsrf,
-          },
+          method: "GET",
+          headers: buildEedApiHeaders(tokens),
+          credentials: "include",
         });
         if (!res.ok) throw new Error("API error");
         const apiLessons = mapLessons(await res.json(), subjectId);
@@ -3260,43 +3945,35 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       return;
     }
     try {
-      const allItems = await fetchCourseLessons(subjectId);
+      setAutoBtnText("Auto: Checking lesson completion status...");
+      let allItems = await fetchCourseLessons(subjectId, true);
+      const tasks = getStoredTasks();
       const index = allItems.findIndex((l) => l.id === String(currentId));
-      if (index >= 0 && index + 1 < allItems.length) {
-        const next = allItems[index + 1];
-        const urlPath = new URL(next.url, location.origin).pathname;
 
-        const findLink = () =>
-          document.querySelector(
-            'a[href$="' + urlPath + '"], a[href*="' + urlPath + '"]',
-          );
+      const searchOrder =
+        index >= 0
+          ? [...allItems.slice(index + 1), ...allItems.slice(0, index)]
+          : allItems;
 
-        let link = findLink();
-        if (!link) {
-          document
-            .querySelectorAll("#sidebar .menu-main, .sidebar-item > a")
-            .forEach((header) => {
-              if (!findLink()) header.click();
-            });
-          await new Promise((r) => setTimeout(r, 150));
-          link = findLink();
-        }
+      let next = searchOrder.find(
+        (item) => !isLessonAlreadyDoneOrQueued(item, tasks),
+      );
 
-        if (link) {
-          link.click();
-          return;
-        }
-
-        history.pushState({}, "", urlPath);
-        window.dispatchEvent(new PopStateEvent("popstate"));
-        await new Promise((r) => setTimeout(r, 400));
-        if (location.pathname !== urlPath) {
-          location.href = next.url;
-        }
-      } else if (index === allItems.length - 1 || allItems.length === 0) {
-        await finishSubjectAndAdvance(subjectId);
+      if (next) {
+        navigateToPathSPA(next.url);
       } else {
-        navigateToPathSPA(`/subject/${subjectId}`);
+        const progressData = await fetchSubjectProgressPercent(
+          subjectId,
+          null,
+          true,
+        );
+        const learnPct = Number(
+          progressData?.learn_percent ?? scrapeSubjectProgressFromDOM() ?? -1,
+        );
+        if (learnPct >= MIN_PASS_VIEW_PERCENT) {
+          setSubjectTag(subjectId, "completed", "100% progress");
+        }
+        await finishSubjectAndAdvance(subjectId);
       }
     } catch (_) {
       navigateToPathSPA("/");
@@ -3308,12 +3985,9 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     const maxTime = Date.now() + 15000;
     while (Date.now() < maxTime) {
       if (
-        !sessionStorage.getItem(AUTO_RUN_KEY) ||
-        taskToken !== activeTaskToken
+        location.pathname.includes("/lesson") ||
+        /\/topic\/\d+/.test(location.pathname)
       ) {
-        return false;
-      }
-      if (location.pathname.includes("/lesson")) {
         const hasVideo = !!(
           document.querySelector("iframe[src*='youtube']") ||
           document.querySelector(".lesson-youtube-block") ||
@@ -3364,6 +4038,15 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     nextSubj,
     taskToken = activeTaskToken,
   ) {
+    const waitForRouteLeave = async (maxMs = 1200) => {
+      const end = Date.now() + maxMs;
+      while (Date.now() < end) {
+        if (!isDashboardRoute(location.pathname)) return true;
+        await new Promise((r) => setTimeout(r, 100));
+      }
+      return !isDashboardRoute(location.pathname);
+    };
+
     const liveCard = findLiveDashboardCardForSubject(nextSubj);
 
     if (liveCard) {
@@ -3379,9 +4062,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         await new Promise((r) => setTimeout(r, 500));
 
         await clickMatchingButton(/confirm|ยืนยัน|yes|ใช่|ตกลง|ok/i, 3000);
-        await new Promise((r) => setTimeout(r, 1200));
-
-        if (!isDashboardRoute(location.pathname)) {
+        if (await waitForRouteLeave(1500)) {
           return;
         }
       }
@@ -3391,9 +4072,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       if (targetClickEl) {
         targetClickEl.click();
         targetClickEl.dispatchEvent(new Event("click", { bubbles: true }));
-        await new Promise((r) => setTimeout(r, 900));
-
-        if (!isDashboardRoute(location.pathname)) {
+        if (await waitForRouteLeave(1200)) {
           return;
         }
       }
@@ -3449,12 +4128,27 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       const nextSubj = getNextIncompleteSubject(subjects);
 
       if (!nextSubj) {
+        const hadPending = Object.values(getStoredTasks()).some(
+          (t) =>
+            t &&
+            t.percent < 100 &&
+            t.status !== "Completed" &&
+            !String(t.status || "").includes("Unfinishable"),
+        );
         await waitForBackgroundVideosToSettle(taskToken);
         if (
           !sessionStorage.getItem(AUTO_RUN_KEY) ||
           taskToken !== activeTaskToken
         ) {
           return;
+        }
+
+        if (hadPending) {
+          const recheckSubj = getNextIncompleteSubject(getStoredSubjects());
+          if (recheckSubj) {
+            await handleDashboardOrchestration(taskToken);
+            return;
+          }
         }
 
         sessionStorage.removeItem(AUTO_RUN_KEY);
@@ -3464,12 +4158,16 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         return;
       }
 
-      const currentScorePct = getSubjectScorePercent(nextSubj);
       const displayName =
         nextSubj.code || nextSubj.name_th || `Subject #${nextSubj.course_id}`;
+      const knownLearnPct = subjectProgressCache.get(
+        Number(nextSubj.course_id),
+      );
       const statusTag = !nextSubj.register
         ? "Register"
-        : `${currentScorePct}% score / ${nextSubj.percent_learn}% view`;
+        : knownLearnPct !== undefined
+          ? `${knownLearnPct}% progress`
+          : "Checking progress";
       setAutoBtnText(`Auto: Opening ${displayName} (${statusTag})...`);
 
       if (nextSubj.course_id > 0) {
@@ -3492,14 +4190,13 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     try {
       const subjectId = getSubjectId();
       if (!subjectId) return;
+      const cid = Number(subjectId);
 
       const subjects = getStoredSubjects();
-      const subjObj = subjects.find(
-        (s) => Number(s.course_id) === Number(subjectId),
-      );
+      const subjObj = subjects.find((s) => Number(s.course_id) === cid);
 
       if (subjObj && isSubjectComplete(subjObj)) {
-        setAutoBtnText("Auto: Subject already passed! Returning to list...");
+        setAutoBtnText("Auto: Subject already 100%! Returning to list...");
         navigateToPathSPA("/");
         return;
       }
@@ -3514,7 +4211,52 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         return;
       }
 
-      setAutoBtnText("Auto: Loading subject lessons (UI + API)...");
+      setAutoBtnText("Auto: Checking subject progress...");
+      let learnPct = null;
+
+      const progressData = await fetchSubjectProgressPercent(
+        subjectId,
+        subjObj?.recid,
+        true,
+      );
+      if (progressData && Number.isFinite(Number(progressData.learn_percent))) {
+        learnPct = Number(progressData.learn_percent);
+      }
+
+      if (learnPct === null && subjectProgressCache.has(cid)) {
+        learnPct = subjectProgressCache.get(cid);
+      }
+
+      if (learnPct === null) {
+        const domWaitEnd = Date.now() + 1800;
+        while (Date.now() < domWaitEnd) {
+          if (taskToken !== activeTaskToken) return;
+          if (subjectProgressCache.has(cid)) {
+            learnPct = subjectProgressCache.get(cid);
+            break;
+          }
+          const domPct = scrapeSubjectProgressFromDOM();
+          if (domPct !== null) {
+            learnPct = domPct;
+            applyProgressPercentDataToSubject(subjectId, {
+              learn_percent: domPct,
+            });
+            break;
+          }
+          await new Promise((r) => setTimeout(r, 150));
+        }
+      }
+
+      if (learnPct !== null && learnPct >= MIN_PASS_VIEW_PERCENT) {
+        setSubjectTag(cid, "completed", "100% progress");
+        setAutoBtnText("Auto: Subject 100% completed! Returning to list...");
+        await new Promise((r) => setTimeout(r, 250));
+        navigateToPathSPA("/");
+        return;
+      }
+
+      const pctLabel = learnPct !== null ? ` (${learnPct}%)` : "";
+      setAutoBtnText(`Auto: Loading subject lessons${pctLabel}...`);
       const lessons = await fetchCourseLessons(subjectId);
       if (taskToken !== activeTaskToken) return;
 
@@ -3532,7 +4274,10 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         return;
       }
 
-      const firstIncomplete = lessons.find((l) => !l.complete);
+      const tasks = getStoredTasks();
+      const firstIncomplete = lessons.find(
+        (l) => !isLessonAlreadyDoneOrQueued(l, tasks),
+      );
       const targetLesson = firstIncomplete || lessons[0];
 
       navigateToPathSPA(targetLesson.url);
@@ -3543,11 +4288,71 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   // #endregion
 
   // #region Video & Lesson Automation
+  function inspectYouTubeIframeHealth(ytIframe) {
+    if (!ytIframe) {
+      return { broken: true, reason: "Missing YouTube iframe" };
+    }
+    const src = String(
+      ytIframe.getAttribute("src") || ytIframe.src || "",
+    ).trim();
+    if (!src) {
+      return { broken: true, reason: "Empty YouTube iframe src" };
+    }
+    const embedMatch = src.match(/\/embed\/([^?&/]+)/i);
+    if (embedMatch) {
+      const vidId = String(embedMatch[1] || "").trim();
+      if (!vidId || /^(null|undefined|none|error)$/i.test(vidId)) {
+        return { broken: true, reason: "Invalid YouTube video ID" };
+      }
+    }
+    if (
+      lastBrokenYouTubeError &&
+      Date.now() - lastBrokenYouTubeError.timestamp < 30000
+    ) {
+      return {
+        broken: true,
+        reason: `YouTube player error (${lastBrokenYouTubeError.code})`,
+      };
+    }
+    return { broken: false, reason: "" };
+  }
+
+  async function handleBrokenVideoAndSkipSubject(
+    subjectId,
+    topicId,
+    title,
+    reason,
+  ) {
+    setReloadRetryCount(topicId, 0);
+
+    const tasks = getStoredTasks();
+    tasks[topicId] = {
+      id: String(topicId),
+      subjectId: Number(subjectId || 0),
+      title: title,
+      percent: 0,
+      viewTime: 0,
+      fullTime: 0,
+      status: `Unfinishable (${reason})`,
+    };
+    saveStoredTasks(tasks);
+    renderProgressionWidget();
+
+    if (subjectId) {
+      setSubjectTag(subjectId, "broken", reason);
+    }
+
+    setAutoBtnText(`Auto: ${reason} — tagging subject as broken & skipping...`);
+    await new Promise((r) => setTimeout(r, 700));
+    await finishSubjectAndAdvance(subjectId);
+  }
+
   async function performSkipVideoForCurrentTab(taskToken = activeTaskToken) {
     const topicId = getCurrentLessonIdFromUrl();
     const subjectId = getSubjectId();
 
     sniffedHeartbeatPayload = null;
+    lastBrokenYouTubeError = null;
 
     let tokens = {};
     try {
@@ -3570,22 +4375,23 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         return false;
       }
 
-      const tasks = getStoredTasks();
-      tasks[topicId] = {
-        id: String(topicId),
-        title: title,
-        percent: 0,
-        viewTime: 0,
-        fullTime: 0,
-        status: "Unfinishable (Missing Video)",
-      };
-      saveStoredTasks(tasks);
-      renderProgressionWidget();
+      await handleBrokenVideoAndSkipSubject(
+        subjectId,
+        topicId,
+        title,
+        "Missing Video",
+      );
+      return false;
+    }
 
-      sessionStorage.removeItem(AUTO_RUN_KEY);
-      updateAutoBtnUI();
-
-      showUnfinishablePopup(title);
+    const initialHealth = inspectYouTubeIframeHealth(ytIframe);
+    if (initialHealth.broken) {
+      await handleBrokenVideoAndSkipSubject(
+        subjectId,
+        topicId,
+        title,
+        initialHealth.reason,
+      );
       return false;
     }
 
@@ -3605,8 +4411,23 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         return false;
       }
 
+      const healthCheck = inspectYouTubeIframeHealth(ytIframe);
+      if (healthCheck.broken) {
+        await handleBrokenVideoAndSkipSubject(
+          subjectId,
+          topicId,
+          title,
+          healthCheck.reason,
+        );
+        return false;
+      }
+
       if (ytIframe && ytIframe.contentWindow && waitAttempts % 4 === 0) {
         try {
+          ytIframe.contentWindow.postMessage(
+            JSON.stringify({ event: "listening", id: 1, channel: "widget" }),
+            "*",
+          );
           ytIframe.contentWindow.postMessage(
             JSON.stringify({ event: "command", func: "mute", args: [] }),
             "*",
@@ -3632,6 +4453,17 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
       await new Promise((r) => setTimeout(r, 250));
       waitAttempts++;
+    }
+
+    const postWaitHealth = inspectYouTubeIframeHealth(ytIframe);
+    if (postWaitHealth.broken) {
+      await handleBrokenVideoAndSkipSubject(
+        subjectId,
+        topicId,
+        title,
+        postWaitHealth.reason,
+      );
+      return false;
     }
 
     const matchedPayload =
@@ -3663,29 +4495,19 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         return false;
       }
 
-      setReloadRetryCount(topicId, 0);
-      alert(
-        "Could not intercept the real lesson ID after reloading. Please ensure the video is playable.",
+      await handleBrokenVideoAndSkipSubject(
+        subjectId,
+        topicId,
+        title,
+        "Broken Video Session",
       );
-      sessionStorage.removeItem(AUTO_RUN_KEY);
-      updateAutoBtnUI();
       return false;
     }
 
-    const reqHeaders = {
-      accept: "application/json, text/plain, */*",
+    const reqHeaders = buildEedApiHeaders(tokens, {
       "content-type": "application/json",
-      authorization: `Bearer ${tokens.auth}`,
-      "x-xsrf-token": tokens.xsrf,
-      "x-csrf-token":
-        capturedHeaders["x-csrf-token"] ||
-        document
-          .querySelector('meta[name="csrf-token"]')
-          ?.getAttribute("content") ||
-        "",
-      "app-time": String(Math.floor(Date.now() / 1000)),
       "app-no": appNo,
-    };
+    });
 
     const tasks = getStoredTasks();
     tasks[topicId] = {
@@ -3715,6 +4537,17 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         return false;
       }
 
+      const loopHealth = inspectYouTubeIframeHealth(ytIframe);
+      if (loopHealth.broken) {
+        await handleBrokenVideoAndSkipSubject(
+          subjectId,
+          topicId,
+          title,
+          loopHealth.reason,
+        );
+        return false;
+      }
+
       if (retries >= MAX_VIDEO_REGISTER_ATTEMPTS) {
         if (
           await tryReloadForVideoRecovery(
@@ -3725,13 +4558,12 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
           return false;
         }
 
-        setReloadRetryCount(topicId, 0);
-        tasks[topicId].status = "Unfinishable (No Response)";
-        saveStoredTasks(tasks);
-        renderProgressionWidget();
-        sessionStorage.removeItem(AUTO_RUN_KEY);
-        updateAutoBtnUI();
-        showUnfinishablePopup(title);
+        await handleBrokenVideoAndSkipSubject(
+          subjectId,
+          topicId,
+          title,
+          "Unresponsive Video",
+        );
         return false;
       }
 
@@ -3788,6 +4620,22 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   async function processAllLessonSubTabs(taskToken = activeTaskToken) {
     try {
       const topicId = getCurrentLessonIdFromUrl();
+      const subjectId = getSubjectId();
+
+      if (subjectId && topicId) {
+        const latestLessons = await fetchCourseLessons(subjectId, true);
+        const currentLesson = latestLessons.find(
+          (l) => l.id === String(topicId),
+        );
+        if (currentLesson && isLessonAlreadyDoneOrQueued(currentLesson)) {
+          setAutoBtnText("Auto: Lesson already finished! Skipping...");
+          await new Promise((r) => setTimeout(r, 250));
+          isTaskRunning = false;
+          await goToNextLesson(topicId);
+          return;
+        }
+      }
+
       const getSubTabs = () => [
         ...document.querySelectorAll(
           ".lesson-tabs button.nav-link, .nav-tabs button.nav-link",
@@ -5552,7 +6400,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   }
 
   async function detectQuizResultAfterSubmit(submitTimestamp) {
-    const passThreshold = getCurrentPassThreshold();
+    const passThreshold = MIN_PASS_SCORE_PERCENT;
     const pollEnd = Date.now() + 3500;
 
     while (Date.now() < pollEnd) {
@@ -5673,7 +6521,22 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       if (taskToken !== activeTaskToken) return;
 
       const quizId = getCurrentLessonIdFromUrl() || location.pathname;
-      const passThreshold = getCurrentPassThreshold();
+      const subjectIdForQuiz = getSubjectId();
+      if (subjectIdForQuiz && getCurrentLessonIdFromUrl()) {
+        const latestLessons = await fetchCourseLessons(subjectIdForQuiz, true);
+        const currentQuiz = latestLessons.find(
+          (l) => l.id === String(getCurrentLessonIdFromUrl()),
+        );
+        if (currentQuiz && isLessonAlreadyDoneOrQueued(currentQuiz)) {
+          setAutoBtnText("Auto: Quiz already finished! Skipping...");
+          await new Promise((r) => setTimeout(r, 250));
+          isTaskRunning = false;
+          await goToNextLesson(getCurrentLessonIdFromUrl());
+          return;
+        }
+      }
+
+      const passThreshold = MIN_PASS_SCORE_PERCENT;
       const quizStartTime = Date.now();
       const attemptIndex = getQuizEscalationAttempts(quizId);
       let memory = getQuizMemory(quizId);
@@ -6150,8 +7013,34 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       }
 
       const result = await detectQuizResultAfterSubmit(submitTimestamp);
+      const lessonHistoryMeta = {
+        lessonTitle: resolveQuizLessonTitle(quizId),
+        subjectCode: resolveCurrentSubjectCode(),
+        passThreshold,
+      };
 
       if (result && result.passed === true && Number.isFinite(result.percent)) {
+        const passScore = Number(result.percent);
+        upsertLessonHistoryEntry(
+          quizId,
+          { ...lessonHistoryMeta, passed: true },
+          {
+            attemptNum,
+            isRetry: isEliminationMode,
+            timestamp: Date.now(),
+            score: passScore,
+            rawScore: result.score ?? null,
+            rawTotal: result.total ?? null,
+            passThreshold,
+            qNumber: targetQObj ? targetQObj.qNumber : null,
+            questionText: targetQObj ? targetQObj.questionText : "",
+            choiceIndex: pickedIdx >= 0 ? pickedIdx + 1 : null,
+            choiceText: pickedChoiceText,
+            outcome: attemptIndex === 0 ? "Passed ✓ (1st Try)" : "Passed ✓",
+            state: "done",
+            model: activeModelProfile.textLabel,
+          },
+        );
         clearQuizProgressState(quizId);
         const fracLabel =
           result.score !== null && result.total !== null
@@ -6167,7 +7056,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       }
 
       if (!result || !Number.isFinite(result.percent)) {
-        memory.attemptHistory.push({
+        const unreadableEntry = {
           attemptNum,
           isRetry: isEliminationMode,
           timestamp: Date.now(),
@@ -6182,9 +7071,14 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
           outcome: "Score Unreadable",
           state: "blocked",
           model: activeModelProfile.textLabel,
-        });
+        };
+        memory.attemptHistory.push(unreadableEntry);
         saveQuizMemory(quizId, memory);
-        if (eedUI.panel) renderProgressionWidget();
+        upsertLessonHistoryEntry(
+          quizId,
+          { ...lessonHistoryMeta, passed: false },
+          unreadableEntry,
+        );
 
         incrementQuizEscalationAttempts(quizId);
         const nextAttemptNum = getQuizEscalationAttempts(quizId) + 1;
@@ -6276,7 +7170,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         }
       }
 
-      memory.attemptHistory.push({
+      const attemptEntry = {
         attemptNum,
         isRetry: isEliminationMode,
         timestamp: Date.now(),
@@ -6291,7 +7185,8 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
         outcome: historyOutcome,
         state: historyState,
         model: activeModelProfile.textLabel,
-      });
+      };
+      memory.attemptHistory.push(attemptEntry);
 
       const hasRemainingCandidates = questions.some((q) => {
         if (memory.lockedBySig[q.sig] || memory.skippedBySig[q.sig]) {
@@ -6306,7 +7201,11 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
       });
 
       saveQuizMemory(quizId, memory);
-      if (eedUI.panel) renderProgressionWidget();
+      upsertLessonHistoryEntry(
+        quizId,
+        { ...lessonHistoryMeta, passed: false },
+        attemptEntry,
+      );
 
       incrementQuizEscalationAttempts(quizId);
       const nextAttemptNum = getQuizEscalationAttempts(quizId) + 1;
@@ -6337,6 +7236,23 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
     } finally {
       isTaskRunning = false;
     }
+  }
+
+  function resolveQuizLessonTitle(quizId) {
+    const idStr = String(quizId || "");
+    const fromDom = getLessonTitleFromDOM(idStr);
+    if (fromDom) return fromDom;
+    const fromCourse = courseLessons.find((l) => String(l.id) === idStr)?.title;
+    if (fromCourse) return fromCourse;
+    return idStr ? `Lesson ${idStr}` : "Quiz Lesson";
+  }
+
+  function resolveCurrentSubjectCode() {
+    const sid = Number(getSubjectId() || 0);
+    if (!sid) return "";
+    return (
+      getStoredSubjects().find((s) => Number(s.course_id) === sid)?.code || ""
+    );
   }
   // #endregion
 
@@ -6405,10 +7321,14 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
       if (eedUI.panel) renderProgressionWidget();
 
-      if (sessionStorage.getItem(AUTO_RUN_KEY) && !isTaskRunning) {
-        executeCurrentTask();
+      if (sessionStorage.getItem(AUTO_RUN_KEY)) {
+        if (!isTaskRunning) {
+          executeCurrentTask();
+        } else {
+          handleUrlChange();
+        }
       }
-    }, 350);
+    }, 300);
   }
 
   function init() {
