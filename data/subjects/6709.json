@@ -1,0 +1,2310 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "6709",
+  "subjectCode": "1037",
+  "updatedAt": 1797086520578,
+  "quizzes": {
+    "947333": {
+      "quizId": "947333",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบหลังเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 97,
+      "updatedAt": 1797086187097,
+      "passedAnswerSets": [
+        {
+          "id": "1797086187087",
+          "savedAt": 1797086187087,
+          "scorePercent": 97,
+          "score": 58,
+          "total": 58,
+          "passThreshold": 60,
+          "fingerprint": "'accounting' หมายถึงอะไร?||การตลาด|การบัญชี|การฝึกอบรม|ความเป็นผู้นำ|ธุรกิจ=>txt:การบัญชี\n'allow' (verb) หมายถึง?||จ้างงาน|พัฒนา|สื่อสาร|อนุญาต|แนะนำตัว=>txt:อนุญาต\n'apply' (verb) มีความหมายว่าอะไร?||ตรงตามคุณสมบัติ|พัฒนา|สมัคร (งาน)|สำเร็จการศึกษา|เดินทาง=>txt:ตรงตามคุณสมบัติ\n'appreciation' (noun) หมายถึง?||การพิจารณา|ความซาบซึ้ง|ความรู้|ความหมาย|แรงจูงใจ=>txt:ความซาบซึ้ง\n'average' (noun) ตรงกับคำแปลใด?||ความปลอดภัย|ค่าเฉลี่ย|ทักษะ|บทบาท|ผลลัพธ์=>txt:ค่าเฉลี่ย\n'business' (noun) หมายถึง?||จังหวัด|ธุรกิจ|บริษัท|วิทยาลัย|โรงงาน=>txt:ธุรกิจ\n'certificate' (noun) แปลว่า?||ขั้นตอน|ประกาศนียบัตร|ประวัติย่อ|วิชา|หลักสูตร=>txt:ประกาศนียบัตร\n'college' (noun) คือ?||จังหวัด|บริษัท|วิทยาลัย|สถานที่ตั้ง|โรงงาน=>txt:วิทยาลัย\n'communicate' (verb) หมายถึง?||จ้างงาน|พัฒนา|สื่อสาร|อนุญาต|แนะนำตัว=>txt:สื่อสาร\n'company' (noun) หมายถึง?||ธุรกิจ|บริษัท|วิทยาลัย|สถานที่ตั้ง|โรงงาน=>txt:บริษัท\n'consideration' (noun) คือ?||การพิจารณา|ความรู้|ความหมาย|แรงจูงใจ|โอกาส=>txt:การพิจารณา\n'definition' (noun) แปลว่า?||คำจำกัดความ|คำศัพท์|คำสั่ง|คำแนะนำ|คำแปล=>txt:คำจำกัดความ\n'direction' (noun) หมายถึง?||ขั้นตอน|คำสั่ง|บทบาท|ระเบียบการ|วิชา=>txt:คำสั่ง\n'education' (noun) คือ?||การตลาด|การฝึกงาน|การฝึกอบรม|การศึกษา|การสัมภาษณ์=>txt:การศึกษา\n'experience' (noun) คืออะไร?||ความรู้|ทักษะ|ประสบการณ์|แรงจูงใจ|โอกาส=>txt:ประสบการณ์\n'factory' (noun) แปลว่า?||จังหวัด|บริษัท|วิทยาลัย|สถานที่ตั้ง|โรงงาน=>txt:โรงงาน\n'formal' (adjective) หมายถึง?||ทางอุตสาหกรรม|ทางเทคนิค|อาชีวศึกษา|เป็นทางการ|ไม่เป็นทางการ=>txt:เป็นทางการ\n'graduate' (verb) หมายถึง?||จ้างงาน|ท่องเที่ยว|สมัคร (งาน)|สำเร็จการศึกษา|แนะนำตัว=>txt:สำเร็จการศึกษา\n'greeting' (noun) คือ?||การทักทาย|การฝึกงาน|การฝึกอบรม|การศึกษา|การสัมภาษณ์=>txt:การทักทาย\n'hire' (verb) มีความหมายว่า?||จ้างงาน|ตรงตามคุณสมบัติ|พัฒนา|สื่อสาร|อนุญาต=>txt:จ้างงาน\n'hobby' (noun) แปลว่า?||ความรู้|งานอดิเรก|ภาษา|วิชา|วิชาเอก=>txt:งานอดิเรก\n'immediately' (adverb) หมายถึง?||ทันที|ทางเทคนิค|อย่างชัดเจน|เป็นทางการ|ไม่เป็นทางการ=>txt:ทันที\n'informal' (adjective) แปลว่า?||ที่ปรับตัวได้|รู้สึกตื่นเต้น|อาชีวศึกษา|เป็นทางการ|ไม่เป็นทางการ=>txt:ไม่เป็นทางการ\n'internship' (noun) หมายถึง?||การตลาด|การฝึกงาน|การฝึกอบรม|การศึกษา|การสัมภาษณ์=>txt:การฝึกงาน\na successful employee must be __________ to changes in the workplace. (ที่ปรับตัวได้)||adaptable|excited|formal|industrial|technical=>txt:adaptable\nafter careful __________, we approved the request. (การพิจารณา)||consideration|experience|knowledge|motivation|opportunity=>txt:consideration\ncan you give me the exact __________ of that term? (คำจำกัดความ)||definition|direction|meaning|procedure|result=>txt:definition\ncontinuous __________ is key to professional growth. (การศึกษา)||education|greeting|internship|interview|training=>txt:education\ndo you have any previous __________ in this field? (ประสบการณ์)||experience|knowledge|leadership|skill|strength=>txt:experience\nfollow the manager's __________ closely to avoid errors. (คำสั่ง, คำแนะนำทิศทาง)||direction|position|procedure|role|subject=>txt:direction\nhe graduated from a local vocational __________. (วิทยาลัย)||college|company|factory|location|province=>txt:college\nhe will __________ with a bachelor’s degree next month. (สำเร็จการศึกษา)||apply|graduate|introduce|match|travel=>txt:graduate\ni am very __________ about starting my new job tomorrow. (รู้สึกตื่นเต้น)||excited|formal|industrial|organized|vocational=>txt:excited\nit is important to __________ effectively with your teammates. (สื่อสาร)||apply|communicate|graduate|hire|introduce=>txt:communicate\nmany workers are employed at the local car __________. (โรงงาน)||college|company|factory|location|province=>txt:factory\nplaying music is her favorite __________. (งานอดิเรก)||activity|hobby|role|skill|subject=>txt:hobby\nplease accept this gift as a token of my __________. (ความซาบซึ้ง, การแสดงความขอบคุณ)||appreciation|consideration|definition|meaning|motivation=>txt:appreciation\nplease complete this task __________. (ทันที)||clearly|formally|immediately|informally|technically=>txt:immediately\nplease explain your proposal more __________. (อย่างชัดเจน)||clearly|formally|immediately|informally|technically=>txt:clearly\nplease wear __________ attire for the interview. (เป็นทางการ)||formal|industrial|informal|technical|vocational=>txt:formal\nreading is his favorite weekend __________. (กิจกรรม)||activity|experience|skill|subject|training=>txt:activity\nshe decided to start her own small __________. (ธุรกิจ)||business|college|company|factory|province=>txt:business\nshe is pursuing a career in __________. (การบัญชี)||accounting|business|education|major|marketing=>txt:accounting\nshe is seeking an __________ opportunity abroad this summer. (การฝึกงาน)||education|internship|interview|marketing|training=>txt:internship\nshe started the presentation with a friendly __________. (การทักทาย)||education|greeting|internship|interview|training=>txt:greeting\nshe works for an international __________ in bangkok. (บริษัท)||business|college|company|factory|province=>txt:company\nthe class score was above the __________ this semester. (ค่าเฉลี่ย)||average|result|role|safety|strength=>txt:average\nthe company plans to __________ five new employees next quarter. (จ้างงาน)||allow|apply|communicate|develop|hire=>txt:hire\nthe country is focusing on the __________ sector for economic growth. (ทางอุตสาหกรรม)||adaptable|formal|industrial|technical|vocational=>txt:industrial\nthe manager will __________ staff to take a break. (อนุญาต)||allow|develop|introduce|match|travel=>txt:allow\nthe team meeting today was quite __________, just a casual chat. (ไม่เป็นทางการ)||excited|formal|informal|organized|technical=>txt:informal\nwe need to __________ a new strategy for the next quarter. (พัฒนา)||allow|develop|hire|match|travel=>txt:develop\nyou should __________ for this new job position. (สมัคร (งาน))||apply|communicate|develop|graduate|hire=>txt:apply\nyou will receive a __________ upon completion of the course. (ประกาศนียบัตร)||certificate|direction|procedure|program|resume=>txt:certificate\nคำกริยา 'develop' หมายถึง?||จ้างงาน|พัฒนา|สื่อสาร|อนุญาต|แนะนำตัว=>txt:พัฒนา\nคำคุณศัพท์ 'adaptable' หมายถึง?||ทางอุตสาหกรรม|ทางเทคนิค|ที่ปรับตัวได้|ที่มีระเบียบ|เป็นทางการ=>txt:ที่ปรับตัวได้\nคำคุณศัพท์ 'excited' หมายถึง?||ที่ปรับตัวได้|ที่มีระเบียบ|ที่เป็นทางการ|รู้สึกตื่นเต้น|ไม่เป็นทางการ=>txt:รู้สึกตื่นเต้น\nคำคุณศัพท์ 'industrial' คือ?||ทางอุตสาหกรรม|ทางเทคนิค|ที่มีระเบียบ|อาชีวศึกษา|เป็นทางการ=>txt:ทางอุตสาหกรรม\nคำวิเศษณ์ 'clearly' มีความหมายว่า?||ทันที|ทางเทคนิค|อย่างชัดเจน|เป็นทางการ|ไม่เป็นทางการ=>txt:อย่างชัดเจน\nคำแปลที่ถูกต้องของ 'activity' คือ?||กิจกรรม|ทักษะ|ผลลัพธ์|วิชาเอก|โอกาส=>txt:กิจกรรม",
+          "questions": [
+            {
+              "signature": "คำคุณศัพท์ 'excited' หมายถึง?||ที่ปรับตัวได้|ที่มีระเบียบ|ที่เป็นทางการ|รู้สึกตื่นเต้น|ไม่เป็นทางการ",
+              "questionText": "คำคุณศัพท์ 'Excited' หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "รู้สึกตื่นเต้น",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ที่มีระเบียบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ไม่เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ที่เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ที่ปรับตัวได้",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:รู้สึกตื่นเต้น",
+                "choiceIndex": 0,
+                "choiceText": "รู้สึกตื่นเต้น",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'definition' (noun) แปลว่า?||คำจำกัดความ|คำศัพท์|คำสั่ง|คำแนะนำ|คำแปล",
+              "questionText": "'Definition' (Noun) แปลว่า?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "คำสั่ง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "คำแปล",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "คำจำกัดความ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "คำศัพท์",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "คำแนะนำ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:คำจำกัดความ",
+                "choiceIndex": 2,
+                "choiceText": "คำจำกัดความ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'company' (noun) หมายถึง?||ธุรกิจ|บริษัท|วิทยาลัย|สถานที่ตั้ง|โรงงาน",
+              "questionText": "'Company' (Noun) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "โรงงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "วิทยาลัย",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ธุรกิจ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "สถานที่ตั้ง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "บริษัท",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:บริษัท",
+                "choiceIndex": 4,
+                "choiceText": "บริษัท",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'appreciation' (noun) หมายถึง?||การพิจารณา|ความซาบซึ้ง|ความรู้|ความหมาย|แรงจูงใจ",
+              "questionText": "'Appreciation' (Noun) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "แรงจูงใจ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ความซาบซึ้ง",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การพิจารณา",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ความรู้",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ความหมาย",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ความซาบซึ้ง",
+                "choiceIndex": 1,
+                "choiceText": "ความซาบซึ้ง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "can you give me the exact __________ of that term? (คำจำกัดความ)||definition|direction|meaning|procedure|result",
+              "questionText": "Can you give me the exact __________ of that term? (คำจำกัดความ)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Procedure",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Meaning",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Definition",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Direction",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Result",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:definition",
+                "choiceIndex": 2,
+                "choiceText": "Definition",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "he graduated from a local vocational __________. (วิทยาลัย)||college|company|factory|location|province",
+              "questionText": "He graduated from a local vocational __________. (วิทยาลัย)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Location",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "College",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Province",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Factory",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Company",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:college",
+                "choiceIndex": 1,
+                "choiceText": "College",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'informal' (adjective) แปลว่า?||ที่ปรับตัวได้|รู้สึกตื่นเต้น|อาชีวศึกษา|เป็นทางการ|ไม่เป็นทางการ",
+              "questionText": "'Informal' (Adjective) แปลว่า?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ที่ปรับตัวได้",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ไม่เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "อาชีวศึกษา",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "รู้สึกตื่นเต้น",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ไม่เป็นทางการ",
+                "choiceIndex": 1,
+                "choiceText": "ไม่เป็นทางการ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'direction' (noun) หมายถึง?||ขั้นตอน|คำสั่ง|บทบาท|ระเบียบการ|วิชา",
+              "questionText": "'Direction' (Noun) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ขั้นตอน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "วิชา",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ระเบียบการ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "คำสั่ง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "บทบาท",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:คำสั่ง",
+                "choiceIndex": 3,
+                "choiceText": "คำสั่ง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "คำคุณศัพท์ 'industrial' คือ?||ทางอุตสาหกรรม|ทางเทคนิค|ที่มีระเบียบ|อาชีวศึกษา|เป็นทางการ",
+              "questionText": "คำคุณศัพท์ 'Industrial' คือ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทางเทคนิค",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ที่มีระเบียบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "อาชีวศึกษา",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทางอุตสาหกรรม",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทางอุตสาหกรรม",
+                "choiceIndex": 4,
+                "choiceText": "ทางอุตสาหกรรม",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "please explain your proposal more __________. (อย่างชัดเจน)||clearly|formally|immediately|informally|technically",
+              "questionText": "Please explain your proposal more __________. (อย่างชัดเจน)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Technically",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Formally",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Informally",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Immediately",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Clearly",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:clearly",
+                "choiceIndex": 4,
+                "choiceText": "Clearly",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'communicate' (verb) หมายถึง?||จ้างงาน|พัฒนา|สื่อสาร|อนุญาต|แนะนำตัว",
+              "questionText": "'Communicate' (Verb) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "จ้างงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "แนะนำตัว",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "พัฒนา",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "อนุญาต",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "สื่อสาร",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:สื่อสาร",
+                "choiceIndex": 4,
+                "choiceText": "สื่อสาร",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "follow the manager's __________ closely to avoid errors. (คำสั่ง, คำแนะนำทิศทาง)||direction|position|procedure|role|subject",
+              "questionText": "Follow the manager's __________ closely to avoid errors. (คำสั่ง, คำแนะนำทิศทาง)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Procedure",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Position",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Role",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Subject",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Direction",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:direction",
+                "choiceIndex": 4,
+                "choiceText": "Direction",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'allow' (verb) หมายถึง?||จ้างงาน|พัฒนา|สื่อสาร|อนุญาต|แนะนำตัว",
+              "questionText": "'Allow' (Verb) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "จ้างงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "อนุญาต",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "พัฒนา",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "แนะนำตัว",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "สื่อสาร",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:อนุญาต",
+                "choiceIndex": 1,
+                "choiceText": "อนุญาต",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "she works for an international __________ in bangkok. (บริษัท)||business|college|company|factory|province",
+              "questionText": "She works for an international __________ in Bangkok. (บริษัท)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Business",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Company",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Province",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "College",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Factory",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:company",
+                "choiceIndex": 1,
+                "choiceText": "Company",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "you will receive a __________ upon completion of the course. (ประกาศนียบัตร)||certificate|direction|procedure|program|resume",
+              "questionText": "You will receive a __________ upon completion of the course. (ประกาศนียบัตร)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Direction",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Certificate",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Resume",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Program",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Procedure",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:certificate",
+                "choiceIndex": 1,
+                "choiceText": "Certificate",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "playing music is her favorite __________. (งานอดิเรก)||activity|hobby|role|skill|subject",
+              "questionText": "Playing music is her favorite __________. (งานอดิเรก)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Hobby",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Skill",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Role",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Subject",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Activity",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:hobby",
+                "choiceIndex": 0,
+                "choiceText": "Hobby",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "คำกริยา 'develop' หมายถึง?||จ้างงาน|พัฒนา|สื่อสาร|อนุญาต|แนะนำตัว",
+              "questionText": "คำกริยา 'Develop' หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "พัฒนา",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "อนุญาต",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "แนะนำตัว",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "จ้างงาน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "สื่อสาร",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:พัฒนา",
+                "choiceIndex": 0,
+                "choiceText": "พัฒนา",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "the class score was above the __________ this semester. (ค่าเฉลี่ย)||average|result|role|safety|strength",
+              "questionText": "The class score was above the __________ this semester. (ค่าเฉลี่ย)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Average",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Role",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Result",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Safety",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Strength",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:average",
+                "choiceIndex": 0,
+                "choiceText": "Average",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'average' (noun) ตรงกับคำแปลใด?||ความปลอดภัย|ค่าเฉลี่ย|ทักษะ|บทบาท|ผลลัพธ์",
+              "questionText": "'Average' (Noun) ตรงกับคำแปลใด?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "บทบาท",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ความปลอดภัย",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ค่าเฉลี่ย",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทักษะ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ผลลัพธ์",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ค่าเฉลี่ย",
+                "choiceIndex": 2,
+                "choiceText": "ค่าเฉลี่ย",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'consideration' (noun) คือ?||การพิจารณา|ความรู้|ความหมาย|แรงจูงใจ|โอกาส",
+              "questionText": "'Consideration' (Noun) คือ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "แรงจูงใจ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การพิจารณา",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ความรู้",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ความหมาย",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โอกาส",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การพิจารณา",
+                "choiceIndex": 1,
+                "choiceText": "การพิจารณา",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "after careful __________, we approved the request. (การพิจารณา)||consideration|experience|knowledge|motivation|opportunity",
+              "questionText": "After careful __________, we approved the request. (การพิจารณา)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Knowledge",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Experience",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Motivation",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Opportunity",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Consideration",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:consideration",
+                "choiceIndex": 4,
+                "choiceText": "Consideration",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "do you have any previous __________ in this field? (ประสบการณ์)||experience|knowledge|leadership|skill|strength",
+              "questionText": "Do you have any previous __________ in this field? (ประสบการณ์)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Skill",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Strength",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Knowledge",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Leadership",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Experience",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:experience",
+                "choiceIndex": 4,
+                "choiceText": "Experience",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "you should __________ for this new job position. (สมัคร (งาน))||apply|communicate|develop|graduate|hire",
+              "questionText": "You should __________ for this new job position. (สมัคร (งาน))",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Communicate",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Apply",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Graduate",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Hire",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Develop",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:apply",
+                "choiceIndex": 1,
+                "choiceText": "Apply",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'immediately' (adverb) หมายถึง?||ทันที|ทางเทคนิค|อย่างชัดเจน|เป็นทางการ|ไม่เป็นทางการ",
+              "questionText": "'Immediately' (Adverb) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทางเทคนิค",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทันที",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "อย่างชัดเจน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ไม่เป็นทางการ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทันที",
+                "choiceIndex": 1,
+                "choiceText": "ทันที",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "the company plans to __________ five new employees next quarter. (จ้างงาน)||allow|apply|communicate|develop|hire",
+              "questionText": "The company plans to __________ five new employees next quarter. (จ้างงาน)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Hire",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Apply",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Communicate",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Allow",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Develop",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:hire",
+                "choiceIndex": 0,
+                "choiceText": "Hire",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'certificate' (noun) แปลว่า?||ขั้นตอน|ประกาศนียบัตร|ประวัติย่อ|วิชา|หลักสูตร",
+              "questionText": "'Certificate' (Noun) แปลว่า?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ขั้นตอน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "วิชา",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "หลักสูตร",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ประวัติย่อ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ประกาศนียบัตร",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ประกาศนียบัตร",
+                "choiceIndex": 4,
+                "choiceText": "ประกาศนียบัตร",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "please accept this gift as a token of my __________. (ความซาบซึ้ง, การแสดงความขอบคุณ)||appreciation|consideration|definition|meaning|motivation",
+              "questionText": "Please accept this gift as a token of my __________. (ความซาบซึ้ง, การแสดงความขอบคุณ)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Consideration",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Definition",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Meaning",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Motivation",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Appreciation",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:appreciation",
+                "choiceIndex": 4,
+                "choiceText": "Appreciation",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'apply' (verb) มีความหมายว่าอะไร?||ตรงตามคุณสมบัติ|พัฒนา|สมัคร (งาน)|สำเร็จการศึกษา|เดินทาง",
+              "questionText": "'Apply' (Verb) มีความหมายว่าอะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "สำเร็จการศึกษา",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "สมัคร (งาน)",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ตรงตามคุณสมบัติ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เดินทาง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "พัฒนา",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ตรงตามคุณสมบัติ",
+                "choiceIndex": 2,
+                "choiceText": "ตรงตามคุณสมบัติ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "she is seeking an __________ opportunity abroad this summer. (การฝึกงาน)||education|internship|interview|marketing|training",
+              "questionText": "She is seeking an __________ opportunity abroad this summer. (การฝึกงาน)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Marketing",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Internship",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Interview",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Education",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Training",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:internship",
+                "choiceIndex": 1,
+                "choiceText": "Internship",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "continuous __________ is key to professional growth. (การศึกษา)||education|greeting|internship|interview|training",
+              "questionText": "Continuous __________ is key to professional growth. (การศึกษา)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Greeting",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Training",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Interview",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Internship",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Education",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:education",
+                "choiceIndex": 4,
+                "choiceText": "Education",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'greeting' (noun) คือ?||การทักทาย|การฝึกงาน|การฝึกอบรม|การศึกษา|การสัมภาษณ์",
+              "questionText": "'Greeting' (Noun) คือ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การฝึกอบรม",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การศึกษา",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การสัมภาษณ์",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การทักทาย",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การฝึกงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การทักทาย",
+                "choiceIndex": 3,
+                "choiceText": "การทักทาย",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'education' (noun) คือ?||การตลาด|การฝึกงาน|การฝึกอบรม|การศึกษา|การสัมภาษณ์",
+              "questionText": "'Education' (Noun) คือ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การศึกษา",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การตลาด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การสัมภาษณ์",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การฝึกอบรม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การฝึกงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การศึกษา",
+                "choiceIndex": 0,
+                "choiceText": "การศึกษา",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "many workers are employed at the local car __________. (โรงงาน)||college|company|factory|location|province",
+              "questionText": "Many workers are employed at the local car __________. (โรงงาน)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Factory",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Company",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "College",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Location",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Province",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:factory",
+                "choiceIndex": 0,
+                "choiceText": "Factory",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "please complete this task __________. (ทันที)||clearly|formally|immediately|informally|technically",
+              "questionText": "Please complete this task __________. (ทันที)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Immediately",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Formally",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Clearly",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Technically",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Informally",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:immediately",
+                "choiceIndex": 0,
+                "choiceText": "Immediately",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'hire' (verb) มีความหมายว่า?||จ้างงาน|ตรงตามคุณสมบัติ|พัฒนา|สื่อสาร|อนุญาต",
+              "questionText": "'Hire' (Verb) มีความหมายว่า?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "อนุญาต",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ตรงตามคุณสมบัติ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "สื่อสาร",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "จ้างงาน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "พัฒนา",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:จ้างงาน",
+                "choiceIndex": 3,
+                "choiceText": "จ้างงาน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "she is pursuing a career in __________. (การบัญชี)||accounting|business|education|major|marketing",
+              "questionText": "She is pursuing a career in __________. (การบัญชี)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Education",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Business",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Marketing",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Major",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Accounting",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:accounting",
+                "choiceIndex": 4,
+                "choiceText": "Accounting",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'internship' (noun) หมายถึง?||การตลาด|การฝึกงาน|การฝึกอบรม|การศึกษา|การสัมภาษณ์",
+              "questionText": "'Internship' (Noun) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การตลาด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การสัมภาษณ์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การศึกษา",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การฝึกอบรม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การฝึกงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การฝึกงาน",
+                "choiceIndex": 4,
+                "choiceText": "การฝึกงาน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "please wear __________ attire for the interview. (เป็นทางการ)||formal|industrial|informal|technical|vocational",
+              "questionText": "Please wear __________ attire for the interview. (เป็นทางการ)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Vocational",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Technical",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Informal",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Formal",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Industrial",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:formal",
+                "choiceIndex": 3,
+                "choiceText": "Formal",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'business' (noun) หมายถึง?||จังหวัด|ธุรกิจ|บริษัท|วิทยาลัย|โรงงาน",
+              "questionText": "'Business' (Noun) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "วิทยาลัย",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "บริษัท",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โรงงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ธุรกิจ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "จังหวัด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ธุรกิจ",
+                "choiceIndex": 3,
+                "choiceText": "ธุรกิจ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "she started the presentation with a friendly __________. (การทักทาย)||education|greeting|internship|interview|training",
+              "questionText": "She started the presentation with a friendly __________. (การทักทาย)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Education",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Training",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Greeting",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Internship",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Interview",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:greeting",
+                "choiceIndex": 2,
+                "choiceText": "Greeting",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'experience' (noun) คืออะไร?||ความรู้|ทักษะ|ประสบการณ์|แรงจูงใจ|โอกาส",
+              "questionText": "'Experience' (Noun) คืออะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทักษะ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ประสบการณ์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "แรงจูงใจ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "โอกาส",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ความรู้",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ประสบการณ์",
+                "choiceIndex": 1,
+                "choiceText": "ประสบการณ์",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'college' (noun) คือ?||จังหวัด|บริษัท|วิทยาลัย|สถานที่ตั้ง|โรงงาน",
+              "questionText": "'College' (Noun) คือ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "สถานที่ตั้ง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "โรงงาน",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "วิทยาลัย",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "จังหวัด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "บริษัท",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:วิทยาลัย",
+                "choiceIndex": 2,
+                "choiceText": "วิทยาลัย",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "คำวิเศษณ์ 'clearly' มีความหมายว่า?||ทันที|ทางเทคนิค|อย่างชัดเจน|เป็นทางการ|ไม่เป็นทางการ",
+              "questionText": "คำวิเศษณ์ 'Clearly' มีความหมายว่า?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ไม่เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "อย่างชัดเจน",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทันที",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทางเทคนิค",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "เป็นทางการ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:อย่างชัดเจน",
+                "choiceIndex": 1,
+                "choiceText": "อย่างชัดเจน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'factory' (noun) แปลว่า?||จังหวัด|บริษัท|วิทยาลัย|สถานที่ตั้ง|โรงงาน",
+              "questionText": "'Factory' (Noun) แปลว่า?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "วิทยาลัย",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "จังหวัด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "สถานที่ตั้ง",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "บริษัท",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โรงงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:โรงงาน",
+                "choiceIndex": 4,
+                "choiceText": "โรงงาน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'accounting' หมายถึงอะไร?||การตลาด|การบัญชี|การฝึกอบรม|ความเป็นผู้นำ|ธุรกิจ",
+              "questionText": "'Accounting' หมายถึงอะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การฝึกอบรม",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ธุรกิจ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การตลาด",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การบัญชี",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ความเป็นผู้นำ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การบัญชี",
+                "choiceIndex": 3,
+                "choiceText": "การบัญชี",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'hobby' (noun) แปลว่า?||ความรู้|งานอดิเรก|ภาษา|วิชา|วิชาเอก",
+              "questionText": "'Hobby' (Noun) แปลว่า?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "งานอดิเรก",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "วิชาเอก",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ความรู้",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "วิชา",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ภาษา",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:งานอดิเรก",
+                "choiceIndex": 0,
+                "choiceText": "งานอดิเรก",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "คำคุณศัพท์ 'adaptable' หมายถึง?||ทางอุตสาหกรรม|ทางเทคนิค|ที่ปรับตัวได้|ที่มีระเบียบ|เป็นทางการ",
+              "questionText": "คำคุณศัพท์ 'Adaptable' หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทางอุตสาหกรรม",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ที่มีระเบียบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ที่ปรับตัวได้",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทางเทคนิค",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ที่ปรับตัวได้",
+                "choiceIndex": 3,
+                "choiceText": "ที่ปรับตัวได้",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "reading is his favorite weekend __________. (กิจกรรม)||activity|experience|skill|subject|training",
+              "questionText": "Reading is his favorite weekend __________. (กิจกรรม)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Subject",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Skill",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Experience",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Activity",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Training",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:activity",
+                "choiceIndex": 3,
+                "choiceText": "Activity",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'formal' (adjective) หมายถึง?||ทางอุตสาหกรรม|ทางเทคนิค|อาชีวศึกษา|เป็นทางการ|ไม่เป็นทางการ",
+              "questionText": "'Formal' (Adjective) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทางเทคนิค",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ไม่เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทางอุตสาหกรรม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "อาชีวศึกษา",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เป็นทางการ",
+                "choiceIndex": 0,
+                "choiceText": "เป็นทางการ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "i am very __________ about starting my new job tomorrow. (รู้สึกตื่นเต้น)||excited|formal|industrial|organized|vocational",
+              "questionText": "I am very __________ about starting my new job tomorrow. (รู้สึกตื่นเต้น)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Organized",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Vocational",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Formal",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Industrial",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Excited",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:excited",
+                "choiceIndex": 4,
+                "choiceText": "Excited",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "he will __________ with a bachelor’s degree next month. (สำเร็จการศึกษา)||apply|graduate|introduce|match|travel",
+              "questionText": "He will __________ with a Bachelor’s degree next month. (สำเร็จการศึกษา)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Match",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Graduate",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Apply",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Travel",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Introduce",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:graduate",
+                "choiceIndex": 1,
+                "choiceText": "Graduate",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "it is important to __________ effectively with your teammates. (สื่อสาร)||apply|communicate|graduate|hire|introduce",
+              "questionText": "It is important to __________ effectively with your teammates. (สื่อสาร)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Apply",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Introduce",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Hire",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Communicate",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Graduate",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:communicate",
+                "choiceIndex": 3,
+                "choiceText": "Communicate",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "the team meeting today was quite __________, just a casual chat. (ไม่เป็นทางการ)||excited|formal|informal|organized|technical",
+              "questionText": "The team meeting today was quite __________, just a casual chat. (ไม่เป็นทางการ)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Technical",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Formal",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Excited",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Informal",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Organized",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:informal",
+                "choiceIndex": 3,
+                "choiceText": "Informal",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "the manager will __________ staff to take a break. (อนุญาต)||allow|develop|introduce|match|travel",
+              "questionText": "The manager will __________ staff to take a break. (อนุญาต)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Allow",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Introduce",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Travel",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Match",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Develop",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:allow",
+                "choiceIndex": 0,
+                "choiceText": "Allow",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "we need to __________ a new strategy for the next quarter. (พัฒนา)||allow|develop|hire|match|travel",
+              "questionText": "We need to __________ a new strategy for the next quarter. (พัฒนา)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Hire",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Travel",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Develop",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Match",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Allow",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:develop",
+                "choiceIndex": 2,
+                "choiceText": "Develop",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "คำแปลที่ถูกต้องของ 'activity' คือ?||กิจกรรม|ทักษะ|ผลลัพธ์|วิชาเอก|โอกาส",
+              "questionText": "คำแปลที่ถูกต้องของ 'Activity' คือ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทักษะ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ผลลัพธ์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "วิชาเอก",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "กิจกรรม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โอกาส",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:กิจกรรม",
+                "choiceIndex": 3,
+                "choiceText": "กิจกรรม",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "a successful employee must be __________ to changes in the workplace. (ที่ปรับตัวได้)||adaptable|excited|formal|industrial|technical",
+              "questionText": "A successful employee must be __________ to changes in the workplace. (ที่ปรับตัวได้)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Adaptable",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Technical",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Excited",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Formal",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Industrial",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:adaptable",
+                "choiceIndex": 0,
+                "choiceText": "Adaptable",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "'graduate' (verb) หมายถึง?||จ้างงาน|ท่องเที่ยว|สมัคร (งาน)|สำเร็จการศึกษา|แนะนำตัว",
+              "questionText": "'Graduate' (Verb) หมายถึง?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ท่องเที่ยว",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "จ้างงาน",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "สมัคร (งาน)",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "สำเร็จการศึกษา",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "แนะนำตัว",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:สำเร็จการศึกษา",
+                "choiceIndex": 3,
+                "choiceText": "สำเร็จการศึกษา",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "she decided to start her own small __________. (ธุรกิจ)||business|college|company|factory|province",
+              "questionText": "She decided to start her own small __________. (ธุรกิจ)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Business",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Province",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Factory",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "College",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Company",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:business",
+                "choiceIndex": 0,
+                "choiceText": "Business",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "the country is focusing on the __________ sector for economic growth. (ทางอุตสาหกรรม)||adaptable|formal|industrial|technical|vocational",
+              "questionText": "The country is focusing on the __________ sector for economic growth. (ทางอุตสาหกรรม)",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Formal",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Technical",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Industrial",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Adaptable",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Vocational",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:industrial",
+                "choiceIndex": 2,
+                "choiceText": "Industrial",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

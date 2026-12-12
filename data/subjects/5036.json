@@ -1,0 +1,4028 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "5036",
+  "subjectCode": "NT29",
+  "updatedAt": 1797086520580,
+  "quizzes": {
+    "636573": {
+      "quizId": "636573",
+      "lessonId": null,
+      "lessonTitle": "หน่วยที่ 1 การเตรียมและการวางแผนโครงงาน (สป.1-4) - แบบทดสอบก่อนเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797083398980,
+      "passedAnswerSets": [
+        {
+          "id": "1797083398973",
+          "savedAt": 1797083398973,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "empathize มีจุดประสงค์หลักเพื่ออะไร||ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบโลโก้|เขียนโค้ดโปรแกรม|เข้าใจผู้ใช้งานและปัญหาที่แท้จริง=>txt:เข้าใจผู้ใช้งานและปัญหาที่แท้จริง\nhmw statement ใช้สำหรับอะไร||ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it|ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบสี|เขียนโค้ด=>txt:ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it\nmoscow ใช้ในขั้นตอนไหน||define เพื่อเขียนปัญหา|empathize เพื่อสัมภาษณ์|ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์|prototype เพื่อสร้างระบบ|test เพื่อทดสอบระบบ=>txt:ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์\nwireframe และ mockup ถูกสร้างในขั้นตอนไหน||define|deploy|empathize|prototype|test=>txt:prototype\nขั้นตอนแรกของ design thinking คือข้อใด||define|empathize|ideate|prototype|test=>txt:empathize\nข้อใดคือจุดเริ่มต้นของการทำโครงงาน it ที่ถูกต้อง||การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี|การทดสอบระบบ|การออกแบบหน้าจอ|การเขียนโปรแกรมทันที|การเลือกสีของระบบ=>txt:การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี\nข้อใดคือประเภทของโครงงาน it||หนังสือ นิตยสาร และโปสเตอร์|ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ|เกม ภาพยนตร์ และเพลง|เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ|โลโก้ แบนเนอร์ และอินโฟกราฟิก=>txt:เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ\nข้อใดคือรูปแบบของ user story ที่ถูกต้อง||ผู้ใช้ต้องพอใจ|ระบบต้องทำงานเร็ว|แอปต้องใช้ง่าย|โปรแกรมต้องสวย|ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]=>txt:ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]\nข้อใดคือองค์ประกอบของ it proposal||ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน|รูปภาพตกแต่ง|สีของระบบ|อธิปรายผล|โลโก้บริษัท=>txt:ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน\nข้อใดคือเครื่องมือที่ใช้ในขั้น empathize||การทำ animation|การสร้างแอป|การสัมภาษณ์และแบบสอบถาม|การออกแบบโลโก้|การเขียนโค้ด=>txt:การสัมภาษณ์และแบบสอบถาม",
+          "questions": [
+            {
+              "signature": "ข้อใดคือจุดเริ่มต้นของการทำโครงงาน it ที่ถูกต้อง||การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี|การทดสอบระบบ|การออกแบบหน้าจอ|การเขียนโปรแกรมทันที|การเลือกสีของระบบ",
+              "questionText": "ข้อใดคือจุดเริ่มต้นของการทำโครงงาน IT ที่ถูกต้อง",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การเลือกสีของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การเขียนโปรแกรมทันที",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การออกแบบหน้าจอ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+                "choiceIndex": 4,
+                "choiceText": "การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ขั้นตอนแรกของ design thinking คือข้อใด||define|empathize|ideate|prototype|test",
+              "questionText": "ขั้นตอนแรกของ Design Thinking คือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Ideate",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Prototype",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Test",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Empathize",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Define",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:empathize",
+                "choiceIndex": 3,
+                "choiceText": "Empathize",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "empathize มีจุดประสงค์หลักเพื่ออะไร||ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบโลโก้|เขียนโค้ดโปรแกรม|เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+              "questionText": "Empathize มีจุดประสงค์หลักเพื่ออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ออกแบบโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "สร้างฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "เขียนโค้ดโปรแกรม",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+                "choiceIndex": 3,
+                "choiceText": "เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือรูปแบบของ user story ที่ถูกต้อง||ผู้ใช้ต้องพอใจ|ระบบต้องทำงานเร็ว|แอปต้องใช้ง่าย|โปรแกรมต้องสวย|ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+              "questionText": "ข้อใดคือรูปแบบของ User Story ที่ถูกต้อง",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ผู้ใช้ต้องพอใจ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โปรแกรมต้องสวย",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "แอปต้องใช้ง่าย",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ระบบต้องทำงานเร็ว",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+                "choiceIndex": 1,
+                "choiceText": "ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "hmw statement ใช้สำหรับอะไร||ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it|ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบสี|เขียนโค้ด",
+              "questionText": "HMW Statement ใช้สำหรับอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ออกแบบสี",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "สร้างฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย IT",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "เขียนโค้ด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it",
+                "choiceIndex": 3,
+                "choiceText": "ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย IT",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือเครื่องมือที่ใช้ในขั้น empathize||การทำ animation|การสร้างแอป|การสัมภาษณ์และแบบสอบถาม|การออกแบบโลโก้|การเขียนโค้ด",
+              "questionText": "ข้อใดคือเครื่องมือที่ใช้ในขั้น Empathize",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การออกแบบโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การทำ Animation",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การสร้างแอป",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การสัมภาษณ์และแบบสอบถาม",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การสัมภาษณ์และแบบสอบถาม",
+                "choiceIndex": 4,
+                "choiceText": "การสัมภาษณ์และแบบสอบถาม",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "moscow ใช้ในขั้นตอนไหน||define เพื่อเขียนปัญหา|empathize เพื่อสัมภาษณ์|ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์|prototype เพื่อสร้างระบบ|test เพื่อทดสอบระบบ",
+              "questionText": "MoSCoW ใช้ในขั้นตอนไหน",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Define เพื่อเขียนปัญหา",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Empathize เพื่อสัมภาษณ์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Test เพื่อทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Prototype เพื่อสร้างระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+                "choiceIndex": 4,
+                "choiceText": "Ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือประเภทของโครงงาน it||หนังสือ นิตยสาร และโปสเตอร์|ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ|เกม ภาพยนตร์ และเพลง|เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ|โลโก้ แบนเนอร์ และอินโฟกราฟิก",
+              "questionText": "ข้อใดคือประเภทของโครงงาน IT",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "เกม ภาพยนตร์ และเพลง",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "หนังสือ นิตยสาร และโปสเตอร์",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "โลโก้ แบนเนอร์ และอินโฟกราฟิก",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+                "choiceIndex": 0,
+                "choiceText": "เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือองค์ประกอบของ it proposal||ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน|รูปภาพตกแต่ง|สีของระบบ|อธิปรายผล|โลโก้บริษัท",
+              "questionText": "ข้อใดคือองค์ประกอบของ IT Proposal",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "อธิปรายผล",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โลโก้บริษัท",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "สีของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "รูปภาพตกแต่ง",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+                "choiceIndex": 0,
+                "choiceText": "ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "wireframe และ mockup ถูกสร้างในขั้นตอนไหน||define|deploy|empathize|prototype|test",
+              "questionText": "Wireframe และ Mockup ถูกสร้างในขั้นตอนไหน",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Define",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Prototype",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Test",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Deploy",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Empathize",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:prototype",
+                "choiceIndex": 1,
+                "choiceText": "Prototype",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636581": {
+      "quizId": "636581",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบหลังเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797083570086,
+      "passedAnswerSets": [
+        {
+          "id": "1797083570078",
+          "savedAt": 1797083570078,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "empathize มีจุดประสงค์หลักเพื่ออะไร||ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบโลโก้|เขียนโค้ดโปรแกรม|เข้าใจผู้ใช้งานและปัญหาที่แท้จริง=>txt:เข้าใจผู้ใช้งานและปัญหาที่แท้จริง\nhmw statement ใช้สำหรับอะไร||ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it|ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบสี|เขียนโค้ด=>txt:ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it\nmoscow ใช้ในขั้นตอนไหน||define เพื่อเขียนปัญหา|empathize เพื่อสัมภาษณ์|ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์|prototype เพื่อสร้างระบบ|test เพื่อทดสอบระบบ=>txt:ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์\nwireframe และ mockup ถูกสร้างในขั้นตอนไหน||define|deploy|empathize|prototype|test=>txt:prototype\nขั้นตอนแรกของ design thinking คือข้อใด||define|empathize|ideate|prototype|test=>txt:empathize\nข้อใดคือจุดเริ่มต้นของการทำโครงงาน it ที่ถูกต้อง||การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี|การทดสอบระบบ|การออกแบบหน้าจอ|การเขียนโปรแกรมทันที|การเลือกสีของระบบ=>txt:การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี\nข้อใดคือประเภทของโครงงาน it||หนังสือ นิตยสาร และโปสเตอร์|ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ|เกม ภาพยนตร์ และเพลง|เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ|โลโก้ แบนเนอร์ และอินโฟกราฟิก=>txt:เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ\nข้อใดคือรูปแบบของ user story ที่ถูกต้อง||ผู้ใช้ต้องพอใจ|ระบบต้องทำงานเร็ว|แอปต้องใช้ง่าย|โปรแกรมต้องสวย|ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]=>txt:ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]\nข้อใดคือองค์ประกอบของ it proposal||ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน|รูปภาพตกแต่ง|สีของระบบ|อธิปรายผล|โลโก้บริษัท=>txt:ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน\nข้อใดคือเครื่องมือที่ใช้ในขั้น empathize||การทำ animation|การสร้างแอป|การสัมภาษณ์และแบบสอบถาม|การออกแบบโลโก้|การเขียนโค้ด=>txt:การสัมภาษณ์และแบบสอบถาม",
+          "questions": [
+            {
+              "signature": "ข้อใดคือจุดเริ่มต้นของการทำโครงงาน it ที่ถูกต้อง||การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี|การทดสอบระบบ|การออกแบบหน้าจอ|การเขียนโปรแกรมทันที|การเลือกสีของระบบ",
+              "questionText": "ข้อใดคือจุดเริ่มต้นของการทำโครงงาน IT ที่ถูกต้อง",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การเขียนโปรแกรมทันที",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเลือกสีของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การออกแบบหน้าจอ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+                "choiceIndex": 1,
+                "choiceText": "การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ขั้นตอนแรกของ design thinking คือข้อใด||define|empathize|ideate|prototype|test",
+              "questionText": "ขั้นตอนแรกของ Design Thinking คือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Prototype",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Ideate",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Test",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Empathize",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Define",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:empathize",
+                "choiceIndex": 3,
+                "choiceText": "Empathize",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "empathize มีจุดประสงค์หลักเพื่ออะไร||ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบโลโก้|เขียนโค้ดโปรแกรม|เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+              "questionText": "Empathize มีจุดประสงค์หลักเพื่ออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เขียนโค้ดโปรแกรม",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ออกแบบโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "สร้างฐานข้อมูล",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+                "choiceIndex": 1,
+                "choiceText": "เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือรูปแบบของ user story ที่ถูกต้อง||ผู้ใช้ต้องพอใจ|ระบบต้องทำงานเร็ว|แอปต้องใช้ง่าย|โปรแกรมต้องสวย|ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+              "questionText": "ข้อใดคือรูปแบบของ User Story ที่ถูกต้อง",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ผู้ใช้ต้องพอใจ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "โปรแกรมต้องสวย",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "แอปต้องใช้ง่าย",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ระบบต้องทำงานเร็ว",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+                "choiceIndex": 4,
+                "choiceText": "ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "hmw statement ใช้สำหรับอะไร||ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it|ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบสี|เขียนโค้ด",
+              "questionText": "HMW Statement ใช้สำหรับอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ออกแบบสี",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "เขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "สร้างฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย IT",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it",
+                "choiceIndex": 4,
+                "choiceText": "ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย IT",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือเครื่องมือที่ใช้ในขั้น empathize||การทำ animation|การสร้างแอป|การสัมภาษณ์และแบบสอบถาม|การออกแบบโลโก้|การเขียนโค้ด",
+              "questionText": "ข้อใดคือเครื่องมือที่ใช้ในขั้น Empathize",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การออกแบบโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การทำ Animation",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การสัมภาษณ์และแบบสอบถาม",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การสร้างแอป",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การสัมภาษณ์และแบบสอบถาม",
+                "choiceIndex": 2,
+                "choiceText": "การสัมภาษณ์และแบบสอบถาม",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "moscow ใช้ในขั้นตอนไหน||define เพื่อเขียนปัญหา|empathize เพื่อสัมภาษณ์|ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์|prototype เพื่อสร้างระบบ|test เพื่อทดสอบระบบ",
+              "questionText": "MoSCoW ใช้ในขั้นตอนไหน",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Empathize เพื่อสัมภาษณ์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Define เพื่อเขียนปัญหา",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Test เพื่อทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Prototype เพื่อสร้างระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+                "choiceIndex": 0,
+                "choiceText": "Ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือประเภทของโครงงาน it||หนังสือ นิตยสาร และโปสเตอร์|ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ|เกม ภาพยนตร์ และเพลง|เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ|โลโก้ แบนเนอร์ และอินโฟกราฟิก",
+              "questionText": "ข้อใดคือประเภทของโครงงาน IT",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เกม ภาพยนตร์ และเพลง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "หนังสือ นิตยสาร และโปสเตอร์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โลโก้ แบนเนอร์ และอินโฟกราฟิก",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+                "choiceIndex": 3,
+                "choiceText": "เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือองค์ประกอบของ it proposal||ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน|รูปภาพตกแต่ง|สีของระบบ|อธิปรายผล|โลโก้บริษัท",
+              "questionText": "ข้อใดคือองค์ประกอบของ IT Proposal",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "อธิปรายผล",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "สีของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "รูปภาพตกแต่ง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โลโก้บริษัท",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+                "choiceIndex": 2,
+                "choiceText": "ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "wireframe และ mockup ถูกสร้างในขั้นตอนไหน||define|deploy|empathize|prototype|test",
+              "questionText": "Wireframe และ Mockup ถูกสร้างในขั้นตอนไหน",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Prototype",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Deploy",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Test",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Define",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Empathize",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:prototype",
+                "choiceIndex": 0,
+                "choiceText": "Prototype",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636757": {
+      "quizId": "636757",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบก่อนเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797083698006,
+      "passedAnswerSets": [
+        {
+          "id": "1797083697999",
+          "savedAt": 1797083697999,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "activity diagram มีหน้าที่อะไร||รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|แสดงโครงสร้างข้อมูล|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ=>txt:แสดงลำดับขั้นตอนการทำงานของระบบ\nclass diagram ใช้แสดงอะไร||การจัดหน้าระบบ|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ=>txt:โครงสร้างของคลาสและความสัมพันธ์ในระบบ\nfunctional requirements คืออะไร||การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความสวยงามของระบบ|สิ่งที่ระบบต้องสามารถทำงานได้|โครงสร้างฐานข้อมูล=>txt:สิ่งที่ระบบต้องสามารถทำงานได้\nnon-functional requirements เกี่ยวข้องกับข้อใด||การวาดแผนผัง|การสร้างโลโก้|การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ=>txt:ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ\nui design ระดับใดที่เน้นการวาง layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?||backend api design|hi-fi mockup|interactive prototype|lo-fi wireframe|sql schema design=>txt:lo-fi wireframe\nuse case diagram ใช้แสดงอะไร||รายงานผลการทำงาน|ออกแบบแนวคิดระบบ|โครงสร้างฐานข้อมูล|โครงสร้างระบบย่อย|ใครสามารถทำอะไรได้ในระบบ=>txt:ใครสามารถทำอะไรได้ในระบบ\nwireframe อยู่ในขั้นตอนไหนของการพัฒนา||coding|deployment|maintenance|testing|ui design=>txt:ui design\nขั้นตอนแรกของการดำเนินโครงงาน it คือข้อใด||deploy|system analysis (วิเคราะห์ระบบ)|system design|system design|testing=>txt:system analysis (วิเคราะห์ระบบ)\nข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล||กำหนด entity และ attribute|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ=>txt:กำหนด entity และ attribute\nในขั้นตอนการพัฒนา (development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?||deploy งานขึ้น server จริง|ตั้งค่า project & environment เช่น ติดตั้ง framework และ github|ทดสอบ unit test & integration test|พัฒนา frontend ตาม wireframe|เขียนคู่มือการใช้งาน (user manual)=>txt:ตั้งค่า project & environment เช่น ติดตั้ง framework และ github",
+          "questions": [
+            {
+              "signature": "ขั้นตอนแรกของการดำเนินโครงงาน it คือข้อใด||deploy|system analysis (วิเคราะห์ระบบ)|system design|system design|testing",
+              "questionText": "ขั้นตอนแรกของการดำเนินโครงงาน IT คือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "System Design",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "System Analysis (วิเคราะห์ระบบ)",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "System Design",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Testing",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Deploy",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:system analysis (วิเคราะห์ระบบ)",
+                "choiceIndex": 1,
+                "choiceText": "System Analysis (วิเคราะห์ระบบ)",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "functional requirements คืออะไร||การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความสวยงามของระบบ|สิ่งที่ระบบต้องสามารถทำงานได้|โครงสร้างฐานข้อมูล",
+              "questionText": "Functional Requirements คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ความสวยงามของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การเพิ่มฟีเจอร์ใหม่",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "สิ่งที่ระบบต้องสามารถทำงานได้",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "โครงสร้างฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:สิ่งที่ระบบต้องสามารถทำงานได้",
+                "choiceIndex": 2,
+                "choiceText": "สิ่งที่ระบบต้องสามารถทำงานได้",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "non-functional requirements เกี่ยวข้องกับข้อใด||การวาดแผนผัง|การสร้างโลโก้|การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+              "questionText": "Non-Functional Requirements เกี่ยวข้องกับข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การสร้างโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การวาดแผนผัง",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเพิ่มฟีเจอร์ใหม่",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+                "choiceIndex": 4,
+                "choiceText": "ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "use case diagram ใช้แสดงอะไร||รายงานผลการทำงาน|ออกแบบแนวคิดระบบ|โครงสร้างฐานข้อมูล|โครงสร้างระบบย่อย|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "Use Case Diagram ใช้แสดงอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "โครงสร้างระบบย่อย",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "โครงสร้างฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ออกแบบแนวคิดระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ใครสามารถทำอะไรได้ในระบบ",
+                "choiceIndex": 2,
+                "choiceText": "ใครสามารถทำอะไรได้ในระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "activity diagram มีหน้าที่อะไร||รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|แสดงโครงสร้างข้อมูล|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "Activity Diagram มีหน้าที่อะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "แสดงโครงสร้างข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:แสดงลำดับขั้นตอนการทำงานของระบบ",
+                "choiceIndex": 1,
+                "choiceText": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "class diagram ใช้แสดงอะไร||การจัดหน้าระบบ|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "Class Diagram ใช้แสดงอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การจัดหน้าระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                "choiceIndex": 2,
+                "choiceText": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล||กำหนด entity และ attribute|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "ข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "กำหนด Entity และ Attribute",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:กำหนด entity และ attribute",
+                "choiceIndex": 2,
+                "choiceText": "กำหนด Entity และ Attribute",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "wireframe อยู่ในขั้นตอนไหนของการพัฒนา||coding|deployment|maintenance|testing|ui design",
+              "questionText": "Wireframe อยู่ในขั้นตอนไหนของการพัฒนา",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "UI Design",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Testing",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Maintenance",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Coding",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Deployment",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ui design",
+                "choiceIndex": 0,
+                "choiceText": "UI Design",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ในขั้นตอนการพัฒนา (development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?||deploy งานขึ้น server จริง|ตั้งค่า project & environment เช่น ติดตั้ง framework และ github|ทดสอบ unit test & integration test|พัฒนา frontend ตาม wireframe|เขียนคู่มือการใช้งาน (user manual)",
+              "questionText": "ในขั้นตอนการพัฒนา (Development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เขียนคู่มือการใช้งาน (User Manual)",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "พัฒนา Frontend ตาม Wireframe",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Deploy งานขึ้น Server จริง",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบ Unit Test & Integration Test",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ตั้งค่า Project & Environment เช่น ติดตั้ง Framework และ GitHub",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ตั้งค่า project & environment เช่น ติดตั้ง framework และ github",
+                "choiceIndex": 4,
+                "choiceText": "ตั้งค่า Project & Environment เช่น ติดตั้ง Framework และ GitHub",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ui design ระดับใดที่เน้นการวาง layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?||backend api design|hi-fi mockup|interactive prototype|lo-fi wireframe|sql schema design",
+              "questionText": "UI Design ระดับใดที่เน้นการวาง Layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Lo-Fi Wireframe",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Interactive Prototype",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Backend API Design",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "SQL Schema Design",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Hi-Fi Mockup",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:lo-fi wireframe",
+                "choiceIndex": 0,
+                "choiceText": "Lo-Fi Wireframe",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636765": {
+      "quizId": "636765",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบหลังเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797083854215,
+      "passedAnswerSets": [
+        {
+          "id": "1797083854214",
+          "savedAt": 1797083854214,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "activity diagram มีหน้าที่อะไร||รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|แสดงโครงสร้างข้อมูล|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ=>txt:แสดงลำดับขั้นตอนการทำงานของระบบ\nclass diagram ใช้แสดงอะไร||การจัดหน้าระบบ|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ=>txt:โครงสร้างของคลาสและความสัมพันธ์ในระบบ\nfunctional requirements คืออะไร||การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความสวยงามของระบบ|สิ่งที่ระบบต้องสามารถทำงานได้|โครงสร้างฐานข้อมูล=>txt:สิ่งที่ระบบต้องสามารถทำงานได้\nnon-functional requirements เกี่ยวข้องกับข้อใด||การวาดแผนผัง|การสร้างโลโก้|การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ=>txt:ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ\nui design ระดับใดที่เน้นการวาง layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?||backend api design|hi-fi mockup|interactive prototype|lo-fi wireframe|sql schema design=>txt:lo-fi wireframe\nuse case diagram ใช้แสดงอะไร||รายงานผลการทำงาน|ออกแบบแนวคิดระบบ|โครงสร้างฐานข้อมูล|โครงสร้างระบบย่อย|ใครสามารถทำอะไรได้ในระบบ=>txt:ใครสามารถทำอะไรได้ในระบบ\nwireframe อยู่ในขั้นตอนไหนของการพัฒนา||coding|deployment|maintenance|testing|ui design=>txt:ui design\nขั้นตอนแรกของการดำเนินโครงงาน it คือข้อใด||deploy|system analysis (วิเคราะห์ระบบ)|system design|system design|testing=>txt:system analysis (วิเคราะห์ระบบ)\nข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล||กำหนด entity และ attribute|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ=>txt:กำหนด entity และ attribute\nในขั้นตอนการพัฒนา (development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?||deploy งานขึ้น server จริง|ตั้งค่า project & environment เช่น ติดตั้ง framework และ github|ทดสอบ unit test & integration test|พัฒนา frontend ตาม wireframe|เขียนคู่มือการใช้งาน (user manual)=>txt:ตั้งค่า project & environment เช่น ติดตั้ง framework และ github",
+          "questions": [
+            {
+              "signature": "ขั้นตอนแรกของการดำเนินโครงงาน it คือข้อใด||deploy|system analysis (วิเคราะห์ระบบ)|system design|system design|testing",
+              "questionText": "ขั้นตอนแรกของการดำเนินโครงงาน IT คือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "System Design",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Testing",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Deploy",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "System Analysis (วิเคราะห์ระบบ)",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "System Design",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:system analysis (วิเคราะห์ระบบ)",
+                "choiceIndex": 3,
+                "choiceText": "System Analysis (วิเคราะห์ระบบ)",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "functional requirements คืออะไร||การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความสวยงามของระบบ|สิ่งที่ระบบต้องสามารถทำงานได้|โครงสร้างฐานข้อมูล",
+              "questionText": "Functional Requirements คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การเพิ่มฟีเจอร์ใหม่",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "สิ่งที่ระบบต้องสามารถทำงานได้",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ความสวยงามของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โครงสร้างฐานข้อมูล",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:สิ่งที่ระบบต้องสามารถทำงานได้",
+                "choiceIndex": 2,
+                "choiceText": "สิ่งที่ระบบต้องสามารถทำงานได้",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "non-functional requirements เกี่ยวข้องกับข้อใด||การวาดแผนผัง|การสร้างโลโก้|การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+              "questionText": "Non-Functional Requirements เกี่ยวข้องกับข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การวาดแผนผัง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การสร้างโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การเพิ่มฟีเจอร์ใหม่",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+                "choiceIndex": 4,
+                "choiceText": "ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "use case diagram ใช้แสดงอะไร||รายงานผลการทำงาน|ออกแบบแนวคิดระบบ|โครงสร้างฐานข้อมูล|โครงสร้างระบบย่อย|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "Use Case Diagram ใช้แสดงอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "โครงสร้างฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "โครงสร้างระบบย่อย",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ออกแบบแนวคิดระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ใครสามารถทำอะไรได้ในระบบ",
+                "choiceIndex": 1,
+                "choiceText": "ใครสามารถทำอะไรได้ในระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "activity diagram มีหน้าที่อะไร||รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|แสดงโครงสร้างข้อมูล|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "Activity Diagram มีหน้าที่อะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "แสดงโครงสร้างข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:แสดงลำดับขั้นตอนการทำงานของระบบ",
+                "choiceIndex": 1,
+                "choiceText": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "class diagram ใช้แสดงอะไร||การจัดหน้าระบบ|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "Class Diagram ใช้แสดงอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การจัดหน้าระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                "choiceIndex": 4,
+                "choiceText": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล||กำหนด entity และ attribute|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+              "questionText": "ข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "รายงานผลการทำงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "กำหนด Entity และ Attribute",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ใครสามารถทำอะไรได้ในระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:กำหนด entity และ attribute",
+                "choiceIndex": 1,
+                "choiceText": "กำหนด Entity และ Attribute",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "wireframe อยู่ในขั้นตอนไหนของการพัฒนา||coding|deployment|maintenance|testing|ui design",
+              "questionText": "Wireframe อยู่ในขั้นตอนไหนของการพัฒนา",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "UI Design",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Maintenance",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Testing",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Coding",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Deployment",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ui design",
+                "choiceIndex": 0,
+                "choiceText": "UI Design",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ในขั้นตอนการพัฒนา (development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?||deploy งานขึ้น server จริง|ตั้งค่า project & environment เช่น ติดตั้ง framework และ github|ทดสอบ unit test & integration test|พัฒนา frontend ตาม wireframe|เขียนคู่มือการใช้งาน (user manual)",
+              "questionText": "ในขั้นตอนการพัฒนา (Development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เขียนคู่มือการใช้งาน (User Manual)",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Deploy งานขึ้น Server จริง",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ตั้งค่า Project & Environment เช่น ติดตั้ง Framework และ GitHub",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "พัฒนา Frontend ตาม Wireframe",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบ Unit Test & Integration Test",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ตั้งค่า project & environment เช่น ติดตั้ง framework และ github",
+                "choiceIndex": 2,
+                "choiceText": "ตั้งค่า Project & Environment เช่น ติดตั้ง Framework และ GitHub",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ui design ระดับใดที่เน้นการวาง layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?||backend api design|hi-fi mockup|interactive prototype|lo-fi wireframe|sql schema design",
+              "questionText": "UI Design ระดับใดที่เน้นการวาง Layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Backend API Design",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Hi-Fi Mockup",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "SQL Schema Design",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Interactive Prototype",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Lo-Fi Wireframe",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:lo-fi wireframe",
+                "choiceIndex": 4,
+                "choiceText": "Lo-Fi Wireframe",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636769": {
+      "quizId": "636769",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบก่อนเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797083982402,
+      "passedAnswerSets": [
+        {
+          "id": "1797083982401",
+          "savedAt": 1797083982401,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "integration testing ใช้สำหรับอะไร||ทดสอบ ui อย่างเดียว|ทดสอบการทำงานร่วมกันของแต่ละ module|ทดสอบตัวอักษร|ทดสอบภาพ|ทดสอบสีของระบบ=>txt:ทดสอบการทำงานร่วมกันของแต่ละ module\nsystem testing คืออะไร||ทดสอบทั้งระบบตาม requirement|ทดสอบเฉพาะ backend|ทดสอบเฉพาะ frontend|ทดสอบเฉพาะ ui|ทดสอบเฉพาะฐานข้อมูล=>txt:ทดสอบทั้งระบบตาม requirement\ntest case คืออะไร||รูปภาพระบบ|สีของเว็บไซต์|เอกสารที่ระบุ input, expected output และผลลัพธ์จริง|โค้ดโปรแกรม|โปรแกรมทดสอบ=>txt:เอกสารที่ระบุ input, expected output และผลลัพธ์จริง\nuat (user acceptance testing) คืออะไร||ทดสอบฐานข้อมูล|ทดสอบภาพ|ทดสอบสี|ทดสอบโค้ด|ให้ผู้ใช้จริงทดลองใช้งานระบบ=>txt:ให้ผู้ใช้จริงทดลองใช้งานระบบ\nunit testing คือการทดสอบแบบใด||ทดสอบกับผู้ใช้จริง|ทดสอบความปลอดภัย|ทดสอบความเร็ว|ทดสอบทั้งระบบพร้อมกัน|ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน=>txt:ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน\nการทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?||cross-browser testing|crud validation|functional testing|load testing|white box testing=>txt:load testing\nขั้นตอนแรกของการ debugging คืออะไร||deploy ระบบ|fix แก้ไขโค้ด|reproduce ทำให้เกิด bug ซ้ำได้|test ใหม่|เขียนโปรแกรม=>txt:reproduce ทำให้เกิด bug ซ้ำได้\nสถานะของ bug แบบใดหมายถึง “กำลังแก้ไข”||closed|done|in progress|open|resolved=>txt:in progress\nสถาปัตยกรรมการทดสอบแบบ 'black box testing' มีลักษณะเด่นอย่างไร?||การทดสอบที่ใช้เครื่องมือ postman เพียงอย่างเดียว|ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน|ทดสอบเฉพาะส่วนของฐานข้อมูล (database) เท่านั้น|ทดสอบโดยการอ่านโค้ดและวิเคราะห์ logic ภายใน|เป็นการทดสอบเฉพาะความปลอดภัยของระบบ=>txt:ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน\nในรายงาน bug สถานะ 'resolved' หมายถึงอะไร?||bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ|bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว|นักพัฒนากำลังดำเนินการแก้ไขโค้ด|พบ bug แล้วและกำลังบันทึกเข้าระบบ|แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ=>txt:แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+          "questions": [
+            {
+              "signature": "สถาปัตยกรรมการทดสอบแบบ 'black box testing' มีลักษณะเด่นอย่างไร?||การทดสอบที่ใช้เครื่องมือ postman เพียงอย่างเดียว|ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน|ทดสอบเฉพาะส่วนของฐานข้อมูล (database) เท่านั้น|ทดสอบโดยการอ่านโค้ดและวิเคราะห์ logic ภายใน|เป็นการทดสอบเฉพาะความปลอดภัยของระบบ",
+              "questionText": "สถาปัตยกรรมการทดสอบแบบ 'Black Box Testing' มีลักษณะเด่นอย่างไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบเฉพาะส่วนของฐานข้อมูล (Database) เท่านั้น",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบโดยการอ่านโค้ดและวิเคราะห์ Logic ภายใน",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบจากหน้าจอ (UI) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เป็นการทดสอบเฉพาะความปลอดภัยของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การทดสอบที่ใช้เครื่องมือ Postman เพียงอย่างเดียว",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+                "choiceIndex": 2,
+                "choiceText": "ทดสอบจากหน้าจอ (UI) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "unit testing คือการทดสอบแบบใด||ทดสอบกับผู้ใช้จริง|ทดสอบความปลอดภัย|ทดสอบความเร็ว|ทดสอบทั้งระบบพร้อมกัน|ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+              "questionText": "Unit Testing คือการทดสอบแบบใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบทั้งระบบพร้อมกัน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบความปลอดภัย",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบความเร็ว",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบกับผู้ใช้จริง",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+                "choiceIndex": 1,
+                "choiceText": "ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "integration testing ใช้สำหรับอะไร||ทดสอบ ui อย่างเดียว|ทดสอบการทำงานร่วมกันของแต่ละ module|ทดสอบตัวอักษร|ทดสอบภาพ|ทดสอบสีของระบบ",
+              "questionText": "Integration Testing ใช้สำหรับอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบการทำงานร่วมกันของแต่ละ Module",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบตัวอักษร",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบสีของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบภาพ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบ UI อย่างเดียว",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบการทำงานร่วมกันของแต่ละ module",
+                "choiceIndex": 0,
+                "choiceText": "ทดสอบการทำงานร่วมกันของแต่ละ Module",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "system testing คืออะไร||ทดสอบทั้งระบบตาม requirement|ทดสอบเฉพาะ backend|ทดสอบเฉพาะ frontend|ทดสอบเฉพาะ ui|ทดสอบเฉพาะฐานข้อมูล",
+              "questionText": "System Testing คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบเฉพาะ Frontend",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบเฉพาะ Backend",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบเฉพาะฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบทั้งระบบตาม Requirement",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบเฉพาะ UI",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบทั้งระบบตาม requirement",
+                "choiceIndex": 3,
+                "choiceText": "ทดสอบทั้งระบบตาม Requirement",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "uat (user acceptance testing) คืออะไร||ทดสอบฐานข้อมูล|ทดสอบภาพ|ทดสอบสี|ทดสอบโค้ด|ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+              "questionText": "UAT (User Acceptance Testing) คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบสี",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบภาพ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+                "choiceIndex": 1,
+                "choiceText": "ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "test case คืออะไร||รูปภาพระบบ|สีของเว็บไซต์|เอกสารที่ระบุ input, expected output และผลลัพธ์จริง|โค้ดโปรแกรม|โปรแกรมทดสอบ",
+              "questionText": "Test Case คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เอกสารที่ระบุ Input, Expected Output และผลลัพธ์จริง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "รูปภาพระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โค้ดโปรแกรม",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "สีของเว็บไซต์",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "โปรแกรมทดสอบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เอกสารที่ระบุ input, expected output และผลลัพธ์จริง",
+                "choiceIndex": 0,
+                "choiceText": "เอกสารที่ระบุ Input, Expected Output และผลลัพธ์จริง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ในรายงาน bug สถานะ 'resolved' หมายถึงอะไร?||bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ|bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว|นักพัฒนากำลังดำเนินการแก้ไขโค้ด|พบ bug แล้วและกำลังบันทึกเข้าระบบ|แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+              "questionText": "ในรายงาน Bug สถานะ 'Resolved' หมายถึงอะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "แก้ไข Bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "นักพัฒนากำลังดำเนินการแก้ไขโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "พบ Bug แล้วและกำลังบันทึกเข้าระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+                "choiceIndex": 0,
+                "choiceText": "แก้ไข Bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "สถานะของ bug แบบใดหมายถึง “กำลังแก้ไข”||closed|done|in progress|open|resolved",
+              "questionText": "สถานะของ Bug แบบใดหมายถึง “กำลังแก้ไข”",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Closed",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Open",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Resolved",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "In Progress",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Done",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:in progress",
+                "choiceIndex": 3,
+                "choiceText": "In Progress",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ขั้นตอนแรกของการ debugging คืออะไร||deploy ระบบ|fix แก้ไขโค้ด|reproduce ทำให้เกิด bug ซ้ำได้|test ใหม่|เขียนโปรแกรม",
+              "questionText": "ขั้นตอนแรกของการ Debugging คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เขียนโปรแกรม",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Deploy ระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Reproduce ทำให้เกิด Bug ซ้ำได้",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Test ใหม่",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Fix แก้ไขโค้ด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:reproduce ทำให้เกิด bug ซ้ำได้",
+                "choiceIndex": 2,
+                "choiceText": "Reproduce ทำให้เกิด Bug ซ้ำได้",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "การทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?||cross-browser testing|crud validation|functional testing|load testing|white box testing",
+              "questionText": "การทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "CRUD Validation",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Functional Testing",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Load Testing",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Cross-Browser Testing",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "White Box Testing",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:load testing",
+                "choiceIndex": 2,
+                "choiceText": "Load Testing",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636777": {
+      "quizId": "636777",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบหลังเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797084114343,
+      "passedAnswerSets": [
+        {
+          "id": "1797084114343",
+          "savedAt": 1797084114343,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "integration testing ใช้สำหรับอะไร||ทดสอบ ui อย่างเดียว|ทดสอบการทำงานร่วมกันของแต่ละ module|ทดสอบตัวอักษร|ทดสอบภาพ|ทดสอบสีของระบบ=>txt:ทดสอบการทำงานร่วมกันของแต่ละ module\nsystem testing คืออะไร||ทดสอบทั้งระบบตาม requirement|ทดสอบเฉพาะ backend|ทดสอบเฉพาะ frontend|ทดสอบเฉพาะ ui|ทดสอบเฉพาะฐานข้อมูล=>txt:ทดสอบทั้งระบบตาม requirement\ntest case คืออะไร||รูปภาพระบบ|สีของเว็บไซต์|เอกสารที่ระบุ input, expected output และผลลัพธ์จริง|โค้ดโปรแกรม|โปรแกรมทดสอบ=>txt:เอกสารที่ระบุ input, expected output และผลลัพธ์จริง\nuat (user acceptance testing) คืออะไร||ทดสอบฐานข้อมูล|ทดสอบภาพ|ทดสอบสี|ทดสอบโค้ด|ให้ผู้ใช้จริงทดลองใช้งานระบบ=>txt:ให้ผู้ใช้จริงทดลองใช้งานระบบ\nunit testing คือการทดสอบแบบใด||ทดสอบกับผู้ใช้จริง|ทดสอบความปลอดภัย|ทดสอบความเร็ว|ทดสอบทั้งระบบพร้อมกัน|ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน=>txt:ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน\nการทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?||cross-browser testing|crud validation|functional testing|load testing|white box testing=>txt:load testing\nขั้นตอนแรกของการ debugging คืออะไร||deploy ระบบ|fix แก้ไขโค้ด|reproduce ทำให้เกิด bug ซ้ำได้|test ใหม่|เขียนโปรแกรม=>txt:reproduce ทำให้เกิด bug ซ้ำได้\nสถานะของ bug แบบใดหมายถึง “กำลังแก้ไข”||closed|done|in progress|open|resolved=>txt:in progress\nสถาปัตยกรรมการทดสอบแบบ 'black box testing' มีลักษณะเด่นอย่างไร?||การทดสอบที่ใช้เครื่องมือ postman เพียงอย่างเดียว|ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน|ทดสอบเฉพาะส่วนของฐานข้อมูล (database) เท่านั้น|ทดสอบโดยการอ่านโค้ดและวิเคราะห์ logic ภายใน|เป็นการทดสอบเฉพาะความปลอดภัยของระบบ=>txt:ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน\nในรายงาน bug สถานะ 'resolved' หมายถึงอะไร?||bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ|bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว|นักพัฒนากำลังดำเนินการแก้ไขโค้ด|พบ bug แล้วและกำลังบันทึกเข้าระบบ|แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ=>txt:แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+          "questions": [
+            {
+              "signature": "สถาปัตยกรรมการทดสอบแบบ 'black box testing' มีลักษณะเด่นอย่างไร?||การทดสอบที่ใช้เครื่องมือ postman เพียงอย่างเดียว|ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน|ทดสอบเฉพาะส่วนของฐานข้อมูล (database) เท่านั้น|ทดสอบโดยการอ่านโค้ดและวิเคราะห์ logic ภายใน|เป็นการทดสอบเฉพาะความปลอดภัยของระบบ",
+              "questionText": "สถาปัตยกรรมการทดสอบแบบ 'Black Box Testing' มีลักษณะเด่นอย่างไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบจากหน้าจอ (UI) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การทดสอบที่ใช้เครื่องมือ Postman เพียงอย่างเดียว",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบเฉพาะส่วนของฐานข้อมูล (Database) เท่านั้น",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เป็นการทดสอบเฉพาะความปลอดภัยของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบโดยการอ่านโค้ดและวิเคราะห์ Logic ภายใน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+                "choiceIndex": 0,
+                "choiceText": "ทดสอบจากหน้าจอ (UI) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "unit testing คือการทดสอบแบบใด||ทดสอบกับผู้ใช้จริง|ทดสอบความปลอดภัย|ทดสอบความเร็ว|ทดสอบทั้งระบบพร้อมกัน|ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+              "questionText": "Unit Testing คือการทดสอบแบบใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบกับผู้ใช้จริง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบความเร็ว",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบทั้งระบบพร้อมกัน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบความปลอดภัย",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+                "choiceIndex": 2,
+                "choiceText": "ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "integration testing ใช้สำหรับอะไร||ทดสอบ ui อย่างเดียว|ทดสอบการทำงานร่วมกันของแต่ละ module|ทดสอบตัวอักษร|ทดสอบภาพ|ทดสอบสีของระบบ",
+              "questionText": "Integration Testing ใช้สำหรับอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบตัวอักษร",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบภาพ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบ UI อย่างเดียว",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบการทำงานร่วมกันของแต่ละ Module",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบสีของระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบการทำงานร่วมกันของแต่ละ module",
+                "choiceIndex": 3,
+                "choiceText": "ทดสอบการทำงานร่วมกันของแต่ละ Module",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "system testing คืออะไร||ทดสอบทั้งระบบตาม requirement|ทดสอบเฉพาะ backend|ทดสอบเฉพาะ frontend|ทดสอบเฉพาะ ui|ทดสอบเฉพาะฐานข้อมูล",
+              "questionText": "System Testing คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบเฉพาะ Backend",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบเฉพาะ Frontend",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ทดสอบทั้งระบบตาม Requirement",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบเฉพาะฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบเฉพาะ UI",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ทดสอบทั้งระบบตาม requirement",
+                "choiceIndex": 2,
+                "choiceText": "ทดสอบทั้งระบบตาม Requirement",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "uat (user acceptance testing) คืออะไร||ทดสอบฐานข้อมูล|ทดสอบภาพ|ทดสอบสี|ทดสอบโค้ด|ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+              "questionText": "UAT (User Acceptance Testing) คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ทดสอบสี",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ทดสอบโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ทดสอบฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ทดสอบภาพ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+                "choiceIndex": 2,
+                "choiceText": "ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "test case คืออะไร||รูปภาพระบบ|สีของเว็บไซต์|เอกสารที่ระบุ input, expected output และผลลัพธ์จริง|โค้ดโปรแกรม|โปรแกรมทดสอบ",
+              "questionText": "Test Case คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เอกสารที่ระบุ Input, Expected Output และผลลัพธ์จริง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "รูปภาพระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "โปรแกรมทดสอบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "โค้ดโปรแกรม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "สีของเว็บไซต์",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เอกสารที่ระบุ input, expected output และผลลัพธ์จริง",
+                "choiceIndex": 0,
+                "choiceText": "เอกสารที่ระบุ Input, Expected Output และผลลัพธ์จริง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ในรายงาน bug สถานะ 'resolved' หมายถึงอะไร?||bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ|bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว|นักพัฒนากำลังดำเนินการแก้ไขโค้ด|พบ bug แล้วและกำลังบันทึกเข้าระบบ|แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+              "questionText": "ในรายงาน Bug สถานะ 'Resolved' หมายถึงอะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "นักพัฒนากำลังดำเนินการแก้ไขโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "แก้ไข Bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "พบ Bug แล้วและกำลังบันทึกเข้าระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+                "choiceIndex": 1,
+                "choiceText": "แก้ไข Bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "สถานะของ bug แบบใดหมายถึง “กำลังแก้ไข”||closed|done|in progress|open|resolved",
+              "questionText": "สถานะของ Bug แบบใดหมายถึง “กำลังแก้ไข”",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Open",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Closed",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "In Progress",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "Resolved",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Done",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:in progress",
+                "choiceIndex": 2,
+                "choiceText": "In Progress",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ขั้นตอนแรกของการ debugging คืออะไร||deploy ระบบ|fix แก้ไขโค้ด|reproduce ทำให้เกิด bug ซ้ำได้|test ใหม่|เขียนโปรแกรม",
+              "questionText": "ขั้นตอนแรกของการ Debugging คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Deploy ระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Fix แก้ไขโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Test ใหม่",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เขียนโปรแกรม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Reproduce ทำให้เกิด Bug ซ้ำได้",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:reproduce ทำให้เกิด bug ซ้ำได้",
+                "choiceIndex": 4,
+                "choiceText": "Reproduce ทำให้เกิด Bug ซ้ำได้",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "การทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?||cross-browser testing|crud validation|functional testing|load testing|white box testing",
+              "questionText": "การทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "CRUD Validation",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Cross-Browser Testing",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Functional Testing",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "White Box Testing",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Load Testing",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:load testing",
+                "choiceIndex": 4,
+                "choiceText": "Load Testing",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636785": {
+      "quizId": "636785",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบก่อนเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 80,
+      "updatedAt": 1797084238037,
+      "passedAnswerSets": [
+        {
+          "id": "1797084238036",
+          "savedAt": 1797084238036,
+          "scorePercent": 80,
+          "score": 8,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "ตารางแกนต์ (gantt chart) ซึ่งแสดงกิจกรรมและช่วงเวลาดำเนินงาน ต้องอยู่ในบทที่เท่าใด||บทที่ 1 บทนำ|บทที่ 2 เอกสารที่เกี่ยวข้อง|บทที่ 3 วิธีการดำเนินงาน|บทที่ 4 ผลการดำเนินงาน|บทที่ 5 ปัญหาและข้อเสนอแนะ=>txt:บทที่ 3 วิธีการดำเนินงาน\nบทที่ 1 ของโครงงานคือข้อใด||บทนำ|ผลการดำเนินงาน|ภาคผนวก|สรุปผล|เอกสารอ้างอิง=>txt:บทนำ\nบทที่ 2 เน้นเนื้อหาเกี่ยวกับอะไร||การทดสอบระบบ|การนำเสนอ|การออกแบบโลโก้|การเขียนโปรแกรม|เอกสารและทฤษฎีที่เกี่ยวข้อง=>txt:เอกสารและทฤษฎีที่เกี่ยวข้อง\nบทที่ 4 ต้องมีอะไรเป็นหลัก||ตารางการวางแผนงาน|ปัญหาและข้อเสนอแนะ|ภาพหน้าจอและคำอธิบาย|หลักการและทฤษฎี|โค้ดโปรแกรมทั้งหมด=>txt:หลักการและทฤษฎี\nบทที่ 5 ประกอบด้วยอะไร||การทำ animation|การสร้างฐานข้อมูล|การออกแบบ ui|การเขียนโค้ด|ปัญหาและข้อเสนอแนะ=>txt:ปัญหาและข้อเสนอแนะ\nฟอนต์มาตรฐานที่กำหนดให้ใช้ในรูปเล่มโครงงานคือฟอนต์ใด และขนาดเนื้อหาเท่าใด?||angsana new ขนาด 16 pt|cordia new ขนาด 16 pt|th sarabunpsk ขนาด 14 pt|th sarabunpsk หรือ th sarabun new ขนาด 16 pt|times new roman ขนาด 12 pt=>txt:times new roman ขนาด 12 pt\nวัตถุประสงค์ในบทที่ 1 ควรเขียนอย่างไร||ขึ้นต้นด้วยคำว่า “เพื่อ...”|เขียนยาว ๆ|เขียนเป็นย่อหน้าเดียว|ใช้คำไม่เป็นทางการ|ไม่ต้องระบุชัดเจน=>txt:ขึ้นต้นด้วยคำว่า “เพื่อ...”\nสถิติพื้นฐานที่คู่มือแนะนำให้ใช้ในบทที่ 3 สำหรับวิเคราะห์ข้อมูลจากแบบสอบถามคือข้อใด?||การทดสอบสมมติฐาน (t-test)|การวิเคราะห์การถดถอย (regression)|การหาค่ามัธยฐาน (median)|ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)|ร้อยละ (percentage) เพียงอย่างเดียว=>txt:ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)\nเอกสารอ้างอิงควรมีลักษณะอย่างไร||ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล|ใส่เฉพาะชื่อหนังสือ|ใส่เฉพาะบางแหล่ง|ใส่เฉพาะรูปภาพ|ไม่ต้องใส่=>txt:ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล\nในการตั้งค่าหน้ากระดาษสำหรับรูปเล่มโครงงาน ต้องกำหนดระยะขอบด้านซ้าย (left margin) เท่าใด?||1.27 เซนติเมตร (0.5นิ้ว)|2.54 เซนติเมตร (1 นิ้ว)|3.0 เซนติเมตร (1.18 นิ้ว)|3.8 เซนติเมตร (1.5 นิ้ว)|4.5 เซนติเมตร (1.77 นิ้ว)=>txt:3.8 เซนติเมตร (1.5 นิ้ว)",
+          "questions": [
+            {
+              "signature": "ในการตั้งค่าหน้ากระดาษสำหรับรูปเล่มโครงงาน ต้องกำหนดระยะขอบด้านซ้าย (left margin) เท่าใด?||1.27 เซนติเมตร (0.5นิ้ว)|2.54 เซนติเมตร (1 นิ้ว)|3.0 เซนติเมตร (1.18 นิ้ว)|3.8 เซนติเมตร (1.5 นิ้ว)|4.5 เซนติเมตร (1.77 นิ้ว)",
+              "questionText": "ในการตั้งค่าหน้ากระดาษสำหรับรูปเล่มโครงงาน ต้องกำหนดระยะขอบด้านซ้าย (Left Margin) เท่าใด?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "3.8 เซนติเมตร (1.5 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "3.0 เซนติเมตร (1.18 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "4.5 เซนติเมตร (1.77 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "2.54 เซนติเมตร (1 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "1.27 เซนติเมตร (0.5นิ้ว)",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:3.8 เซนติเมตร (1.5 นิ้ว)",
+                "choiceIndex": 0,
+                "choiceText": "3.8 เซนติเมตร (1.5 นิ้ว)",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ฟอนต์มาตรฐานที่กำหนดให้ใช้ในรูปเล่มโครงงานคือฟอนต์ใด และขนาดเนื้อหาเท่าใด?||angsana new ขนาด 16 pt|cordia new ขนาด 16 pt|th sarabunpsk ขนาด 14 pt|th sarabunpsk หรือ th sarabun new ขนาด 16 pt|times new roman ขนาด 12 pt",
+              "questionText": "ฟอนต์มาตรฐานที่กำหนดให้ใช้ในรูปเล่มโครงงานคือฟอนต์ใด และขนาดเนื้อหาเท่าใด?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Cordia New ขนาด 16 pt",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Times New Roman ขนาด 12 pt",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "Angsana New ขนาด 16 pt",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "TH SarabunPSK หรือ TH Sarabun New ขนาด 16 pt",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "TH SarabunPSK ขนาด 14 pt",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:times new roman ขนาด 12 pt",
+                "choiceIndex": 1,
+                "choiceText": "Times New Roman ขนาด 12 pt",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 1 ของโครงงานคือข้อใด||บทนำ|ผลการดำเนินงาน|ภาคผนวก|สรุปผล|เอกสารอ้างอิง",
+              "questionText": "บทที่ 1 ของโครงงานคือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "บทนำ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "สรุปผล",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ภาคผนวก",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เอกสารอ้างอิง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ผลการดำเนินงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:บทนำ",
+                "choiceIndex": 0,
+                "choiceText": "บทนำ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "วัตถุประสงค์ในบทที่ 1 ควรเขียนอย่างไร||ขึ้นต้นด้วยคำว่า “เพื่อ...”|เขียนยาว ๆ|เขียนเป็นย่อหน้าเดียว|ใช้คำไม่เป็นทางการ|ไม่ต้องระบุชัดเจน",
+              "questionText": "วัตถุประสงค์ในบทที่ 1 ควรเขียนอย่างไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เขียนเป็นย่อหน้าเดียว",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ใช้คำไม่เป็นทางการ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ไม่ต้องระบุชัดเจน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ขึ้นต้นด้วยคำว่า “เพื่อ...”",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "เขียนยาว ๆ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ขึ้นต้นด้วยคำว่า “เพื่อ...”",
+                "choiceIndex": 3,
+                "choiceText": "ขึ้นต้นด้วยคำว่า “เพื่อ...”",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 2 เน้นเนื้อหาเกี่ยวกับอะไร||การทดสอบระบบ|การนำเสนอ|การออกแบบโลโก้|การเขียนโปรแกรม|เอกสารและทฤษฎีที่เกี่ยวข้อง",
+              "questionText": "บทที่ 2 เน้นเนื้อหาเกี่ยวกับอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การออกแบบโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "เอกสารและทฤษฎีที่เกี่ยวข้อง",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การนำเสนอ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเขียนโปรแกรม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การทดสอบระบบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เอกสารและทฤษฎีที่เกี่ยวข้อง",
+                "choiceIndex": 1,
+                "choiceText": "เอกสารและทฤษฎีที่เกี่ยวข้อง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ตารางแกนต์ (gantt chart) ซึ่งแสดงกิจกรรมและช่วงเวลาดำเนินงาน ต้องอยู่ในบทที่เท่าใด||บทที่ 1 บทนำ|บทที่ 2 เอกสารที่เกี่ยวข้อง|บทที่ 3 วิธีการดำเนินงาน|บทที่ 4 ผลการดำเนินงาน|บทที่ 5 ปัญหาและข้อเสนอแนะ",
+              "questionText": "ตารางแกนต์ (Gantt Chart) ซึ่งแสดงกิจกรรมและช่วงเวลาดำเนินงาน ต้องอยู่ในบทที่เท่าใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "บทที่ 4 ผลการดำเนินงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "บทที่ 3 วิธีการดำเนินงาน",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "บทที่ 5 ปัญหาและข้อเสนอแนะ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "บทที่ 1 บทนำ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "บทที่ 2 เอกสารที่เกี่ยวข้อง",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:บทที่ 3 วิธีการดำเนินงาน",
+                "choiceIndex": 1,
+                "choiceText": "บทที่ 3 วิธีการดำเนินงาน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "เอกสารอ้างอิงควรมีลักษณะอย่างไร||ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล|ใส่เฉพาะชื่อหนังสือ|ใส่เฉพาะบางแหล่ง|ใส่เฉพาะรูปภาพ|ไม่ต้องใส่",
+              "questionText": "เอกสารอ้างอิงควรมีลักษณะอย่างไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ใส่เฉพาะบางแหล่ง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ใส่เฉพาะรูปภาพ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ไม่ต้องใส่",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ใส่เฉพาะชื่อหนังสือ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล",
+                "choiceIndex": 2,
+                "choiceText": "ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 5 ประกอบด้วยอะไร||การทำ animation|การสร้างฐานข้อมูล|การออกแบบ ui|การเขียนโค้ด|ปัญหาและข้อเสนอแนะ",
+              "questionText": "บทที่ 5 ประกอบด้วยอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การทำ Animation",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ปัญหาและข้อเสนอแนะ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การออกแบบ UI",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การสร้างฐานข้อมูล",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ปัญหาและข้อเสนอแนะ",
+                "choiceIndex": 2,
+                "choiceText": "ปัญหาและข้อเสนอแนะ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 4 ต้องมีอะไรเป็นหลัก||ตารางการวางแผนงาน|ปัญหาและข้อเสนอแนะ|ภาพหน้าจอและคำอธิบาย|หลักการและทฤษฎี|โค้ดโปรแกรมทั้งหมด",
+              "questionText": "บทที่ 4 ต้องมีอะไรเป็นหลัก",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ตารางการวางแผนงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ภาพหน้าจอและคำอธิบาย",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "หลักการและทฤษฎี",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "โค้ดโปรแกรมทั้งหมด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ปัญหาและข้อเสนอแนะ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:หลักการและทฤษฎี",
+                "choiceIndex": 2,
+                "choiceText": "หลักการและทฤษฎี",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "สถิติพื้นฐานที่คู่มือแนะนำให้ใช้ในบทที่ 3 สำหรับวิเคราะห์ข้อมูลจากแบบสอบถามคือข้อใด?||การทดสอบสมมติฐาน (t-test)|การวิเคราะห์การถดถอย (regression)|การหาค่ามัธยฐาน (median)|ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)|ร้อยละ (percentage) เพียงอย่างเดียว",
+              "questionText": "สถิติพื้นฐานที่คู่มือแนะนำให้ใช้ในบทที่ 3 สำหรับวิเคราะห์ข้อมูลจากแบบสอบถามคือข้อใด?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ร้อยละ (Percentage) เพียงอย่างเดียว",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การวิเคราะห์การถดถอย (Regression)",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การทดสอบสมมติฐาน (T-test)",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ค่าเฉลี่ย (Mean) และ ส่วนเบี่ยงเบนมาตรฐาน (S.D.)",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การหาค่ามัธยฐาน (Median)",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)",
+                "choiceIndex": 3,
+                "choiceText": "ค่าเฉลี่ย (Mean) และ ส่วนเบี่ยงเบนมาตรฐาน (S.D.)",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636789": {
+      "quizId": "636789",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบหลังเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 70,
+      "updatedAt": 1797084393068,
+      "passedAnswerSets": [
+        {
+          "id": "1797084393067",
+          "savedAt": 1797084393067,
+          "scorePercent": 70,
+          "score": 7,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "ตารางแกนต์ (gantt chart) ซึ่งแสดงกิจกรรมและช่วงเวลาดำเนินงาน ต้องอยู่ในบทที่เท่าใด||บทที่ 1 บทนำ|บทที่ 2 เอกสารที่เกี่ยวข้อง|บทที่ 3 วิธีการดำเนินงาน|บทที่ 4 ผลการดำเนินงาน|บทที่ 5 ปัญหาและข้อเสนอแนะ=>txt:บทที่ 3 วิธีการดำเนินงาน\nบทที่ 1 ของโครงงานคือข้อใด||บทนำ|ผลการดำเนินงาน|ภาคผนวก|สรุปผล|เอกสารอ้างอิง=>txt:บทนำ\nบทที่ 2 เน้นเนื้อหาเกี่ยวกับอะไร||การทดสอบระบบ|การนำเสนอ|การออกแบบโลโก้|การเขียนโปรแกรม|เอกสารและทฤษฎีที่เกี่ยวข้อง=>txt:เอกสารและทฤษฎีที่เกี่ยวข้อง\nบทที่ 4 ต้องมีอะไรเป็นหลัก||ตารางการวางแผนงาน|ปัญหาและข้อเสนอแนะ|ภาพหน้าจอและคำอธิบาย|หลักการและทฤษฎี|โค้ดโปรแกรมทั้งหมด=>txt:หลักการและทฤษฎี\nบทที่ 5 ประกอบด้วยอะไร||การทำ animation|การสร้างฐานข้อมูล|การออกแบบ ui|การเขียนโค้ด|ปัญหาและข้อเสนอแนะ=>txt:ปัญหาและข้อเสนอแนะ\nฟอนต์มาตรฐานที่กำหนดให้ใช้ในรูปเล่มโครงงานคือฟอนต์ใด และขนาดเนื้อหาเท่าใด?||angsana new ขนาด 16 pt|cordia new ขนาด 16 pt|th sarabunpsk ขนาด 14 pt|th sarabunpsk หรือ th sarabun new ขนาด 16 pt|times new roman ขนาด 12 pt=>txt:times new roman ขนาด 12 pt\nวัตถุประสงค์ในบทที่ 1 ควรเขียนอย่างไร||ขึ้นต้นด้วยคำว่า “เพื่อ...”|เขียนยาว ๆ|เขียนเป็นย่อหน้าเดียว|ใช้คำไม่เป็นทางการ|ไม่ต้องระบุชัดเจน=>txt:ขึ้นต้นด้วยคำว่า “เพื่อ...”\nสถิติพื้นฐานที่คู่มือแนะนำให้ใช้ในบทที่ 3 สำหรับวิเคราะห์ข้อมูลจากแบบสอบถามคือข้อใด?||การทดสอบสมมติฐาน (t-test)|การวิเคราะห์การถดถอย (regression)|การหาค่ามัธยฐาน (median)|ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)|ร้อยละ (percentage) เพียงอย่างเดียว=>txt:ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)\nเอกสารอ้างอิงควรมีลักษณะอย่างไร||ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล|ใส่เฉพาะชื่อหนังสือ|ใส่เฉพาะบางแหล่ง|ใส่เฉพาะรูปภาพ|ไม่ต้องใส่=>txt:ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล\nในการตั้งค่าหน้ากระดาษสำหรับรูปเล่มโครงงาน ต้องกำหนดระยะขอบด้านซ้าย (left margin) เท่าใด?||1.27 เซนติเมตร (0.5นิ้ว)|2.54 เซนติเมตร (1 นิ้ว)|3.0 เซนติเมตร (1.18 นิ้ว)|3.8 เซนติเมตร (1.5 นิ้ว)|4.5 เซนติเมตร (1.77 นิ้ว)=>txt:3.0 เซนติเมตร (1.18 นิ้ว)",
+          "questions": [
+            {
+              "signature": "ในการตั้งค่าหน้ากระดาษสำหรับรูปเล่มโครงงาน ต้องกำหนดระยะขอบด้านซ้าย (left margin) เท่าใด?||1.27 เซนติเมตร (0.5นิ้ว)|2.54 เซนติเมตร (1 นิ้ว)|3.0 เซนติเมตร (1.18 นิ้ว)|3.8 เซนติเมตร (1.5 นิ้ว)|4.5 เซนติเมตร (1.77 นิ้ว)",
+              "questionText": "ในการตั้งค่าหน้ากระดาษสำหรับรูปเล่มโครงงาน ต้องกำหนดระยะขอบด้านซ้าย (Left Margin) เท่าใด?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "4.5 เซนติเมตร (1.77 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "3.8 เซนติเมตร (1.5 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "3.0 เซนติเมตร (1.18 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "2.54 เซนติเมตร (1 นิ้ว)",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "1.27 เซนติเมตร (0.5นิ้ว)",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:3.0 เซนติเมตร (1.18 นิ้ว)",
+                "choiceIndex": 2,
+                "choiceText": "3.0 เซนติเมตร (1.18 นิ้ว)",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ฟอนต์มาตรฐานที่กำหนดให้ใช้ในรูปเล่มโครงงานคือฟอนต์ใด และขนาดเนื้อหาเท่าใด?||angsana new ขนาด 16 pt|cordia new ขนาด 16 pt|th sarabunpsk ขนาด 14 pt|th sarabunpsk หรือ th sarabun new ขนาด 16 pt|times new roman ขนาด 12 pt",
+              "questionText": "ฟอนต์มาตรฐานที่กำหนดให้ใช้ในรูปเล่มโครงงานคือฟอนต์ใด และขนาดเนื้อหาเท่าใด?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "Times New Roman ขนาด 12 pt",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "Angsana New ขนาด 16 pt",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "TH SarabunPSK ขนาด 14 pt",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "TH SarabunPSK หรือ TH Sarabun New ขนาด 16 pt",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "Cordia New ขนาด 16 pt",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:times new roman ขนาด 12 pt",
+                "choiceIndex": 0,
+                "choiceText": "Times New Roman ขนาด 12 pt",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 1 ของโครงงานคือข้อใด||บทนำ|ผลการดำเนินงาน|ภาคผนวก|สรุปผล|เอกสารอ้างอิง",
+              "questionText": "บทที่ 1 ของโครงงานคือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เอกสารอ้างอิง",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ภาคผนวก",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ผลการดำเนินงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "สรุปผล",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "บทนำ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:บทนำ",
+                "choiceIndex": 4,
+                "choiceText": "บทนำ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "วัตถุประสงค์ในบทที่ 1 ควรเขียนอย่างไร||ขึ้นต้นด้วยคำว่า “เพื่อ...”|เขียนยาว ๆ|เขียนเป็นย่อหน้าเดียว|ใช้คำไม่เป็นทางการ|ไม่ต้องระบุชัดเจน",
+              "questionText": "วัตถุประสงค์ในบทที่ 1 ควรเขียนอย่างไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เขียนเป็นย่อหน้าเดียว",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ขึ้นต้นด้วยคำว่า “เพื่อ...”",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "เขียนยาว ๆ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ไม่ต้องระบุชัดเจน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ใช้คำไม่เป็นทางการ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ขึ้นต้นด้วยคำว่า “เพื่อ...”",
+                "choiceIndex": 1,
+                "choiceText": "ขึ้นต้นด้วยคำว่า “เพื่อ...”",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 2 เน้นเนื้อหาเกี่ยวกับอะไร||การทดสอบระบบ|การนำเสนอ|การออกแบบโลโก้|การเขียนโปรแกรม|เอกสารและทฤษฎีที่เกี่ยวข้อง",
+              "questionText": "บทที่ 2 เน้นเนื้อหาเกี่ยวกับอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การออกแบบโลโก้",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การเขียนโปรแกรม",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การทดสอบระบบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เอกสารและทฤษฎีที่เกี่ยวข้อง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การนำเสนอ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เอกสารและทฤษฎีที่เกี่ยวข้อง",
+                "choiceIndex": 3,
+                "choiceText": "เอกสารและทฤษฎีที่เกี่ยวข้อง",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ตารางแกนต์ (gantt chart) ซึ่งแสดงกิจกรรมและช่วงเวลาดำเนินงาน ต้องอยู่ในบทที่เท่าใด||บทที่ 1 บทนำ|บทที่ 2 เอกสารที่เกี่ยวข้อง|บทที่ 3 วิธีการดำเนินงาน|บทที่ 4 ผลการดำเนินงาน|บทที่ 5 ปัญหาและข้อเสนอแนะ",
+              "questionText": "ตารางแกนต์ (Gantt Chart) ซึ่งแสดงกิจกรรมและช่วงเวลาดำเนินงาน ต้องอยู่ในบทที่เท่าใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "บทที่ 1 บทนำ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "บทที่ 5 ปัญหาและข้อเสนอแนะ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "บทที่ 3 วิธีการดำเนินงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "บทที่ 2 เอกสารที่เกี่ยวข้อง",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "บทที่ 4 ผลการดำเนินงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:บทที่ 3 วิธีการดำเนินงาน",
+                "choiceIndex": 2,
+                "choiceText": "บทที่ 3 วิธีการดำเนินงาน",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "เอกสารอ้างอิงควรมีลักษณะอย่างไร||ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล|ใส่เฉพาะชื่อหนังสือ|ใส่เฉพาะบางแหล่ง|ใส่เฉพาะรูปภาพ|ไม่ต้องใส่",
+              "questionText": "เอกสารอ้างอิงควรมีลักษณะอย่างไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ใส่เฉพาะรูปภาพ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ไม่ต้องใส่",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ใส่เฉพาะชื่อหนังสือ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ใส่เฉพาะบางแหล่ง",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล",
+                "choiceIndex": 2,
+                "choiceText": "ระบุแหล่งที่มาทุกแหล่งที่ใช้ค้นหาข้อมูล",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 5 ประกอบด้วยอะไร||การทำ animation|การสร้างฐานข้อมูล|การออกแบบ ui|การเขียนโค้ด|ปัญหาและข้อเสนอแนะ",
+              "questionText": "บทที่ 5 ประกอบด้วยอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การสร้างฐานข้อมูล",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การทำ Animation",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การออกแบบ UI",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ปัญหาและข้อเสนอแนะ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ปัญหาและข้อเสนอแนะ",
+                "choiceIndex": 3,
+                "choiceText": "ปัญหาและข้อเสนอแนะ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "บทที่ 4 ต้องมีอะไรเป็นหลัก||ตารางการวางแผนงาน|ปัญหาและข้อเสนอแนะ|ภาพหน้าจอและคำอธิบาย|หลักการและทฤษฎี|โค้ดโปรแกรมทั้งหมด",
+              "questionText": "บทที่ 4 ต้องมีอะไรเป็นหลัก",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ภาพหน้าจอและคำอธิบาย",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ปัญหาและข้อเสนอแนะ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ตารางการวางแผนงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "โค้ดโปรแกรมทั้งหมด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "หลักการและทฤษฎี",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:หลักการและทฤษฎี",
+                "choiceIndex": 4,
+                "choiceText": "หลักการและทฤษฎี",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "สถิติพื้นฐานที่คู่มือแนะนำให้ใช้ในบทที่ 3 สำหรับวิเคราะห์ข้อมูลจากแบบสอบถามคือข้อใด?||การทดสอบสมมติฐาน (t-test)|การวิเคราะห์การถดถอย (regression)|การหาค่ามัธยฐาน (median)|ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)|ร้อยละ (percentage) เพียงอย่างเดียว",
+              "questionText": "สถิติพื้นฐานที่คู่มือแนะนำให้ใช้ในบทที่ 3 สำหรับวิเคราะห์ข้อมูลจากแบบสอบถามคือข้อใด?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การวิเคราะห์การถดถอย (Regression)",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ร้อยละ (Percentage) เพียงอย่างเดียว",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การหาค่ามัธยฐาน (Median)",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การทดสอบสมมติฐาน (T-test)",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ค่าเฉลี่ย (Mean) และ ส่วนเบี่ยงเบนมาตรฐาน (S.D.)",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ค่าเฉลี่ย (mean) และ ส่วนเบี่ยงเบนมาตรฐาน (s.d.)",
+                "choiceIndex": 4,
+                "choiceText": "ค่าเฉลี่ย (Mean) และ ส่วนเบี่ยงเบนมาตรฐาน (S.D.)",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636797": {
+      "quizId": "636797",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบก่อนเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797084507236,
+      "passedAnswerSets": [
+        {
+          "id": "1797084507234",
+          "savedAt": 1797084507234,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "live demo ควรเน้นสิ่งใดเป็นหลัก||การเขียนโค้ด|การแสดงรูปภาพ|ฟีเจอร์หลักของระบบ|รูปภาพตกแต่ง|สีของเว็บไซต์=>txt:ฟีเจอร์หลักของระบบ\nplan b ในการนำเสนอมีไว้เพื่ออะไร||ใช้ตกแต่งสไลด์|ใช้สร้างรายงาน|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ|ใช้เลือกสี|ใช้แทนการเขียนโค้ด=>txt:ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ\nการซักซ้อมก่อนนำเสนอควรทำอย่างน้อยกี่ครั้ง||1 รอบ|3 รอบ|5 รอบ|อย่างน้อย 2 รอบ|ไม่ต้องซ้อม=>txt:อย่างน้อย 2 รอบ\nขั้นตอนแรกของการนำเสนอโครงงาน it คืออะไร||การตอบคำถาม|การสาธิตระบบ|การเขียนรายงาน|การเขียนโค้ด|การเตรียมตัวก่อนนำเสนอ=>txt:การเตรียมตัวก่อนนำเสนอ\nจำนวนสไลด์ที่เหมาะสมในการนำเสนอควรไม่เกินเท่าใด||20 สไลด์|25 สไลด์|30 สไลด์|ไม่จำกัด|ไม่เกิน 15 สไลด์=>txt:ไม่เกิน 15 สไลด์\nนิยามของ 'นักพัฒนาที่ดี' ตามสรุปในหน้าสุดท้ายของเอกสารคืออะไร?||คนที่สามารถทำงานโดยไม่ต้องนอนติดต่อกัน 3 วัน|คนที่เขียนโค้ดได้วันละ 10,000 บรรทัด|คนที่ใช้เทคโนโลยีที่ใหม่ที่สุดเสมอแม้ไม่จำเป็น|คนที่ไม่ยอมรับฟังคำวิจารณ์จากใครทั้งสิ้น|ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย=>txt:ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย\nเทคนิคการพูดนำเสนอที่ดีควรเริ่มต้นด้วยสิ่งใดเพื่อให้ผู้ฟังสนใจ?||เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข|เริ่มต้นด้วยการขอบคุณสปอนเซอร์และเพื่อนบ้าน|เริ่มต้นด้วยการบ่นเรื่องความยากในการทำงาน|เริ่มต้นด้วยการสรุปผลการทดสอบ bug|เริ่มต้นด้วยการโชว์ source code ทั้งหมด=>txt:เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข\nเทคนิคการพูดนำเสนอที่ดีคือข้อใด||พูดช้า ชัดเจน และเข้าใจง่าย|พูดเร็ว|อ่านสไลด์อย่างเดียว|ใช้ศัพท์เทคนิคยาก ๆ|ไม่ต้องอธิบาย=>txt:พูดช้า ชัดเจน และเข้าใจง่าย\nโครงสร้างการนำเสนอควรเริ่มต้นด้วยอะไร||การ demo ระบบ|การตอบคำถาม|การเขียนโค้ด|การแสดงรูปภาพ|แนะนำโครงงานและปัญหาที่แก้=>txt:แนะนำโครงงานและปัญหาที่แก้\nในการ demo ระบบควรทำอย่างไร||คลิกอย่างเดียวไม่ต้องพูด|พูดช้า ชัดเจน และเข้าใจง่าย|ฟังคำถามให้จบก่อนแล้วตอบตรงประเด็น|อธิบายสิ่งที่กำลังทำระหว่างการสาธิต|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ=>txt:อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+          "questions": [
+            {
+              "signature": "ขั้นตอนแรกของการนำเสนอโครงงาน it คืออะไร||การตอบคำถาม|การสาธิตระบบ|การเขียนรายงาน|การเขียนโค้ด|การเตรียมตัวก่อนนำเสนอ",
+              "questionText": "ขั้นตอนแรกของการนำเสนอโครงงาน IT คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การตอบคำถาม",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การสาธิตระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การเขียนรายงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเตรียมตัวก่อนนำเสนอ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การเตรียมตัวก่อนนำเสนอ",
+                "choiceIndex": 3,
+                "choiceText": "การเตรียมตัวก่อนนำเสนอ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "การซักซ้อมก่อนนำเสนอควรทำอย่างน้อยกี่ครั้ง||1 รอบ|3 รอบ|5 รอบ|อย่างน้อย 2 รอบ|ไม่ต้องซ้อม",
+              "questionText": "การซักซ้อมก่อนนำเสนอควรทำอย่างน้อยกี่ครั้ง",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "3 รอบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ไม่ต้องซ้อม",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "อย่างน้อย 2 รอบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "1 รอบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "5 รอบ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:อย่างน้อย 2 รอบ",
+                "choiceIndex": 2,
+                "choiceText": "อย่างน้อย 2 รอบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "จำนวนสไลด์ที่เหมาะสมในการนำเสนอควรไม่เกินเท่าใด||20 สไลด์|25 สไลด์|30 สไลด์|ไม่จำกัด|ไม่เกิน 15 สไลด์",
+              "questionText": "จำนวนสไลด์ที่เหมาะสมในการนำเสนอควรไม่เกินเท่าใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "30 สไลด์",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ไม่จำกัด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "25 สไลด์",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ไม่เกิน 15 สไลด์",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "20 สไลด์",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ไม่เกิน 15 สไลด์",
+                "choiceIndex": 3,
+                "choiceText": "ไม่เกิน 15 สไลด์",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "โครงสร้างการนำเสนอควรเริ่มต้นด้วยอะไร||การ demo ระบบ|การตอบคำถาม|การเขียนโค้ด|การแสดงรูปภาพ|แนะนำโครงงานและปัญหาที่แก้",
+              "questionText": "โครงสร้างการนำเสนอควรเริ่มต้นด้วยอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การ Demo ระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การแสดงรูปภาพ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "แนะนำโครงงานและปัญหาที่แก้",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การตอบคำถาม",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:แนะนำโครงงานและปัญหาที่แก้",
+                "choiceIndex": 2,
+                "choiceText": "แนะนำโครงงานและปัญหาที่แก้",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "live demo ควรเน้นสิ่งใดเป็นหลัก||การเขียนโค้ด|การแสดงรูปภาพ|ฟีเจอร์หลักของระบบ|รูปภาพตกแต่ง|สีของเว็บไซต์",
+              "questionText": "Live Demo ควรเน้นสิ่งใดเป็นหลัก",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การแสดงรูปภาพ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "รูปภาพตกแต่ง",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ฟีเจอร์หลักของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "สีของเว็บไซต์",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ฟีเจอร์หลักของระบบ",
+                "choiceIndex": 3,
+                "choiceText": "ฟีเจอร์หลักของระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "plan b ในการนำเสนอมีไว้เพื่ออะไร||ใช้ตกแต่งสไลด์|ใช้สร้างรายงาน|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ|ใช้เลือกสี|ใช้แทนการเขียนโค้ด",
+              "questionText": "Plan B ในการนำเสนอมีไว้เพื่ออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ใช้แทนการเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ใช้ตกแต่งสไลด์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ใช้สร้างรายงาน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ใช้เลือกสี",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                "choiceIndex": 3,
+                "choiceText": "ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "เทคนิคการพูดนำเสนอที่ดีคือข้อใด||พูดช้า ชัดเจน และเข้าใจง่าย|พูดเร็ว|อ่านสไลด์อย่างเดียว|ใช้ศัพท์เทคนิคยาก ๆ|ไม่ต้องอธิบาย",
+              "questionText": "เทคนิคการพูดนำเสนอที่ดีคือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "อ่านสไลด์อย่างเดียว",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "พูดช้า ชัดเจน และเข้าใจง่าย",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ใช้ศัพท์เทคนิคยาก ๆ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "พูดเร็ว",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ไม่ต้องอธิบาย",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:พูดช้า ชัดเจน และเข้าใจง่าย",
+                "choiceIndex": 1,
+                "choiceText": "พูดช้า ชัดเจน และเข้าใจง่าย",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ในการ demo ระบบควรทำอย่างไร||คลิกอย่างเดียวไม่ต้องพูด|พูดช้า ชัดเจน และเข้าใจง่าย|ฟังคำถามให้จบก่อนแล้วตอบตรงประเด็น|อธิบายสิ่งที่กำลังทำระหว่างการสาธิต|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+              "questionText": "ในการ Demo ระบบควรทำอย่างไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "พูดช้า ชัดเจน และเข้าใจง่าย",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ฟังคำถามให้จบก่อนแล้วตอบตรงประเด็น",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "คลิกอย่างเดียวไม่ต้องพูด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+                "choiceIndex": 1,
+                "choiceText": "อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "เทคนิคการพูดนำเสนอที่ดีควรเริ่มต้นด้วยสิ่งใดเพื่อให้ผู้ฟังสนใจ?||เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข|เริ่มต้นด้วยการขอบคุณสปอนเซอร์และเพื่อนบ้าน|เริ่มต้นด้วยการบ่นเรื่องความยากในการทำงาน|เริ่มต้นด้วยการสรุปผลการทดสอบ bug|เริ่มต้นด้วยการโชว์ source code ทั้งหมด",
+              "questionText": "เทคนิคการพูดนำเสนอที่ดีควรเริ่มต้นด้วยสิ่งใดเพื่อให้ผู้ฟังสนใจ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เริ่มต้นด้วยการสรุปผลการทดสอบ Bug",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "เริ่มต้นด้วยการโชว์ Source Code ทั้งหมด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "เริ่มต้นด้วยการขอบคุณสปอนเซอร์และเพื่อนบ้าน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "เริ่มต้นด้วยการบ่นเรื่องความยากในการทำงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข",
+                "choiceIndex": 3,
+                "choiceText": "เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "นิยามของ 'นักพัฒนาที่ดี' ตามสรุปในหน้าสุดท้ายของเอกสารคืออะไร?||คนที่สามารถทำงานโดยไม่ต้องนอนติดต่อกัน 3 วัน|คนที่เขียนโค้ดได้วันละ 10,000 บรรทัด|คนที่ใช้เทคโนโลยีที่ใหม่ที่สุดเสมอแม้ไม่จำเป็น|คนที่ไม่ยอมรับฟังคำวิจารณ์จากใครทั้งสิ้น|ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+              "questionText": "นิยามของ 'นักพัฒนาที่ดี' ตามสรุปในหน้าสุดท้ายของเอกสารคืออะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "คนที่ไม่ยอมรับฟังคำวิจารณ์จากใครทั้งสิ้น",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "คนที่ใช้เทคโนโลยีที่ใหม่ที่สุดเสมอแม้ไม่จำเป็น",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "คนที่เขียนโค้ดได้วันละ 10,000 บรรทัด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "คนที่สามารถทำงานโดยไม่ต้องนอนติดต่อกัน 3 วัน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+                "choiceIndex": 2,
+                "choiceText": "ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "636801": {
+      "quizId": "636801",
+      "lessonId": null,
+      "lessonTitle": "แบบทดสอบหลังเรียน",
+      "passThreshold": 60,
+      "passed": true,
+      "bestScore": 100,
+      "updatedAt": 1797084622309,
+      "passedAnswerSets": [
+        {
+          "id": "1797084622308",
+          "savedAt": 1797084622308,
+          "scorePercent": 100,
+          "score": 10,
+          "total": 10,
+          "passThreshold": 60,
+          "fingerprint": "live demo ควรเน้นสิ่งใดเป็นหลัก||การเขียนโค้ด|การแสดงรูปภาพ|ฟีเจอร์หลักของระบบ|รูปภาพตกแต่ง|สีของเว็บไซต์=>txt:ฟีเจอร์หลักของระบบ\nplan b ในการนำเสนอมีไว้เพื่ออะไร||ใช้ตกแต่งสไลด์|ใช้สร้างรายงาน|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ|ใช้เลือกสี|ใช้แทนการเขียนโค้ด=>txt:ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ\nการซักซ้อมก่อนนำเสนอควรทำอย่างน้อยกี่ครั้ง||1 รอบ|3 รอบ|5 รอบ|อย่างน้อย 2 รอบ|ไม่ต้องซ้อม=>txt:อย่างน้อย 2 รอบ\nขั้นตอนแรกของการนำเสนอโครงงาน it คืออะไร||การตอบคำถาม|การสาธิตระบบ|การเขียนรายงาน|การเขียนโค้ด|การเตรียมตัวก่อนนำเสนอ=>txt:การเตรียมตัวก่อนนำเสนอ\nจำนวนสไลด์ที่เหมาะสมในการนำเสนอควรไม่เกินเท่าใด||20 สไลด์|25 สไลด์|30 สไลด์|ไม่จำกัด|ไม่เกิน 15 สไลด์=>txt:ไม่เกิน 15 สไลด์\nนิยามของ 'นักพัฒนาที่ดี' ตามสรุปในหน้าสุดท้ายของเอกสารคืออะไร?||คนที่สามารถทำงานโดยไม่ต้องนอนติดต่อกัน 3 วัน|คนที่เขียนโค้ดได้วันละ 10,000 บรรทัด|คนที่ใช้เทคโนโลยีที่ใหม่ที่สุดเสมอแม้ไม่จำเป็น|คนที่ไม่ยอมรับฟังคำวิจารณ์จากใครทั้งสิ้น|ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย=>txt:ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย\nเทคนิคการพูดนำเสนอที่ดีควรเริ่มต้นด้วยสิ่งใดเพื่อให้ผู้ฟังสนใจ?||เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข|เริ่มต้นด้วยการขอบคุณสปอนเซอร์และเพื่อนบ้าน|เริ่มต้นด้วยการบ่นเรื่องความยากในการทำงาน|เริ่มต้นด้วยการสรุปผลการทดสอบ bug|เริ่มต้นด้วยการโชว์ source code ทั้งหมด=>txt:เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข\nเทคนิคการพูดนำเสนอที่ดีคือข้อใด||พูดช้า ชัดเจน และเข้าใจง่าย|พูดเร็ว|อ่านสไลด์อย่างเดียว|ใช้ศัพท์เทคนิคยาก ๆ|ไม่ต้องอธิบาย=>txt:พูดช้า ชัดเจน และเข้าใจง่าย\nโครงสร้างการนำเสนอควรเริ่มต้นด้วยอะไร||การ demo ระบบ|การตอบคำถาม|การเขียนโค้ด|การแสดงรูปภาพ|แนะนำโครงงานและปัญหาที่แก้=>txt:แนะนำโครงงานและปัญหาที่แก้\nในการ demo ระบบควรทำอย่างไร||คลิกอย่างเดียวไม่ต้องพูด|พูดช้า ชัดเจน และเข้าใจง่าย|ฟังคำถามให้จบก่อนแล้วตอบตรงประเด็น|อธิบายสิ่งที่กำลังทำระหว่างการสาธิต|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ=>txt:อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+          "questions": [
+            {
+              "signature": "ขั้นตอนแรกของการนำเสนอโครงงาน it คืออะไร||การตอบคำถาม|การสาธิตระบบ|การเขียนรายงาน|การเขียนโค้ด|การเตรียมตัวก่อนนำเสนอ",
+              "questionText": "ขั้นตอนแรกของการนำเสนอโครงงาน IT คืออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การตอบคำถาม",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การสาธิตระบบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การเตรียมตัวก่อนนำเสนอ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "การเขียนรายงาน",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:การเตรียมตัวก่อนนำเสนอ",
+                "choiceIndex": 2,
+                "choiceText": "การเตรียมตัวก่อนนำเสนอ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "การซักซ้อมก่อนนำเสนอควรทำอย่างน้อยกี่ครั้ง||1 รอบ|3 รอบ|5 รอบ|อย่างน้อย 2 รอบ|ไม่ต้องซ้อม",
+              "questionText": "การซักซ้อมก่อนนำเสนอควรทำอย่างน้อยกี่ครั้ง",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "อย่างน้อย 2 รอบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "5 รอบ",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "3 รอบ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "1 รอบ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ไม่ต้องซ้อม",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:อย่างน้อย 2 รอบ",
+                "choiceIndex": 0,
+                "choiceText": "อย่างน้อย 2 รอบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "จำนวนสไลด์ที่เหมาะสมในการนำเสนอควรไม่เกินเท่าใด||20 สไลด์|25 สไลด์|30 สไลด์|ไม่จำกัด|ไม่เกิน 15 สไลด์",
+              "questionText": "จำนวนสไลด์ที่เหมาะสมในการนำเสนอควรไม่เกินเท่าใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ไม่จำกัด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "20 สไลด์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ไม่เกิน 15 สไลด์",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "25 สไลด์",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "30 สไลด์",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ไม่เกิน 15 สไลด์",
+                "choiceIndex": 2,
+                "choiceText": "ไม่เกิน 15 สไลด์",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "โครงสร้างการนำเสนอควรเริ่มต้นด้วยอะไร||การ demo ระบบ|การตอบคำถาม|การเขียนโค้ด|การแสดงรูปภาพ|แนะนำโครงงานและปัญหาที่แก้",
+              "questionText": "โครงสร้างการนำเสนอควรเริ่มต้นด้วยอะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "การ Demo ระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การแสดงรูปภาพ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การตอบคำถาม",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "แนะนำโครงงานและปัญหาที่แก้",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:แนะนำโครงงานและปัญหาที่แก้",
+                "choiceIndex": 4,
+                "choiceText": "แนะนำโครงงานและปัญหาที่แก้",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "live demo ควรเน้นสิ่งใดเป็นหลัก||การเขียนโค้ด|การแสดงรูปภาพ|ฟีเจอร์หลักของระบบ|รูปภาพตกแต่ง|สีของเว็บไซต์",
+              "questionText": "Live Demo ควรเน้นสิ่งใดเป็นหลัก",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ฟีเจอร์หลักของระบบ",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "สีของเว็บไซต์",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "การแสดงรูปภาพ",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "การเขียนโค้ด",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "รูปภาพตกแต่ง",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ฟีเจอร์หลักของระบบ",
+                "choiceIndex": 0,
+                "choiceText": "ฟีเจอร์หลักของระบบ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "plan b ในการนำเสนอมีไว้เพื่ออะไร||ใช้ตกแต่งสไลด์|ใช้สร้างรายงาน|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ|ใช้เลือกสี|ใช้แทนการเขียนโค้ด",
+              "questionText": "Plan B ในการนำเสนอมีไว้เพื่ออะไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "ใช้เลือกสี",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ใช้สร้างรายงาน",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ใช้ตกแต่งสไลด์",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ใช้แทนการเขียนโค้ด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                "choiceIndex": 3,
+                "choiceText": "ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "เทคนิคการพูดนำเสนอที่ดีคือข้อใด||พูดช้า ชัดเจน และเข้าใจง่าย|พูดเร็ว|อ่านสไลด์อย่างเดียว|ใช้ศัพท์เทคนิคยาก ๆ|ไม่ต้องอธิบาย",
+              "questionText": "เทคนิคการพูดนำเสนอที่ดีคือข้อใด",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "อ่านสไลด์อย่างเดียว",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "พูดช้า ชัดเจน และเข้าใจง่าย",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "ไม่ต้องอธิบาย",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "ใช้ศัพท์เทคนิคยาก ๆ",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "พูดเร็ว",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:พูดช้า ชัดเจน และเข้าใจง่าย",
+                "choiceIndex": 1,
+                "choiceText": "พูดช้า ชัดเจน และเข้าใจง่าย",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "ในการ demo ระบบควรทำอย่างไร||คลิกอย่างเดียวไม่ต้องพูด|พูดช้า ชัดเจน และเข้าใจง่าย|ฟังคำถามให้จบก่อนแล้วตอบตรงประเด็น|อธิบายสิ่งที่กำลังทำระหว่างการสาธิต|ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+              "questionText": "ในการ Demo ระบบควรทำอย่างไร",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "คลิกอย่างเดียวไม่ต้องพูด",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ฟังคำถามให้จบก่อนแล้วตอบตรงประเด็น",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "พูดช้า ชัดเจน และเข้าใจง่าย",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "ใช้สำรองเมื่อเกิดปัญหาระหว่างนำเสนอ",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+                "choiceIndex": 2,
+                "choiceText": "อธิบายสิ่งที่กำลังทำระหว่างการสาธิต",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "เทคนิคการพูดนำเสนอที่ดีควรเริ่มต้นด้วยสิ่งใดเพื่อให้ผู้ฟังสนใจ?||เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข|เริ่มต้นด้วยการขอบคุณสปอนเซอร์และเพื่อนบ้าน|เริ่มต้นด้วยการบ่นเรื่องความยากในการทำงาน|เริ่มต้นด้วยการสรุปผลการทดสอบ bug|เริ่มต้นด้วยการโชว์ source code ทั้งหมด",
+              "questionText": "เทคนิคการพูดนำเสนอที่ดีควรเริ่มต้นด้วยสิ่งใดเพื่อให้ผู้ฟังสนใจ?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "เริ่มต้นด้วยการบ่นเรื่องความยากในการทำงาน",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "เริ่มต้นด้วยการโชว์ Source Code ทั้งหมด",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "เริ่มต้นด้วยการขอบคุณสปอนเซอร์และเพื่อนบ้าน",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "เริ่มต้นด้วยการสรุปผลการทดสอบ Bug",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข",
+                "choiceIndex": 1,
+                "choiceText": "เริ่มต้นด้วย 'ปัญหา' ที่ระบบนี้จะเข้าไปแก้ไข",
+                "choiceImages": []
+              }
+            },
+            {
+              "signature": "นิยามของ 'นักพัฒนาที่ดี' ตามสรุปในหน้าสุดท้ายของเอกสารคืออะไร?||คนที่สามารถทำงานโดยไม่ต้องนอนติดต่อกัน 3 วัน|คนที่เขียนโค้ดได้วันละ 10,000 บรรทัด|คนที่ใช้เทคโนโลยีที่ใหม่ที่สุดเสมอแม้ไม่จำเป็น|คนที่ไม่ยอมรับฟังคำวิจารณ์จากใครทั้งสิ้น|ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+              "questionText": "นิยามของ 'นักพัฒนาที่ดี' ตามสรุปในหน้าสุดท้ายของเอกสารคืออะไร?",
+              "questionImages": [],
+              "choices": [
+                {
+                  "index": 0,
+                  "text": "คนที่ไม่ยอมรับฟังคำวิจารณ์จากใครทั้งสิ้น",
+                  "images": []
+                },
+                {
+                  "index": 1,
+                  "text": "ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+                  "images": []
+                },
+                {
+                  "index": 2,
+                  "text": "คนที่สามารถทำงานโดยไม่ต้องนอนติดต่อกัน 3 วัน",
+                  "images": []
+                },
+                {
+                  "index": 3,
+                  "text": "คนที่ใช้เทคโนโลยีที่ใหม่ที่สุดเสมอแม้ไม่จำเป็น",
+                  "images": []
+                },
+                {
+                  "index": 4,
+                  "text": "คนที่เขียนโค้ดได้วันละ 10,000 บรรทัด",
+                  "images": []
+                }
+              ],
+              "answer": {
+                "choiceKey": "txt:ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+                "choiceIndex": 1,
+                "choiceText": "ไม่ใช่แค่สร้างระบบได้ แต่ต้องอธิบายและโน้มน้าวคนอื่นให้เชื่อในสิ่งที่สร้างได้ด้วย",
+                "choiceImages": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
