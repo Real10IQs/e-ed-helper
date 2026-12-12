@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": 1797089189396,
+  "subjects": {
+    "5036": {
+      "path": "subjects/5036.json"
+    },
+    "5207": {
+      "path": "subjects/5207.json"
+    },
+    "5209": {
+      "path": "subjects/5209.json"
+    },
+    "6314": {
+      "path": "subjects/6314.json"
+    },
+    "6430": {
+      "path": "subjects/6430.json"
+    },
+    "6709": {
+      "path": "subjects/6709.json"
+    }
+  }
+}
