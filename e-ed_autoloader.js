@@ -1,12 +1,13 @@
 // ==UserScript==
 // @name         E-ED Skipper by Real (Auto-Loader)
 // @namespace    http://tampermonkey.net/
-// @version      1.1
+// @version      1.2
 // @description  Loads the latest published E-ED Skipper release from GitHub
 // @updateURL    https://raw.githubusercontent.com/Real10IQs/e-ed-helper/main/e-ed_autoloader.js
 // @downloadURL  https://raw.githubusercontent.com/Real10IQs/e-ed-helper/main/e-ed_autoloader.js
 // @match        https://e-ed.e-tech.ac.th/*
 // @require      https://cdn.jsdelivr.net/npm/mathjs@13.2.0/lib/browser/math.min.js
+// @require      https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js
 // @require      https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js
 // @grant        GM_xmlhttpRequest
 // @grant        unsafeWindow
