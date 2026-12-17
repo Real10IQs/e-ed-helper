@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "5036",
+  "quizId": "636777",
+  "lessonTitle": "แบบทดสอบหลังเรียน",
+  "subjectCode": "NT29",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 100,
+      "questions": [
+        {
+          "signature": "สถาปัตยกรรมการทดสอบแบบ 'black box testing' มีลักษณะเด่นอย่างไร?||การทดสอบที่ใช้เครื่องมือ postman เพียงอย่างเดียว|ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน|ทดสอบเฉพาะส่วนของฐานข้อมูล (database) เท่านั้น|ทดสอบโดยการอ่านโค้ดและวิเคราะห์ logic ภายใน|เป็นการทดสอบเฉพาะความปลอดภัยของระบบ",
+          "questionText": "สถาปัตยกรรมการทดสอบแบบ 'Black Box Testing' มีลักษณะเด่นอย่างไร?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ทดสอบจากหน้าจอ (UI) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การทดสอบที่ใช้เครื่องมือ Postman เพียงอย่างเดียว",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทดสอบเฉพาะส่วนของฐานข้อมูล (Database) เท่านั้น",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เป็นการทดสอบเฉพาะความปลอดภัยของระบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทดสอบโดยการอ่านโค้ดและวิเคราะห์ Logic ภายใน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ทดสอบจากหน้าจอ (ui) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+            "choiceIndex": 0,
+            "choiceText": "ทดสอบจากหน้าจอ (UI) โดยไม่ดูโค้ดหรือตรรกะภายใน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "unit testing คือการทดสอบแบบใด||ทดสอบกับผู้ใช้จริง|ทดสอบความปลอดภัย|ทดสอบความเร็ว|ทดสอบทั้งระบบพร้อมกัน|ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+          "questionText": "Unit Testing คือการทดสอบแบบใด",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ทดสอบกับผู้ใช้จริง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ทดสอบความเร็ว",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ทดสอบทั้งระบบพร้อมกัน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทดสอบความปลอดภัย",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+            "choiceIndex": 2,
+            "choiceText": "ทดสอบฟังก์ชันหรือส่วนย่อยของระบบทีละส่วน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "integration testing ใช้สำหรับอะไร||ทดสอบ ui อย่างเดียว|ทดสอบการทำงานร่วมกันของแต่ละ module|ทดสอบตัวอักษร|ทดสอบภาพ|ทดสอบสีของระบบ",
+          "questionText": "Integration Testing ใช้สำหรับอะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ทดสอบตัวอักษร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ทดสอบภาพ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทดสอบ UI อย่างเดียว",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ทดสอบการทำงานร่วมกันของแต่ละ Module",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทดสอบสีของระบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ทดสอบการทำงานร่วมกันของแต่ละ module",
+            "choiceIndex": 3,
+            "choiceText": "ทดสอบการทำงานร่วมกันของแต่ละ Module",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "system testing คืออะไร||ทดสอบทั้งระบบตาม requirement|ทดสอบเฉพาะ backend|ทดสอบเฉพาะ frontend|ทดสอบเฉพาะ ui|ทดสอบเฉพาะฐานข้อมูล",
+          "questionText": "System Testing คืออะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ทดสอบเฉพาะ Backend",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ทดสอบเฉพาะ Frontend",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทดสอบทั้งระบบตาม Requirement",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ทดสอบเฉพาะฐานข้อมูล",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทดสอบเฉพาะ UI",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ทดสอบทั้งระบบตาม requirement",
+            "choiceIndex": 2,
+            "choiceText": "ทดสอบทั้งระบบตาม Requirement",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "uat (user acceptance testing) คืออะไร||ทดสอบฐานข้อมูล|ทดสอบภาพ|ทดสอบสี|ทดสอบโค้ด|ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+          "questionText": "UAT (User Acceptance Testing) คืออะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ทดสอบสี",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ทดสอบโค้ด",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ทดสอบฐานข้อมูล",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทดสอบภาพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+            "choiceIndex": 2,
+            "choiceText": "ให้ผู้ใช้จริงทดลองใช้งานระบบ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "test case คืออะไร||รูปภาพระบบ|สีของเว็บไซต์|เอกสารที่ระบุ input, expected output และผลลัพธ์จริง|โค้ดโปรแกรม|โปรแกรมทดสอบ",
+          "questionText": "Test Case คืออะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เอกสารที่ระบุ Input, Expected Output และผลลัพธ์จริง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "รูปภาพระบบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โปรแกรมทดสอบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "โค้ดโปรแกรม",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สีของเว็บไซต์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เอกสารที่ระบุ input, expected output และผลลัพธ์จริง",
+            "choiceIndex": 0,
+            "choiceText": "เอกสารที่ระบุ Input, Expected Output และผลลัพธ์จริง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ในรายงาน bug สถานะ 'resolved' หมายถึงอะไร?||bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ|bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว|นักพัฒนากำลังดำเนินการแก้ไขโค้ด|พบ bug แล้วและกำลังบันทึกเข้าระบบ|แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+          "questionText": "ในรายงาน Bug สถานะ 'Resolved' หมายถึงอะไร?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "นักพัฒนากำลังดำเนินการแก้ไขโค้ด",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "แก้ไข Bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "พบ Bug แล้วและกำลังบันทึกเข้าระบบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Bug นั้นไม่สามารถแก้ไขได้หรือไม่มีผลต่อระบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Bug ผ่านการทดสอบซ้ำและปิดรายการเรียบร้อยแล้ว",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:แก้ไข bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+            "choiceIndex": 1,
+            "choiceText": "แก้ไข Bug เรียบร้อยแล้ว และกำลังรอการตรวจสอบ/ทดสอบซ้ำ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "สถานะของ bug แบบใดหมายถึง “กำลังแก้ไข”||closed|done|in progress|open|resolved",
+          "questionText": "สถานะของ Bug แบบใดหมายถึง “กำลังแก้ไข”",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Open",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Closed",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "In Progress",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Resolved",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Done",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:in progress",
+            "choiceIndex": 2,
+            "choiceText": "In Progress",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ขั้นตอนแรกของการ debugging คืออะไร||deploy ระบบ|fix แก้ไขโค้ด|reproduce ทำให้เกิด bug ซ้ำได้|test ใหม่|เขียนโปรแกรม",
+          "questionText": "ขั้นตอนแรกของการ Debugging คืออะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Deploy ระบบ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Fix แก้ไขโค้ด",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Test ใหม่",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เขียนโปรแกรม",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Reproduce ทำให้เกิด Bug ซ้ำได้",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:reproduce ทำให้เกิด bug ซ้ำได้",
+            "choiceIndex": 4,
+            "choiceText": "Reproduce ทำให้เกิด Bug ซ้ำได้",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "การทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?||cross-browser testing|crud validation|functional testing|load testing|white box testing",
+          "questionText": "การทดสอบระบบเมื่อมีผู้ใช้จำนวนมากเข้าใช้งานพร้อมกัน เรียกว่าอะไร?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "CRUD Validation",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Cross-Browser Testing",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Functional Testing",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "White Box Testing",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Load Testing",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:load testing",
+            "choiceIndex": 4,
+            "choiceText": "Load Testing",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}

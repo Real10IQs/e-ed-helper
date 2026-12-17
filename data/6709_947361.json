@@ -1,0 +1,2294 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "6709",
+  "quizId": "947361",
+  "lessonTitle": "แบบทดสอบก่อนเรียน",
+  "subjectCode": "1037",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 100,
+      "questions": [
+        {
+          "signature": "his greatest _________ is his attention to detail, which is essential for quality control.||course|environment|hobby|salary|strength",
+          "questionText": "His greatest _________ is his attention to detail, which is essential for quality control.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Environment",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Course",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Strength",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Hobby",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Salary",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:strength",
+            "choiceIndex": 2,
+            "choiceText": "Strength",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "it is important to keep the workshop clean and safe to ensure employee _________.||industry|language|retail|safety|service",
+          "questionText": "It is important to keep the workshop clean and safe to ensure employee _________.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Retail",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Safety",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Service",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Industry",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Language",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:safety",
+            "choiceIndex": 1,
+            "choiceText": "Safety",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the company offers great sick leave and health insurance _________ for all employees.||benefits|courses|procedures|products|strengths",
+          "questionText": "The company offers great sick leave and health insurance _________ for all employees.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Strengths",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Courses",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Products",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Benefits",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Procedures",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:benefits",
+            "choiceIndex": 3,
+            "choiceText": "Benefits",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'content' mean?||รายวิชา, หลักสูตร|ลูกค้า|สร้างสรรค์|หลัก, สำคัญที่สุด|เนื้อหา",
+          "questionText": "What does 'Content' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "รายวิชา, หลักสูตร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เนื้อหา",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สร้างสรรค์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "หลัก, สำคัญที่สุด",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ลูกค้า",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เนื้อหา",
+            "choiceIndex": 1,
+            "choiceText": "เนื้อหา",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'decide' mean?||กระตือรือร้น|ตัดสินใจ|ออกแบบ|อุปกรณ์อิเล็กทรอนิกส์|แก้ไข, ตัดต่อ",
+          "questionText": "What does 'Decide' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "กระตือรือร้น",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ออกแบบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "อุปกรณ์อิเล็กทรอนิกส์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "แก้ไข, ตัดต่อ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ตัดสินใจ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ตัดสินใจ",
+            "choiceIndex": 4,
+            "choiceText": "ตัดสินใจ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the new _________ must be able to manage a team of 20 people.||customer|manager|product|specialist|subject",
+          "questionText": "The new _________ must be able to manage a team of 20 people.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Subject",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Product",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Specialist",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Manager",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Customer",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:manager",
+            "choiceIndex": 3,
+            "choiceText": "Manager",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "his main _________ is photography; he spends weekends taking photos.||career|experience|hobby|major|position",
+          "questionText": "His main _________ is photography; he spends weekends taking photos.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Hobby",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Major",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Experience",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Career",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Position",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:hobby",
+            "choiceIndex": 0,
+            "choiceText": "Hobby",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the shift schedule is quite _________; employees can choose to start between 8 am and 10 am.||active|famous|flexible|previous|stable",
+          "questionText": "The shift schedule is quite _________; employees can choose to start between 8 am and 10 am.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Flexible",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Previous",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Stable",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Famous",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Active",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:flexible",
+            "choiceIndex": 0,
+            "choiceText": "Flexible",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'focus' mean?||งานอดิเรก|จดจ่อ, มีสมาธิ|จัดการ, รับมือ|จ้างงาน|ทันทีทันใด",
+          "questionText": "What does 'Focus' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "งานอดิเรก",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "จ้างงาน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "จดจ่อ, มีสมาธิ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "จัดการ, รับมือ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทันทีทันใด",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:จดจ่อ, มีสมาธิ",
+            "choiceIndex": 2,
+            "choiceText": "จดจ่อ, มีสมาธิ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "working in a large manufacturing _________ requires following strict safety procedures.||average|benefit|factory|language|podcast",
+          "questionText": "Working in a large manufacturing _________ requires following strict safety procedures.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Language",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Benefit",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Factory",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Average",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Podcast",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:factory",
+            "choiceIndex": 2,
+            "choiceText": "Factory",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "many people are now listening to _________ while commuting to work.||customers|managers|podcasts|products|salaries",
+          "questionText": "Many people are now listening to _________ while commuting to work.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Products",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Podcasts",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Customers",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Managers",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Salaries",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:podcasts",
+            "choiceIndex": 1,
+            "choiceText": "Podcasts",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "during the interview, the candidate showed an _________ attitude towards learning new skills.||average|enthusiastic|previous|retail|stable",
+          "questionText": "During the interview, the candidate showed an _________ attitude towards learning new skills.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Enthusiastic",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Average",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Stable",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Retail",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Previous",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:enthusiastic",
+            "choiceIndex": 0,
+            "choiceText": "Enthusiastic",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the job advertisement stated the starting _________ is 25,000 baht per month.||benefit|course|experience|procedure|salary",
+          "questionText": "The job advertisement stated the starting _________ is 25,000 Baht per month.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Experience",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Benefit",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Procedure",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Course",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Salary",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:salary",
+            "choiceIndex": 4,
+            "choiceText": "Salary",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the _________ for processing a visa application can take up to three months.||benefit|content|course|interest|procedure",
+          "questionText": "The _________ for processing a visa application can take up to three months.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Procedure",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Content",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Benefit",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Interest",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Course",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:procedure",
+            "choiceIndex": 0,
+            "choiceText": "Procedure",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'factory' mean?||ที่ชื่นชอบ|มีชื่อเสียง|ยืดหยุ่นได้|สาขาวิชา, สายงาน|โรงงาน",
+          "questionText": "What does 'Factory' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "มีชื่อเสียง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ยืดหยุ่นได้",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โรงงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สาขาวิชา, สายงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ที่ชื่นชอบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:โรงงาน",
+            "choiceIndex": 2,
+            "choiceText": "โรงงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'enthusiastic' mean?||กระตือรือร้น|ความคาดหวัง|ประสบการณ์|สภาพแวดล้อม|โรงงาน",
+          "questionText": "What does 'Enthusiastic' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "กระตือรือร้น",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ความคาดหวัง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โรงงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สภาพแวดล้อม",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ประสบการณ์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:กระตือรือร้น",
+            "choiceIndex": 0,
+            "choiceText": "กระตือรือร้น",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the company's _________ values include integrity and teamwork.||average|core|flexible|industrial|previous",
+          "questionText": "The company's _________ values include integrity and teamwork.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Core",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Average",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Flexible",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Previous",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Industrial",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:core",
+            "choiceIndex": 0,
+            "choiceText": "Core",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the goal of the training is to give students _________ experience in the workshop.||average|famous|flexible|practical|previous",
+          "questionText": "The goal of the training is to give students _________ experience in the workshop.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Previous",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Average",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Famous",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Flexible",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Practical",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:practical",
+            "choiceIndex": 4,
+            "choiceText": "Practical",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "you need to have strong _________ skills to work effectively with customers.||automotive|communication|core|design|industrial",
+          "questionText": "You need to have strong _________ skills to work effectively with customers.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Design",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Industrial",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Communication",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Automotive",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Core",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:communication",
+            "choiceIndex": 2,
+            "choiceText": "Communication",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'environment' mean?||ความคาดหวัง|ประสบการณ์|มีชื่อเสียง|สภาพแวดล้อม|โรงงาน",
+          "questionText": "What does 'Environment' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สภาพแวดล้อม",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ความคาดหวัง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โรงงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "มีชื่อเสียง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ประสบการณ์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สภาพแวดล้อม",
+            "choiceIndex": 0,
+            "choiceText": "สภาพแวดล้อม",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "we need to clearly define the _________ of the training session before starting.||content|language|procedure|safety|salary",
+          "questionText": "We need to clearly define the _________ of the training session before starting.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Procedure",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Salary",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Safety",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Content",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Language",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:content",
+            "choiceIndex": 3,
+            "choiceText": "Content",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "after reviewing all options, we need to _________ which proposal to move forward with.||adjust|decide|edit|hire|offer",
+          "questionText": "After reviewing all options, we need to _________ which proposal to move forward with.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Decide",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Adjust",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Edit",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Hire",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Offer",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:decide",
+            "choiceIndex": 0,
+            "choiceText": "Decide",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "working in the _________ industry means dealing with vehicles and transportation systems.||automotive|electronics|retail|service|software",
+          "questionText": "Working in the _________ industry means dealing with vehicles and transportation systems.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Automotive",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Service",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Retail",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Software",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Electronics",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:automotive",
+            "choiceIndex": 0,
+            "choiceText": "Automotive",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'field' mean?||จดจ่อ, มีสมาธิ|จัดการ, รับมือ|จ้างงาน|ยืดหยุ่นได้|สาขาวิชา, สายงาน",
+          "questionText": "What does 'Field' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "จดจ่อ, มีสมาธิ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "จัดการ, รับมือ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สาขาวิชา, สายงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "จ้างงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ยืดหยุ่นได้",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สาขาวิชา, สายงาน",
+            "choiceIndex": 2,
+            "choiceText": "สาขาวิชา, สายงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'flexible' mean?||งานอดิเรก|จดจ่อ, มีสมาธิ|จัดการ, รับมือ|จ้างงาน|ยืดหยุ่นได้",
+          "questionText": "What does 'Flexible' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "จ้างงาน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "จัดการ, รับมือ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ยืดหยุ่นได้",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "งานอดิเรก",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "จดจ่อ, มีสมาธิ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ยืดหยุ่นได้",
+            "choiceIndex": 2,
+            "choiceText": "ยืดหยุ่นได้",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "she has to _________ her schedule to attend the evening classes while working full-time.||adjust|focus|hire|match|stick",
+          "questionText": "She has to _________ her schedule to attend the evening classes while working full-time.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Hire",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Match",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Focus",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Stick",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Adjust",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:adjust",
+            "choiceIndex": 4,
+            "choiceText": "Adjust",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "if you want to start working immediately, you should indicate your availability to start _________.||eventually|immediately|occasionally|previously|rarely",
+          "questionText": "If you want to start working immediately, you should indicate your availability to start _________.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Eventually",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Immediately",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Previously",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Occasionally",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Rarely",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:immediately",
+            "choiceIndex": 1,
+            "choiceText": "Immediately",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'favorite' mean?||จดจ่อ, มีสมาธิ|จัดการ, รับมือ|ที่ชื่นชอบ|ยืดหยุ่นได้|สาขาวิชา, สายงาน",
+          "questionText": "What does 'Favorite' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "จดจ่อ, มีสมาธิ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "จัดการ, รับมือ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ยืดหยุ่นได้",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สาขาวิชา, สายงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ที่ชื่นชอบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ที่ชื่นชอบ",
+            "choiceIndex": 4,
+            "choiceText": "ที่ชื่นชอบ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "in the it _________, we often work with the latest software and hardware.||benefit|field|hobby|practice|salary",
+          "questionText": "In the IT _________, we often work with the latest software and hardware.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Benefit",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Practice",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Hobby",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Salary",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Field",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:field",
+            "choiceIndex": 4,
+            "choiceText": "Field",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "he wants a more _________ job where he won't be laid off easily, even if the salary is lower.||enthusiastic|famous|practical|previous|stable",
+          "questionText": "He wants a more _________ job where he won't be laid off easily, even if the salary is lower.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Stable",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Previous",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Famous",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Practical",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Enthusiastic",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:stable",
+            "choiceIndex": 0,
+            "choiceText": "Stable",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'create' mean?||ตัดสินใจ|ลูกค้า|สร้างสรรค์|ออกแบบ|แก้ไข, ตัดต่อ",
+          "questionText": "What does 'Create' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สร้างสรรค์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "แก้ไข, ตัดต่อ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ลูกค้า",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ออกแบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ตัดสินใจ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สร้างสรรค์",
+            "choiceIndex": 0,
+            "choiceText": "สร้างสรรค์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "she has five years of _________ working as an accountant.||expectation|experience|interest|position|salary",
+          "questionText": "She has five years of _________ working as an accountant.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Salary",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Expectation",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Interest",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Position",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Experience",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:experience",
+            "choiceIndex": 4,
+            "choiceText": "Experience",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'career' mean?||รายวิชา, หลักสูตร|สื่อสาร|หลัก, สำคัญที่สุด|อาชีพ|เนื้อหา",
+          "questionText": "What does 'Career' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สื่อสาร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "รายวิชา, หลักสูตร",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เนื้อหา",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "หลัก, สำคัญที่สุด",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "อาชีพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:อาชีพ",
+            "choiceIndex": 4,
+            "choiceText": "อาชีพ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'average' mean?||ค่าเฉลี่ย|สวัสดิการ, ผลประโยชน์|สื่อสาร|อาชีพ|เนื้อหา",
+          "questionText": "What does 'Average' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สื่อสาร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เนื้อหา",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "อาชีพ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ค่าเฉลี่ย",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สวัสดิการ, ผลประโยชน์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ค่าเฉลี่ย",
+            "choiceIndex": 3,
+            "choiceText": "ค่าเฉลี่ย",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the company decided to _________ ten new technicians for the production line.||apply|decide|design|edit|hire",
+          "questionText": "The company decided to _________ ten new technicians for the production line.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Decide",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Edit",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Design",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Apply",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Hire",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:hire",
+            "choiceIndex": 4,
+            "choiceText": "Hire",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'automotive' mean?||ค่าเฉลี่ย|สวัสดิการ, ผลประโยชน์|สื่อสาร|อาชีพ|เกี่ยวกับยานยนต์",
+          "questionText": "What does 'Automotive' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สวัสดิการ, ผลประโยชน์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ค่าเฉลี่ย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เกี่ยวกับยานยนต์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สื่อสาร",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "อาชีพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เกี่ยวกับยานยนต์",
+            "choiceIndex": 2,
+            "choiceText": "เกี่ยวกับยานยนต์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'design' mean?||กระตือรือร้น|สภาพแวดล้อม|ออกแบบ|อุปกรณ์อิเล็กทรอนิกส์|แก้ไข, ตัดต่อ",
+          "questionText": "What does 'Design' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "อุปกรณ์อิเล็กทรอนิกส์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "แก้ไข, ตัดต่อ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "กระตือรือร้น",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ออกแบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สภาพแวดล้อม",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ออกแบบ",
+            "choiceIndex": 3,
+            "choiceText": "ออกแบบ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the manager needs to _________ customer complaints efficiently.||apply|communicate|create|decide|handle",
+          "questionText": "The manager needs to _________ customer complaints efficiently.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Apply",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Create",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Decide",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Handle",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Communicate",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:handle",
+            "choiceIndex": 3,
+            "choiceText": "Handle",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'edit' mean?||กระตือรือร้น|ความคาดหวัง|สภาพแวดล้อม|อุปกรณ์อิเล็กทรอนิกส์|แก้ไข, ตัดต่อ",
+          "questionText": "What does 'Edit' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ความคาดหวัง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "อุปกรณ์อิเล็กทรอนิกส์",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สภาพแวดล้อม",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "กระตือรือร้น",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "แก้ไข, ตัดต่อ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:แก้ไข, ตัดต่อ",
+            "choiceIndex": 4,
+            "choiceText": "แก้ไข, ตัดต่อ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'core' mean?||ตัดสินใจ|รายวิชา, หลักสูตร|ลูกค้า|สร้างสรรค์|หลัก, สำคัญที่สุด",
+          "questionText": "What does 'Core' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "รายวิชา, หลักสูตร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ตัดสินใจ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สร้างสรรค์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ลูกค้า",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "หลัก, สำคัญที่สุด",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:หลัก, สำคัญที่สุด",
+            "choiceIndex": 4,
+            "choiceText": "หลัก, สำคัญที่สุด",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'famous' mean?||จดจ่อ, มีสมาธิ|ที่ชื่นชอบ|มีชื่อเสียง|ยืดหยุ่นได้|สาขาวิชา, สายงาน",
+          "questionText": "What does 'Famous' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "มีชื่อเสียง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ที่ชื่นชอบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "จดจ่อ, มีสมาธิ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สาขาวิชา, สายงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ยืดหยุ่นได้",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:มีชื่อเสียง",
+            "choiceIndex": 0,
+            "choiceText": "มีชื่อเสียง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'adaptable' mean?||กระตือรือร้น|ค่าเฉลี่ย|ที่ปรับตัวได้|ปรับเปลี่ยน, ปรับแต่ง|สมัครงาน",
+          "questionText": "What does 'Adaptable' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ที่ปรับตัวได้",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ปรับเปลี่ยน, ปรับแต่ง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "กระตือรือร้น",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ค่าเฉลี่ย",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สมัครงาน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ที่ปรับตัวได้",
+            "choiceIndex": 0,
+            "choiceText": "ที่ปรับตัวได้",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "her _________ is in computer science, which is why she applied for the software development position.||benefit|customer|hobby|major|safety",
+          "questionText": "Her _________ is in Computer Science, which is why she applied for the software development position.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Customer",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Hobby",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Major",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Benefit",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Safety",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:major",
+            "choiceIndex": 2,
+            "choiceText": "Major",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'handle' mean?||งานอดิเรก|จัดการ, รับมือ|จ้างงาน|ทันทีทันใด|ทางอุตสาหกรรม",
+          "questionText": "What does 'Handle' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "งานอดิเรก",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "จัดการ, รับมือ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทันทีทันใด",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "จ้างงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทางอุตสาหกรรม",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:จัดการ, รับมือ",
+            "choiceIndex": 1,
+            "choiceText": "จัดการ, รับมือ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'experience' mean?||ที่ชื่นชอบ|ประสบการณ์|มีชื่อเสียง|สาขาวิชา, สายงาน|โรงงาน",
+          "questionText": "What does 'Experience' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ที่ชื่นชอบ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "โรงงาน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ประสบการณ์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "มีชื่อเสียง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สาขาวิชา, สายงาน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ประสบการณ์",
+            "choiceIndex": 2,
+            "choiceText": "ประสบการณ์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'communicate' mean?||รายวิชา, หลักสูตร|สร้างสรรค์|สื่อสาร|หลัก, สำคัญที่สุด|เนื้อหา",
+          "questionText": "What does 'Communicate' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เนื้อหา",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "หลัก, สำคัญที่สุด",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สร้างสรรค์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "รายวิชา, หลักสูตร",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สื่อสาร",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สื่อสาร",
+            "choiceIndex": 4,
+            "choiceText": "สื่อสาร",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'benefit' mean?||สวัสดิการ, ผลประโยชน์|สื่อสาร|หลัก, สำคัญที่สุด|อาชีพ|เนื้อหา",
+          "questionText": "What does 'Benefit' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สวัสดิการ, ผลประโยชน์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สื่อสาร",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "อาชีพ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เนื้อหา",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "หลัก, สำคัญที่สุด",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สวัสดิการ, ผลประโยชน์",
+            "choiceIndex": 0,
+            "choiceText": "สวัสดิการ, ผลประโยชน์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'expectation' mean?||ความคาดหวัง|ที่ชื่นชอบ|ประสบการณ์|มีชื่อเสียง|โรงงาน",
+          "questionText": "What does 'Expectation' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ความคาดหวัง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ประสบการณ์",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โรงงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ที่ชื่นชอบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "มีชื่อเสียง",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ความคาดหวัง",
+            "choiceIndex": 0,
+            "choiceText": "ความคาดหวัง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'electronics' mean?||กระตือรือร้น|ความคาดหวัง|ประสบการณ์|สภาพแวดล้อม|อุปกรณ์อิเล็กทรอนิกส์",
+          "questionText": "What does 'Electronics' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สภาพแวดล้อม",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "อุปกรณ์อิเล็กทรอนิกส์",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ความคาดหวัง",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "กระตือรือร้น",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ประสบการณ์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:อุปกรณ์อิเล็กทรอนิกส์",
+            "choiceIndex": 1,
+            "choiceText": "อุปกรณ์อิเล็กทรอนิกส์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'apply' mean?||ค่าเฉลี่ย|สมัครงาน|สวัสดิการ, ผลประโยชน์|อาชีพ|เกี่ยวกับยานยนต์",
+          "questionText": "What does 'Apply' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ค่าเฉลี่ย",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สมัครงาน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "อาชีพ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สวัสดิการ, ผลประโยชน์",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เกี่ยวกับยานยนต์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สมัครงาน",
+            "choiceIndex": 1,
+            "choiceText": "สมัครงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'adjust' mean?||ค่าเฉลี่ย|ปรับเปลี่ยน, ปรับแต่ง|สมัครงาน|สวัสดิการ, ผลประโยชน์|อาชีพ",
+          "questionText": "What does 'Adjust' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ปรับเปลี่ยน, ปรับแต่ง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ค่าเฉลี่ย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สวัสดิการ, ผลประโยชน์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สมัครงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "อาชีพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ปรับเปลี่ยน, ปรับแต่ง",
+            "choiceIndex": 0,
+            "choiceText": "ปรับเปลี่ยน, ปรับแต่ง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'hire' mean?||งานอดิเรก|จ้างงาน|ทันทีทันใด|ทางอุตสาหกรรม|อุตสาหกรรม",
+          "questionText": "What does 'Hire' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ทางอุตสาหกรรม",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "อุตสาหกรรม",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "จ้างงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "งานอดิเรก",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทันทีทันใด",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:จ้างงาน",
+            "choiceIndex": 2,
+            "choiceText": "จ้างงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the new employee is highly _________ and finds solutions quickly when facing new challenges.||adaptable|average|enthusiastic|famous|previous",
+          "questionText": "The new employee is highly _________ and finds solutions quickly when facing new challenges.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Adaptable",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Famous",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Previous",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Enthusiastic",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Average",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:adaptable",
+            "choiceIndex": 0,
+            "choiceText": "Adaptable",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'course' mean?||ตัดสินใจ|รายวิชา, หลักสูตร|ลูกค้า|สร้างสรรค์|ออกแบบ",
+          "questionText": "What does 'Course' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ลูกค้า",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ออกแบบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ตัดสินใจ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สร้างสรรค์",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "รายวิชา, หลักสูตร",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:รายวิชา, หลักสูตร",
+            "choiceIndex": 4,
+            "choiceText": "รายวิชา, หลักสูตร",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'active' mean?||กระตือรือร้น|ที่ปรับตัวได้|ปรับเปลี่ยน, ปรับแต่ง|สมัครงาน|เกี่ยวกับยานยนต์",
+          "questionText": "What does 'Active' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "กระตือรือร้น",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สมัครงาน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เกี่ยวกับยานยนต์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ปรับเปลี่ยน, ปรับแต่ง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ที่ปรับตัวได้",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:กระตือรือร้น",
+            "choiceIndex": 0,
+            "choiceText": "กระตือรือร้น",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "as a graphic designer, you will need to _________ new logos and branding materials.||adjust|apply|design|handle|match",
+          "questionText": "As a graphic designer, you will need to _________ new logos and branding materials.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Apply",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Handle",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Match",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Adjust",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Design",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:design",
+            "choiceIndex": 4,
+            "choiceText": "Design",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'customer' mean?||ตัดสินใจ|ลูกค้า|ออกแบบ|อุปกรณ์อิเล็กทรอนิกส์|แก้ไข, ตัดต่อ",
+          "questionText": "What does 'Customer' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ตัดสินใจ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "แก้ไข, ตัดต่อ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ลูกค้า",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "อุปกรณ์อิเล็กทรอนิกส์",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ออกแบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ลูกค้า",
+            "choiceIndex": 2,
+            "choiceText": "ลูกค้า",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "to get this job, you must _________ for the position by submitting your resume online.||apply|create|decide|handle|match",
+          "questionText": "To get this job, you must _________ for the position by submitting your resume online.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Decide",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Create",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Apply",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Handle",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Match",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:apply",
+            "choiceIndex": 2,
+            "choiceText": "Apply",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "before sending the report, please _________ the document for any grammar mistakes.||apply|edit|handle|hire|match",
+          "questionText": "Before sending the report, please _________ the document for any grammar mistakes.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Edit",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Hire",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Apply",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Match",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Handle",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:edit",
+            "choiceIndex": 0,
+            "choiceText": "Edit",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the job need 2 years of _______||benefit|course|experience|procedure|salary",
+          "questionText": "The job need 2 years of _______",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Course",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Experience",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Salary",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Benefit",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Procedure",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:experience",
+            "choiceIndex": 1,
+            "choiceText": "Experience",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "6314",
+  "quizId": "866909",
+  "lessonTitle": "หน่วยที่ 4 การวัดการกระจาย (สัปดาห์ที่ 5-6) - pretest การวัดการกระจายสัมบูรณ์และการวัดการกระจายสัมพัทธ์",
+  "subjectCode": "1014",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 70,
+      "questions": [
+        {
+          "signature": "แผนกขายบันทึกยอดขายสินค้า (ชิ้น) ใน 6 วัน ได้ดังนี้: 45, 52, 38, 60, 55, 72 พิสัยของยอดขายสินค้าคือข้อใด?||24|30|34|38|72",
+          "questionText": "แผนกขายบันทึกยอดขายสินค้า (ชิ้น) ใน 6 วัน ได้ดังนี้: 45, 52, 38, 60, 55, 72 พิสัยของยอดขายสินค้าคือข้อใด?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "38",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "24",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "72",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "30",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "34",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:34",
+            "choiceIndex": 4,
+            "choiceText": "34",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "หากข้อมูลชุดหนึ่งคือ 10, 10, 10, 10, 10 ข้อใดสรุปเกี่ยวกับพิสัยของข้อมูลชุดนี้ได้อย่างถูกต้อง?||พิสัยมีค่าติดลบ|พิสัยมีค่าเท่ากับ 0|พิสัยมีค่าเท่ากับ 1|พิสัยมีค่าเท่ากับ 10|พิสัยหาค่าไม่ได้",
+          "questionText": "หากข้อมูลชุดหนึ่งคือ 10, 10, 10, 10, 10 ข้อใดสรุปเกี่ยวกับพิสัยของข้อมูลชุดนี้ได้อย่างถูกต้อง?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "พิสัยมีค่าเท่ากับ 0",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "พิสัยหาค่าไม่ได้",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "พิสัยมีค่าเท่ากับ 10",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "พิสัยมีค่าติดลบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "พิสัยมีค่าเท่ากับ 1",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:พิสัยมีค่าเท่ากับ 0",
+            "choiceIndex": 0,
+            "choiceText": "พิสัยมีค่าเท่ากับ 0",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "สัญลักษณ์ทางสถิติในข้อใด ใช้แทน \"ส่วนเบี่ยงเบนมาตรฐานของประชากร\" และ \"ส่วนเบี่ยงเบนมาตรฐานของกลุ่มตัวอย่าง\" ตามลำดับ?||https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-1.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-2.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-3.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-4.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c.jpg",
+          "questionText": "สัญลักษณ์ทางสถิติในข้อใด ใช้แทน \"ส่วนเบี่ยงเบนมาตรฐานของประชากร\" และ \"ส่วนเบี่ยงเบนมาตรฐานของกลุ่มตัวอย่าง\" ตามลำดับ?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-3.jpg"
+              ]
+            },
+            {
+              "index": 1,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c.jpg"
+              ]
+            },
+            {
+              "index": 2,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-4.jpg"
+              ]
+            },
+            {
+              "index": 3,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-1.jpg"
+              ]
+            },
+            {
+              "index": 4,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-2.jpg"
+              ]
+            }
+          ],
+          "answer": {
+            "choiceKey": "img:https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-1.jpg",
+            "choiceIndex": 3,
+            "choiceText": "",
+            "choiceImages": [
+              "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-1.jpg"
+            ]
+          }
+        },
+        {
+          "signature": "กำหนดข้อมูลกลุ่มตัวอย่าง: 3, 5, 7, 9, 11 ส่วนเบี่ยงเบนมาตรฐานของข้อมูลชุดนี้มีค่าประมาณเท่าใด?||10.00|2.50|2.83|3.16|8.00",
+          "questionText": "กำหนดข้อมูลกลุ่มตัวอย่าง: 3, 5, 7, 9, 11 ส่วนเบี่ยงเบนมาตรฐานของข้อมูลชุดนี้มีค่าประมาณเท่าใด?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "8.00",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "2.83",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "10.00",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "3.16",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "2.50",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:2.83",
+            "choiceIndex": 1,
+            "choiceText": "2.83",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}

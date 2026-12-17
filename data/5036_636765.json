@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "5036",
+  "quizId": "636765",
+  "lessonTitle": "แบบทดสอบหลังเรียน",
+  "subjectCode": "NT29",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 100,
+      "questions": [
+        {
+          "signature": "ขั้นตอนแรกของการดำเนินโครงงาน it คือข้อใด||deploy|system analysis (วิเคราะห์ระบบ)|system design|system design|testing",
+          "questionText": "ขั้นตอนแรกของการดำเนินโครงงาน IT คือข้อใด",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "System Design",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Testing",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Deploy",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "System Analysis (วิเคราะห์ระบบ)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "System Design",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:system analysis (วิเคราะห์ระบบ)",
+            "choiceIndex": 3,
+            "choiceText": "System Analysis (วิเคราะห์ระบบ)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "functional requirements คืออะไร||การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความสวยงามของระบบ|สิ่งที่ระบบต้องสามารถทำงานได้|โครงสร้างฐานข้อมูล",
+          "questionText": "Functional Requirements คืออะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การเพิ่มฟีเจอร์ใหม่",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การเขียนโค้ด",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สิ่งที่ระบบต้องสามารถทำงานได้",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ความสวยงามของระบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "โครงสร้างฐานข้อมูล",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สิ่งที่ระบบต้องสามารถทำงานได้",
+            "choiceIndex": 2,
+            "choiceText": "สิ่งที่ระบบต้องสามารถทำงานได้",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "non-functional requirements เกี่ยวข้องกับข้อใด||การวาดแผนผัง|การสร้างโลโก้|การเขียนโค้ด|การเพิ่มฟีเจอร์ใหม่|ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+          "questionText": "Non-Functional Requirements เกี่ยวข้องกับข้อใด",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การวาดแผนผัง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การสร้างโลโก้",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การเพิ่มฟีเจอร์ใหม่",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การเขียนโค้ด",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+            "choiceIndex": 4,
+            "choiceText": "ความเร็ว ความปลอดภัย และประสิทธิภาพของระบบ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "use case diagram ใช้แสดงอะไร||รายงานผลการทำงาน|ออกแบบแนวคิดระบบ|โครงสร้างฐานข้อมูล|โครงสร้างระบบย่อย|ใครสามารถทำอะไรได้ในระบบ",
+          "questionText": "Use Case Diagram ใช้แสดงอะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "โครงสร้างฐานข้อมูล",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ใครสามารถทำอะไรได้ในระบบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "รายงานผลการทำงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "โครงสร้างระบบย่อย",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ออกแบบแนวคิดระบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ใครสามารถทำอะไรได้ในระบบ",
+            "choiceIndex": 1,
+            "choiceText": "ใครสามารถทำอะไรได้ในระบบ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "activity diagram มีหน้าที่อะไร||รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|แสดงโครงสร้างข้อมูล|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+          "questionText": "Activity Diagram มีหน้าที่อะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ใครสามารถทำอะไรได้ในระบบ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "แสดงโครงสร้างข้อมูล",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "รายงานผลการทำงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:แสดงลำดับขั้นตอนการทำงานของระบบ",
+            "choiceIndex": 1,
+            "choiceText": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "class diagram ใช้แสดงอะไร||การจัดหน้าระบบ|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+          "questionText": "Class Diagram ใช้แสดงอะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การจัดหน้าระบบ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ใครสามารถทำอะไรได้ในระบบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "รายงานผลการทำงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+            "choiceIndex": 4,
+            "choiceText": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล||กำหนด entity และ attribute|รายงานผลการทำงาน|แสดงลำดับขั้นตอนการทำงานของระบบ|โครงสร้างของคลาสและความสัมพันธ์ในระบบ|ใครสามารถทำอะไรได้ในระบบ",
+          "questionText": "ข้อใดคือขั้นตอนในการออกแบบฐานข้อมูล",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "รายงานผลการทำงาน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "กำหนด Entity และ Attribute",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โครงสร้างของคลาสและความสัมพันธ์ในระบบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "แสดงลำดับขั้นตอนการทำงานของระบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ใครสามารถทำอะไรได้ในระบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:กำหนด entity และ attribute",
+            "choiceIndex": 1,
+            "choiceText": "กำหนด Entity และ Attribute",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "wireframe อยู่ในขั้นตอนไหนของการพัฒนา||coding|deployment|maintenance|testing|ui design",
+          "questionText": "Wireframe อยู่ในขั้นตอนไหนของการพัฒนา",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "UI Design",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Maintenance",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Testing",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Coding",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Deployment",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ui design",
+            "choiceIndex": 0,
+            "choiceText": "UI Design",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ในขั้นตอนการพัฒนา (development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?||deploy งานขึ้น server จริง|ตั้งค่า project & environment เช่น ติดตั้ง framework และ github|ทดสอบ unit test & integration test|พัฒนา frontend ตาม wireframe|เขียนคู่มือการใช้งาน (user manual)",
+          "questionText": "ในขั้นตอนการพัฒนา (Development) สิ่งแรกที่ควรทำตามลำดับในเอกสารคืออะไร?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เขียนคู่มือการใช้งาน (User Manual)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Deploy งานขึ้น Server จริง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ตั้งค่า Project & Environment เช่น ติดตั้ง Framework และ GitHub",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "พัฒนา Frontend ตาม Wireframe",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ทดสอบ Unit Test & Integration Test",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ตั้งค่า project & environment เช่น ติดตั้ง framework และ github",
+            "choiceIndex": 2,
+            "choiceText": "ตั้งค่า Project & Environment เช่น ติดตั้ง Framework และ GitHub",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ui design ระดับใดที่เน้นการวาง layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?||backend api design|hi-fi mockup|interactive prototype|lo-fi wireframe|sql schema design",
+          "questionText": "UI Design ระดับใดที่เน้นการวาง Layout ด้วย 'กล่อง' หรือการวาดมือเบื้องต้น?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Backend API Design",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Hi-Fi Mockup",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "SQL Schema Design",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Interactive Prototype",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Lo-Fi Wireframe",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:lo-fi wireframe",
+            "choiceIndex": 4,
+            "choiceText": "Lo-Fi Wireframe",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}

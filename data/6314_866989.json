@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "6314",
+  "quizId": "866989",
+  "lessonTitle": "หน่วยที่ 9 อสมการเชิงเส้น (สัปดาห์ที่ 15) - pretest : อสมการเชิงเส้น",
+  "subjectCode": "1014",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 80,
+      "questions": [
+        {
+          "signature": "ข้อใดคือรูปแบบทั่วไปของอสมการเชิงเส้นสองตัวแปร||ax + by + c > 0|ax2 + by + c = 0|ax2 + by2 < c|xy + x + y = 0|y = mx + c",
+          "questionText": "ข้อใดคือรูปแบบทั่วไปของอสมการเชิงเส้นสองตัวแปร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Ax2 + By2 < C",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "y = mx + c",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Ax + By + C > 0",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "xy + x + y = 0",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Ax2 + By + C = 0",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ax + by + c > 0",
+            "choiceIndex": 2,
+            "choiceText": "Ax + By + C > 0",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ประโยค \"ซื้อปากกา (x) ราคาด้ามละ 5 บาท และดินสอ (y) ราคาแท่งละ 3 บาท โดยมีเงินอยู่เพียง 50 บาท\" ตรงกับอสมการใด||5x + 3y < 50|5x + 3y = 50|5x + 3y > 50|data:image/png;base64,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|data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIYAAAAZCAIAAAB7K8FQAAAF2klEQVR4AezZyUuWWxgA8G7/QOOqRYtqEwQtmja1KGigIoqCIiKCohGCBm4zbRq4US2CJmjRokWCoAuVq4IuFMERRcGNutCt419w748OvLx9w/Hz9TNE/Hh4OMNznvPMz3l15X/Lv0VmgZUrln+LzALLLllkDlmxYtklyy5ZdBZYdAItZ8nScsm5c+f+yvu1trb+AS37+vqS248cOfJnLs3RKxEgbYO0JHV1dbt27bK7du3amzdvTkxM5HAoOJ1XlnR1dW3evPmf338bNmwoeFMZF/lj//79DQ0Njx8/dvnQ0NC+ffvoX8YrSmEVV//nz5/Hjh2bmpoiIed9/vxZ6JTCNrtL+Hx4ePjq1at///7btGlTKRfPh+b169dUbW5ufvnypcvb29vXrFnz/PnzDDxHRkYynHIkrr5daSFeyUbCT58+ffnyhQv5ydk4ZHfJ4OAg1tu2bYPLBbJemsNxhtPT04cPH96+fXsgW7du3e7duykcpnPCb9++VVu+fv06V9/E1ecJQfPixQuyBXmuXbsmbt69exemEZzdJW1tbfiOjY1RiR23bNny5s0bKwEkqcV0MQkrs5o7HI/jf3/90jSiksJW8HfvkydPjBMghsWCESp+v337Njo6unPnThKiwSo5GBnE1R8YGHB269atcAIlxk12l/T09Ljs0aNHhw4dUi6NHzx4oGgaAKqy0YULF4KGwrC+vh7Z3r177ZYRRLcSIUUePnyILf7KRUVFhXECNTU1xgcPHoTzQbYpgJOTk7dv366url6/fj0teDGfMr0SV7+pqQkxznACO3bsMA4GMSgG2V2CI6OzBX2USz327NmzbCHQbOkoP378kLzv37/Xja9fvy4MkdkqI4hrDtA5XZ0w1940OZcmFxHpxo0bSQ1J1nMGR48eRTk+Pu7toDOFZ5K0yyFLphH1E5r0YNWqVaah4hkUg+wuIb3IYvqEtYwxFmgwoCFLvXr16vTp06TnLYsFQVUJ4OGEAA5T2DQCp06dknn6CubqZwjAM2fOOCIvYUBOkXH8+HHjUoDn1P3Ozk6Jztn6QcFT2MbVL3iqlMXsLsnnHvJU7022Pn78yBlilnpp5yUEYcCsAcSyFThMYdMIsJ3k0Fm8huVrZWUlYhdxEpMZAyEik8SHcSnAr9zJweohSZ4+fVrKKTT56ltMw8zMjGlOg7GSA/NyCelz2OVMJakItfj9+3e4GDBrgPPnz6OBwxQ2LQXu3r2LrKqqCgaXLl1yr35AQgkkWS3OCuh1Eb3E8/revXuSQCRpTsUOYl5s68CBA7bSxdO0u7sbloVwBDK6xGWqyq1bt9KsQ9kNTcw6iZlGhAphvV3oWZw/6Oded0I4zSoE4OrVq8OiTi47dfXGxkYrly9fhosBXbzQdI4PHz6cPHlSL5FhfFOM3rojcfXDt4GIRJxAR0eH9E2mxQYZXSJJ2VoAEi6w5oA7d+4YJ/o/e/ZMyaKn/q+36zQJMbLMoC45y2ppbj4vLDIoDEQim6JRtVwdjljPB669cuXKxo0b1T0F0Cln88lyVmZVf8+ePWLCVwizhLMiUuKK0TCN4IwuwTHUIo8TIeaLhBC0Uv2D/oqA3qhihCLu7U8gyjsYAVXCv/jgCI0tbsYtuVrSuEvdZ1C7AVQ/NIImfun9+/d1cj0piB3OloLj6vOroscgzMI4HB/enGkJi92S3SUM19vb66PEm8oXiaCora0N1V9o+CKxor2Hi4UVbxGRfGFlPpibW1pa0ldjzgRpnsSTx1bCA8ygIMzVEwkT/IupH2hYn0EYgXHkq4iRhWErjrO7BF+Gdpm4BmKNpSwCMaI3AgPTALyFDA7TFM4yZJH01cXYStO0DPk3+bLRFSKAIP9UWCmmftiFGYRZaM0UIiYuCfoA83JJYLE4sbeGTnbx4sW4eCKXySKAIM6h7LtL0CWyR3k8ceKExi5Oy26yhWa4BF3S39+vfPsbnzfFQptvIfgvQZd4cytECo5avxAmW2ie/wMAAP//c3Xa0QAAAAZJREFUAwA8RQLs4USvjQAAAABJRU5ErkJggg==",
+          "questionText": "ประโยค \"ซื้อปากกา (x) ราคาด้ามละ 5 บาท และดินสอ (y) ราคาแท่งละ 3 บาท โดยมีเงินอยู่เพียง 50 บาท\" ตรงกับอสมการใด",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "5x + 3y < 50",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "5x + 3y > 50",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "",
+              "images": [
+                "data:image/png;base64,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"
+              ]
+            },
+            {
+              "index": 3,
+              "text": "5x + 3y = 50",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "",
+              "images": [
+                "data:image/png;base64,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"
+              ]
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:5x + 3y < 50",
+            "choiceIndex": 0,
+            "choiceText": "5x + 3y < 50",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "อสมการ x>2x > 2 แทนด้วยกราฟข้อใด||จุดทึบที่ 2 ระบายขวา|จุดทึบที่ 2 ระบายซ้าย|ระบายทั้งเส้น|เส้นประที่ 2 ระบายขวา|เส้นประที่ 2 ระบายซ้าย",
+          "questionText": "อสมการ x>2x > 2 แทนด้วยกราฟข้อใด",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เส้นประที่ 2 ระบายซ้าย",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "จุดทึบที่ 2 ระบายขวา",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "จุดทึบที่ 2 ระบายซ้าย",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เส้นประที่ 2 ระบายขวา",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ระบายทั้งเส้น",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:จุดทึบที่ 2 ระบายขวา",
+            "choiceIndex": 1,
+            "choiceText": "จุดทึบที่ 2 ระบายขวา",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "อสมการ x+y>3x + y > 3 เมื่อเขียนกราฟแล้ว จุดใดอยู่ในบริเวณคำตอบ||(0,2,)|(1,0)|(1,1)|(2,1)|(2,2)",
+          "questionText": "อสมการ x+y>3x + y > 3 เมื่อเขียนกราฟแล้ว จุดใดอยู่ในบริเวณคำตอบ",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "(2,2)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "(0,2,)",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "(1,0)",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "(2,1)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "(1,1)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:(2,2)",
+            "choiceIndex": 0,
+            "choiceText": "(2,2)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "เส้นตรง 2x+y=8 ตัดแกน x ที่จุดใด (แทนค่า y=0)||(0,4)|(0,8)|(2,0)|(4,0)|(8,0)",
+          "questionText": "เส้นตรง 2x+y=8 ตัดแกน X ที่จุดใด (แทนค่า y=0)",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "(0,4)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "(8,0)",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "(4,0)",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "(2,0)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "(0,8)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:(4,0)",
+            "choiceIndex": 2,
+            "choiceText": "(4,0)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "เส้นตรง x−3y=9 ตัดแกน y ที่จุดใด (แทนค่า x=0)||(0,3)|(0,9)|(0,−3)|(9,0)|(−3,0)",
+          "questionText": "เส้นตรง x−3y=9 ตัดแกน Y ที่จุดใด (แทนค่า x=0)",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "(0,9)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "(9,0)",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "(0,3)",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "(−3,0)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "(0,−3)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:(0,−3)",
+            "choiceIndex": 4,
+            "choiceText": "(0,−3)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "อสมการ 4x+5y≤20 มีจุดตัดแกน x และ y คือคู่ใด||(10,0) และ (0,10)|(20,0) และ (0,20)|(4,0) และ (0,5)|(5,0) และ (0,4)|(−5,0) และ (0,−4)",
+          "questionText": "อสมการ 4x+5y≤20 มีจุดตัดแกน X และ Y คือคู่ใด",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "(20,0) และ (0,20)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "(4,0) และ (0,5)",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "(5,0) และ (0,4)",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "(10,0) และ (0,10)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "(−5,0) และ (0,−4)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:(5,0) และ (0,4)",
+            "choiceIndex": 2,
+            "choiceText": "(5,0) และ (0,4)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "|data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAR4AAAAZCAIAAABo2daNAAAMs0lEQVR4AewabWhb1/VSCjMUXvar/jFSlYDzmIdUDeK222KbQfKKBjVzK0VOW7QxgQsjJrBm0PKQgy1EA1k3Wnkbc9EfkSVWpWJmD7QooZCPH23dH7KEPV4DpiI/hgOBWhDQj8B2zrn3vnff05PiJPYaJxLvXd17z7nn3nvuOfd8SE/9t/fpcaDHgV3gwFOs9+lxoMeBXeBAT7V2gak9kj0OMNZTrZ4U9DiwKxzoqdausHWvE218ODT0YeM72sVjMm1PtbZ/kC3rXLayuX38vYZZTmrik1zyXTshJMsSVk7uLfWrTA5lN+Tit/8Nu345C9dMZRK5s/0tP/Gq1WpUMm8NHTqx1FFnNlcXi9n3osP7nx36bd66s/0z2VOYIEAz4XqTPtVwPmW1rb6SRIR6eCZZYQzMmjYTLp0MtKE9dh2R6QzLL5WzZi1TSuvWhSVQs+1s8glWrTvW0ntHgkdmvxn+4NpXc2P9Xdj1vUAkM3dC74Kxx0GN7EyRrZtBvJc1LWy2KxZjxvTxfFALmuvFqKYF1zLNz6eeAMWCgw3oIau6WLVCOkrAetWPOYDmfR5ctdA+Tla89PZCu7V5ZX5yeOCV7LfHP61fz02O9Pd1W3b/C+NjYyP697sidSOwB2CBqc/JXinFSptFCpxcceDzxh7YlnuJxvzK1AF31/Za+o/04kIxNn5/W3apFlp5fm9hiXZfnRp1CfvFG12IlYi/op/8UY6PPUqTgbMhBmlap35VS1V8GKgO4RNAece6slhZ3WxBVTx3W1tbSlP0ur5aG5X0m0PDv7v6/KlLN67PJUL7XOCHa0juKXyjjYjghOqa5rj7hC+bG9kh2KnzIBFkIwzg6QRAID7wToWNjezLkqvcT5NElKigwqMopUcZBZRpiFgnMIF6nCZjYlJCU6YGVHiIFAdpmjKqfVJAxk5lGdDDXOLhiIEbk5YE5PldDuuREyGanFzzUAY0BBHfGFEQo8RZIFBzZqTFQEGYABPIjPE7JRcBmPuRmIBMD56ajeGoFpw0Wnl5L5UmwO47qLDKwriEVTNoGQfDWLJKoZapN0uxdTPKhcCmzSuwjXgxVuBj6xlmBvlWGffdeX8pthCVm6wkHXyCtjseX2ePvPbxrVuF6EAsL2OkL1MD+392tpOx3qrlzVeCR898M/LHayt/TxkHd9wGNZYuhErNemawaPrxobJYy1SbpQnLfANjYs4bWTayb5gsLSId2nPOkIwNkXPfWM6DQxKQnf7c3shGwU+j8c1qhqWCQtTKhRoQL8Ss1CwXTTkvfgPlUKFZT+vFuHPcCJCv6+ib6gkCBuhV0GQgADRrIVaMS+3qOimMFE85qcWRMzQexUCsWYDFV2M5T4usFTCJUiks6CR8oFdmuEpDoVC3DOPKyeiCjjwP5Zdc2YsKBY0wAB6cUQoejMGncsaEuUoTrDjTflKIIF/fU5NA9XctVE2yQhxozJdizJESY74ptBY0NVzNFGJsna/YiIfAR48Wmf+nslhkg5npCIcGpk47A3OOzhjxCcZqFgaIG1aNMTih9muAk2BsM//7L97+5A+x59gm+6Zxm3evXixtsRdfIG3nPU7ZunRi4PDZrVOXr81Pjnb3/pxB91sLjB2vRTEUYdaaj4Ib4yEzrEUXfMla1XVmpXikI+0Y08NwDWnRYkgPgM6kWOZdcEi6cvvA1Ip9ggfGEoNyJZF4CIjH4YhqlkvIcDGBVxO1uBb0yVsgFF7n6KHBAlPnM/q6OYsiztjGUn6dxU5PiaALIv5BVlysIKI6aVnYZNsOgLpSnWK8iYz004zpDnmCwMEQiEQwxUCjKpPRohhi5JqKj3dgCtMMKfX6sJDntcSYyw80/AUPF42v8W4GGNLhpBBBvr6nJoGqakEfbBgFWlgV6FCeMvcptKHlsZVmzsBbw+IBHbC+CVZLwVWqDQsUheJjYqUCcVfBnWXrRA/kA24TfFC3o+32urX65cFEbF+reK7Injt2bJAIba5+uclGR16ihrfoOzp36z8l47M3g4eT81c3W174zrTxbmrWM3w97SQjOdgT3IXtEMZARAAIDwy3zRrEP8ABxhaiWjifqAoZ6sptlTYE3/K24vThNlThdp0YDlbL7vBWyuLoPbc7opEIgNBrPjJDm6JJq4t5tMmFWO1runTWZiHbRrctSiduUBMGE1RIiAFSV95IjlZIqsJKTfsGgYseRVaaSmUEVdFqdU+3OIJHA7AghnQ4KYTLlzYIh9ZUT00CXarlZ0AtcQGjk6an0WPJrEk3wyHSpUaXHGMwVhg9xKUDwUr3VzFlKmKfMXfWYHeW/7HMAseP6QRqXVu6wvSRn3ZO8z2jj71/uX55+vlr7wwfeit9qbFLCkbLeeACTJ+uyJZ9eEKvHpjuQwx0jr7Eol5vLZIjEYyVHAfE1mdnzvC7pcSFoBYvWikTTKe1UEuc54bOyGFwAQoADrCN72NaAUY3Fwqyo1cMXTJrogTeb42bSsAD56fNMmP3Pd9yEpTUu8F7jkIEz6lhF7xOrAUNxuhW8BpQgsgCHMWQy+ZKQIdv8FytwczO/wBy9V9LrP/YL7hmsaufVVjf6OjBDouwu/sChnlu5foHIxuzR8NHzHOrW3cR9mi+3IkQhw3Xs49l+L8u3JivJy5Es2R4xMQbWXOBxQqqYgiI+wssMGkFeTd6uiQ9QIbiIbw79whPC7YPgi+NG3DGcYLQqpuhccMzgqGhY+AQOpheDHebrgnfcNSNt92WR7Xg/mh2MqAW+OuY4AKHuGaeqTozoLpjrAUIQg4c2IPWiJVd/N3G1zXGRl76Mae/+sUlxn7+Uoi37ln29Y++nbv21T8Tz3zy+qHh5N+u7JaP2HklIBwU3ljmmYrEgqBco07eIfJD7jQGB9klDIEfmhj8JCWCHxtyHxVIRfB5XYkrlQCcLKQqsxuBqdMhcyavgh6uTvEC6Abk/njwJsk1PiT7JjMxjWXfNAZhg9VqykQAdYiinITYLFP1AwkM7xdEWbqSX/CCRRu4pCm+MRwB554A218e1bL7fSrg1DULofxyI3AyE1ooysurkZ0B5xejAkAAdxHcbgnyIbLNLrjMeJamI/7TTopvq/zRPARakRGnq+MwBfB0nz6euVy9NH3g6juHk8UtBdS52rrbGbZdSHX2Za0wXooNQmINMlQFrlsgTJDHo4iCE9L90hgcROXa7JBWiBdiwPYmpOYcj4ig2y/Ks/njdZo3VqqGTZDyZe9gmgKPnkGiglkPf76uCUA3qhnFo2NsORlliRjGEeBJYloCYjCI6EBV3GkMF5kdaHgSIZBAchOFZTAWwzxwrdOpOQM8qoUOIRpefNEQSUSwVDpeXfFa4tUAhN2QyZEgcDQhMwbIOoAwyD7P8v55MDliG9+GzNI42Sf3qMBbqUR/8Z3XT5z4zauHfwV6oRsjnQMt91h3qy9wNHXuq1xsn7vbaTXmXx8Y2M9vJit9SNv/w4GB9644cLuGlpZsCF3DyMI4RBY2WFbWa+HzcJUa9OeGaC09zV0ZvLBSQbBauugBJwovLIzyw04aQ1JhVi1cgnxSZJrCmBrlD22gtwJGEkId7vDjwiiTKZAimD+EedlE3KAIPr6m/hvDc/RguEDmxdDuX22TwswgJ+ogCsWBXWHVo7PMtfjKySlIGlupqMlAmxh5dzpffxRucjuNAcRgOBCmB3cBPc6jyLP/X0wcVF4LnCzBzydRDXK5ug9LI7l6GqQ9WD0tfOC2U+NksHwKC/5GMIXFPWKnlHsInFyhThFP8ybPTPB6sylAjI7H9ipR2dQYl2bhA/m0vCQiYrnYw4n4GnoEsxYbmbtx6/pfUqk/FT/4JWPPjRmuBCsh7UwRmPz0xo2btHsqbv77xo33R31oyzUTllOom0VuSEbRlpvKnx5E0qK9x+GtmJUwBVdBA2EuyXyBgF84l8BhWAcszyOgRA1A8qw5sr1svk5nDeoJ0pZtTAap+c+dgILTAcKeR9kgE9JiHzQR54kKMVwsUvxui6TkOsV02KW+khWclAqxZ0H2iJd2pwge3wKOknQEovgifLgZRRPMDFcb16YIqKgWte+z+G7QG38efnb/sycu9e3r7++//XF6gY2emoQ7reNq7ra2Nrt/7vU/jo6ke4AeB/w5sCdVy1pbZQcmYy8ydrty6jXz27eXz/26qze4/omZSae7Pfna4/qXdv9z7/XuOgf2pGpBAj3RfyV97MjQG4WDf71ZPzu6rzujQom5j+a6PlMvPtOdRA/a48D9cWBPqhb7wdjcxZXLFy+vXMxN/uQeanV//Ohh9ziwQxzYm6q1Q5vvkXkcOfCo7KmnWo/KSfTW8Zhx4H8AAAD//xU6KjIAAAAGSURBVAMAgcO+b9clbdYAAAAASUVORK5CYII=|เส้นทึบ และระบายด้านบน|เส้นทึบ และระบายด้านล่าง|เส้นประ และระบายด้านบน|เส้นประ และระบายด้านล่าง|ไม่มีการระบาย",
+          "questionText": "",
+          "questionImages": [
+            "data:image/png;base64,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"
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เส้นประ และระบายด้านล่าง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ไม่มีการระบาย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เส้นทึบ และระบายด้านบน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เส้นทึบ และระบายด้านล่าง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เส้นประ และระบายด้านบน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เส้นทึบ และระบายด้านล่าง",
+            "choiceIndex": 3,
+            "choiceText": "เส้นทึบ และระบายด้านล่าง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "จากกราฟ หากระบบอสมการคือ และ พิกัดของจุดตัดที่มุมของบริเวณคำตอบคือข้อใด|data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAAAbCAMAAAC9SNpyAAAAAXNSR0IArs4c6QAAAI1QTFRFAAAAAAAAAAA6AABmADo6ADpmADqQAGaQAGa2OgAAOgA6OjoAOjpmOjqQOma2OpDbZgAAZgA6Zjo6ZmZmZpC2ZrbbZrb/kDoAkDo6kGY6kLbbkNv/tmYAtmY6tpBmtrZmttvbttv/tv//25A625Bm27Zm27aQ29v/2/+22////7Zm/9uQ/9u2//+2///bUETRGQAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAABd0lEQVRIS+1Va1PCMBBMisXGB0UU4iPgI7ZqI/n/P8+7JoW8amFGPjjTfmAgTW5vd28DIeMzKvA/FdCbS7r6+9brxdO+aMXylwEIzcsjm/h+YFdO1YoOFzgSBKTJ7r6cthQrul+SUgCEz6m7Ad/GIJrD5hVRjNLdeVunXtD80SOuebZXTuIBzYsQIwECS62Pivk6gEzZ7CPQVjG3bQGI8jrCSIGQppW5mbx5FSWdxcclLWG2aP7abt3OJ88JjCTIdo7tiUCsJBNBsyUhNbMNqe7Lrj00qnscZeE90lYXzpj2eiJMQoCQpZKcteR0oR0ydL2tEk6XBWnMjOj7pV3wrUuCaD79vImJmJNeTqRhYlwk6xJt8a1Mj7ChfxsNu9PcPvE2JgZrjWeaOCZJ43F8D72NBAXjK4bZgHwVbbwiLj2JF78R8QR/h6pn3iUQRAm9St5dmsfXav8wxlUHVxCgOZjIYLn0Bs3PN+wE/w8eGlxdmOLxOa0CP5oGGy24l5C6AAAAAElFTkSuQmCC,data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAbCAMAAAD7/nnYAAAAAXNSR0IArs4c6QAAAIpQTFRFAAAAAAAAAAA6AABmADo6ADpmADqQAGa2OgAAOgA6OgBmOjoAOjo6OjpmOjqQOmaQOma2OpDbZgAAZjoAZjo6ZpC2ZrbbZrb/kDoAkGY6kLbbkNvbkNv/tmYAtpBmttvbttv/tv+2tv//25A625Bm27Zm27aQ29v/2////7Zm/9uQ/9u2//+2///b2Eim8wAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAABNUlEQVQ4T+1SXVfCMAxtCpPCVMZAKUoFqUPasf//90zXteu+lD1yjnlKe5Kbm3tDyH/clQL5LgaYvo7jfN7sXYOChyPJU9jejpDv2NPBl6vJCXMFsxsBio+Yvlw6xcij/anXkGCdhJDceQPRW98oBSvz/cUo7pYxRNPPF2EeBS8pmkDqNPnuZVpVqdU1neE6Fg0TFKbgfjkJSZe7xZNmVhli8pnadkI0w0zPvd7DDCT1Hkgau35yTXEV0VC3XwNV9+NUo5ync9ILp0D11+OCYsENZKGfkr5zz6fGbd6B3dSFitaBnwoeO+7ayuASK5Ut1Wy+l941o6IXt57RztC0MnBU6R96p50MDXJDEKIGEMb/gsOyctscRRh4lD7+pia3eSjH8Aq/MItaDo4D4cN3Ow7ofqt/ANogFeWv1eBOAAAAAElFTkSuQmCC|(0,6)|(2,4)|(2,4)|(3,3)|(4,2)",
+          "questionText": "จากกราฟ หากระบบอสมการคือ และ พิกัดของจุดตัดที่มุมของบริเวณคำตอบคือข้อใด",
+          "questionImages": [
+            "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAAAbCAMAAAC9SNpyAAAAAXNSR0IArs4c6QAAAI1QTFRFAAAAAAAAAAA6AABmADo6ADpmADqQAGaQAGa2OgAAOgA6OjoAOjpmOjqQOma2OpDbZgAAZgA6Zjo6ZmZmZpC2ZrbbZrb/kDoAkDo6kGY6kLbbkNv/tmYAtmY6tpBmtrZmttvbttv/tv//25A625Bm27Zm27aQ29v/2/+22////7Zm/9uQ/9u2//+2///bUETRGQAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAABd0lEQVRIS+1Va1PCMBBMisXGB0UU4iPgI7ZqI/n/P8+7JoW8amFGPjjTfmAgTW5vd28DIeMzKvA/FdCbS7r6+9brxdO+aMXylwEIzcsjm/h+YFdO1YoOFzgSBKTJ7r6cthQrul+SUgCEz6m7Ad/GIJrD5hVRjNLdeVunXtD80SOuebZXTuIBzYsQIwECS62Pivk6gEzZ7CPQVjG3bQGI8jrCSIGQppW5mbx5FSWdxcclLWG2aP7abt3OJ88JjCTIdo7tiUCsJBNBsyUhNbMNqe7Lrj00qnscZeE90lYXzpj2eiJMQoCQpZKcteR0oR0ydL2tEk6XBWnMjOj7pV3wrUuCaD79vImJmJNeTqRhYlwk6xJt8a1Mj7ChfxsNu9PcPvE2JgZrjWeaOCZJ43F8D72NBAXjK4bZgHwVbbwiLj2JF78R8QR/h6pn3iUQRAm9St5dmsfXav8wxlUHVxCgOZjIYLn0Bs3PN+wE/w8eGlxdmOLxOa0CP5oGGy24l5C6AAAAAElFTkSuQmCC",
+            "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAbCAMAAAD7/nnYAAAAAXNSR0IArs4c6QAAAIpQTFRFAAAAAAAAAAA6AABmADo6ADpmADqQAGa2OgAAOgA6OgBmOjoAOjo6OjpmOjqQOmaQOma2OpDbZgAAZjoAZjo6ZpC2ZrbbZrb/kDoAkGY6kLbbkNvbkNv/tmYAtpBmttvbttv/tv+2tv//25A625Bm27Zm27aQ29v/2////7Zm/9uQ/9u2//+2///b2Eim8wAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAABNUlEQVQ4T+1SXVfCMAxtCpPCVMZAKUoFqUPasf//90zXteu+lD1yjnlKe5Kbm3tDyH/clQL5LgaYvo7jfN7sXYOChyPJU9jejpDv2NPBl6vJCXMFsxsBio+Yvlw6xcij/anXkGCdhJDceQPRW98oBSvz/cUo7pYxRNPPF2EeBS8pmkDqNPnuZVpVqdU1neE6Fg0TFKbgfjkJSZe7xZNmVhli8pnadkI0w0zPvd7DDCT1Hkgau35yTXEV0VC3XwNV9+NUo5ync9ILp0D11+OCYsENZKGfkr5zz6fGbd6B3dSFitaBnwoeO+7ayuASK5Ut1Wy+l941o6IXt57RztC0MnBU6R96p50MDXJDEKIGEMb/gsOyctscRRh4lD7+pia3eSjH8Aq/MItaDo4D4cN3Ow7ofqt/ANogFeWv1eBOAAAAAElFTkSuQmCC"
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "text": "(0,6)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "(3,3)",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "(2,4)",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "(2,4)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "(4,2)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:(2,4)",
+            "choiceIndex": 3,
+            "choiceText": "(2,4)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "เพื่อหาจุดยอดมุมของบริเวณคำตอบสำหรับระบบอสมการ และ จุดตัดของเส้นตรงทั้งสองคือพิกัดใด|data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIgAAAAbCAMAAACQljeNAAAAAXNSR0IArs4c6QAAAJ9QTFRFAAAAAAAAAAA6AABmADo6ADpmADqQAGaQAGa2OgAAOgA6OgBmOjoAOjo6OjpmOjqQOmZmOmaQOma2OpDbZgAAZgA6ZjoAZjo6ZjpmZmZmZpC2ZrbbZrb/kDoAkDo6kGY6kLbbkNv/tmYAtmY6tpBmtrZmttvbttv/tv//25A627Zm27aQ29v/2/+22////7Zm/9uQ/9u2/9vb//+2///bZUZoPQAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAACA0lEQVRIS+1WXVeCQBDdRTMps1TCSrcPsGyjBGP//29rhwHZZRdEjr2xD5zDYebunTszVwnpT69Ar8DJCuxfJpQOVyfnkc6JJLr+xOtUiJiOtmTP6OJUJpjo0XWLxGj5VkaJkA6QiAYROxAT03ETnmAmzzhDO5KIZbvTjxI98e/cgogJ0YEIQsuido0lbCbOkxqRPmwFy4lYIALQhVMqOySfBrZNkQJlQQSTiWuSuLSqa7SkF68GT4NIIbeI/OkWwjkACTY2aqwlgpiSCUxK4moNlC1x5t8WuXQi5RsIMcuIEBCG35pa1xLh2YTJBgEFnJrD4XRu75pOJIfAtC8XAVNv8G7hIUu2LxV3cGdSD7oZ6APfTpECIudfzFxSDLRSlxQsP8i2PHHOA6VMriqfCTk+IyUEwkopMllTz2oodkVi9+AhMB7c5gCiujXyEqU1CoRGRDyvAptDWYmosynY6OfeEASxKz6iElEheCZF4mblhIuDNloPbETkdkFMgnbN6WODoWjOWiqiQciV3ZG9P4C1CQHLZlFWZ80HB++XJtLG63EO/HzYYhXidyN/8xxYX/ClcWZL+hpmXTW3JtCIkKDZYUuBwxtIHM5gzXQIrQn2l3pnLeIFMwQBf6rbtxZ3dggBEnFbQTrgt04R7HJTbnLrtPMHyuFyOvyxOj+RHvE/FPgDlgMzMbZHZ+UAAAAASUVORK5CYII=,data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHQAAAAbCAMAAACa5luaAAAAAXNSR0IArs4c6QAAAIpQTFRFAAAAAAAAAAA6AABmADo6ADqQAGaQAGa2OgAAOgA6OgBmOjo6OjqQOmZmOmaQOpDbZgAAZgA6ZjoAZjpmZmZmZpC2ZrbbZrb/kDoAkDo6kGY6kNv/tmYAtmY6tpBmtrZmttvbttv/tv//25A627aQ27a229v/2/+22////7Zm/9uQ/9u2//+2///b+nMy3wAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAABRUlEQVRIS+2UX1uCUAzGN9Sgf6KUdirQDK1A9v2/Xtt5sg4ekOVDXbELrsZ+e99tB2CIwYHBAY0D26tXTZoqZ/eiSqMMR/1ByySYbjq5ZXIb9QgFoFUULN5Ocqu7DZkvaI6IMfB38tHZKxlOfoAyQgy95P0TdnG/oczjAmTCbqakMROYGjc2uE1wvDhR5wcKafAM+Y2GCVCwK/xtHc0+4WKt4UCr2WitZEI1kymkvrkW9Aul7NZx5zLoQ9RbF1vKyyY1dqaOXw01HKXcvjVNFTLO3Beq2F4u70DpcZna/dAEmcn7/Fio7k5r0CxmreqrzfHeOy7li+QozaRGoTlT6wQfqdYVz7nqsNt876E9d63W1H9F2vfO5WbXspvjqe44ax2TOVuoZmf8HAEWiufyvOotf5G5WEX/LFSe3mDZq4yh2B848AkzvBey1+CgxwAAAABJRU5ErkJggg==|(-2,-3)|(0,6)|(2,3)|(3,2)|(4,0)",
+          "questionText": "เพื่อหาจุดยอดมุมของบริเวณคำตอบสำหรับระบบอสมการ และ จุดตัดของเส้นตรงทั้งสองคือพิกัดใด",
+          "questionImages": [
+            "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIgAAAAbCAMAAACQljeNAAAAAXNSR0IArs4c6QAAAJ9QTFRFAAAAAAAAAAA6AABmADo6ADpmADqQAGaQAGa2OgAAOgA6OgBmOjoAOjo6OjpmOjqQOmZmOmaQOma2OpDbZgAAZgA6ZjoAZjo6ZjpmZmZmZpC2ZrbbZrb/kDoAkDo6kGY6kLbbkNv/tmYAtmY6tpBmtrZmttvbttv/tv//25A627Zm27aQ29v/2/+22////7Zm/9uQ/9u2/9vb//+2///bZUZoPQAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAACA0lEQVRIS+1WXVeCQBDdRTMps1TCSrcPsGyjBGP//29rhwHZZRdEjr2xD5zDYebunTszVwnpT69Ar8DJCuxfJpQOVyfnkc6JJLr+xOtUiJiOtmTP6OJUJpjo0XWLxGj5VkaJkA6QiAYROxAT03ETnmAmzzhDO5KIZbvTjxI98e/cgogJ0YEIQsuido0lbCbOkxqRPmwFy4lYIALQhVMqOySfBrZNkQJlQQSTiWuSuLSqa7SkF68GT4NIIbeI/OkWwjkACTY2aqwlgpiSCUxK4moNlC1x5t8WuXQi5RsIMcuIEBCG35pa1xLh2YTJBgEFnJrD4XRu75pOJIfAtC8XAVNv8G7hIUu2LxV3cGdSD7oZ6APfTpECIudfzFxSDLRSlxQsP8i2PHHOA6VMriqfCTk+IyUEwkopMllTz2oodkVi9+AhMB7c5gCiujXyEqU1CoRGRDyvAptDWYmosynY6OfeEASxKz6iElEheCZF4mblhIuDNloPbETkdkFMgnbN6WODoWjOWiqiQciV3ZG9P4C1CQHLZlFWZ80HB++XJtLG63EO/HzYYhXidyN/8xxYX/ClcWZL+hpmXTW3JtCIkKDZYUuBwxtIHM5gzXQIrQn2l3pnLeIFMwQBf6rbtxZ3dggBEnFbQTrgt04R7HJTbnLrtPMHyuFyOvyxOj+RHvE/FPgDlgMzMbZHZ+UAAAAASUVORK5CYII=",
+            "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHQAAAAbCAMAAACa5luaAAAAAXNSR0IArs4c6QAAAIpQTFRFAAAAAAAAAAA6AABmADo6ADqQAGaQAGa2OgAAOgA6OgBmOjo6OjqQOmZmOmaQOpDbZgAAZgA6ZjoAZjpmZmZmZpC2ZrbbZrb/kDoAkDo6kGY6kNv/tmYAtmY6tpBmtrZmttvbttv/tv//25A627aQ27a229v/2/+22////7Zm/9uQ/9u2//+2///b+nMy3wAAAAF0Uk5TAEDm2GYAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAAZdEVYdFNvZnR3YXJlAE1pY3Jvc29mdCBPZmZpY2V/7TVxAAABRUlEQVRIS+2UX1uCUAzGN9Sgf6KUdirQDK1A9v2/Xtt5sg4ekOVDXbELrsZ+e99tB2CIwYHBAY0D26tXTZoqZ/eiSqMMR/1ByySYbjq5ZXIb9QgFoFUULN5Ocqu7DZkvaI6IMfB38tHZKxlOfoAyQgy95P0TdnG/oczjAmTCbqakMROYGjc2uE1wvDhR5wcKafAM+Y2GCVCwK/xtHc0+4WKt4UCr2WitZEI1kymkvrkW9Aul7NZx5zLoQ9RbF1vKyyY1dqaOXw01HKXcvjVNFTLO3Beq2F4u70DpcZna/dAEmcn7/Fio7k5r0CxmreqrzfHeOy7li+QozaRGoTlT6wQfqdYVz7nqsNt876E9d63W1H9F2vfO5WbXspvjqe44ax2TOVuoZmf8HAEWiufyvOotf5G5WEX/LFSe3mDZq4yh2B848AkzvBey1+CgxwAAAABJRU5ErkJggg=="
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "text": "(0,6)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "(3,2)",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "(2,3)",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "(4,0)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "(-2,-3)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:(2,3)",
+            "choiceIndex": 2,
+            "choiceText": "(2,3)",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}

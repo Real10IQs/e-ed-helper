@@ -1,0 +1,2294 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "6709",
+  "quizId": "947357",
+  "lessonTitle": "แบบทดสอบหลังเรียน",
+  "subjectCode": "1037",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 95,
+      "questions": [
+        {
+          "signature": "please state your _________ (e.g., buddhist, christian).||ethnicity|identity|nationality|religion|status",
+          "questionText": "Please state your _________ (e.g., Buddhist, Christian).",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Nationality",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Religion",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Ethnicity",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Identity",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Status",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:religion",
+            "choiceIndex": 1,
+            "choiceText": "Religion",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'certificate' mean?||ประกาศนียบัตร|ผู้ค้ำประกัน|สถาบัน|เครื่องจักร|ใบอนุญาต",
+          "questionText": "What does 'Certificate' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ประกาศนียบัตร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สถาบัน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ใบอนุญาต",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ผู้ค้ำประกัน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เครื่องจักร",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ใบอนุญาต",
+            "choiceIndex": 2,
+            "choiceText": "ใบอนุญาต",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'expiry' mean?||การผ่าตัด|การหมดอายุ|ถาวร|ปัจจุบัน|ออกให้ (เอกสาร)",
+          "questionText": "What does 'Expiry' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ออกให้ (เอกสาร)",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ปัจจุบัน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ถาวร",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การหมดอายุ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การผ่าตัด",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การหมดอายุ",
+            "choiceIndex": 3,
+            "choiceText": "การหมดอายุ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "which _________ are you applying to join at the university?||education|faculty|institute|management|married",
+          "questionText": "Which _________ are you applying to join at the university?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Institute",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Management",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Education",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Married",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Faculty",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:institute",
+            "choiceIndex": 0,
+            "choiceText": "Institute",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "she submitted her _________ after accepting an offer from another company.||application|certificate|employment|license|resignation",
+          "questionText": "She submitted her _________ after accepting an offer from another company.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "License",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Resignation",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Certificate",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Application",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Employment",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:resignation",
+            "choiceIndex": 1,
+            "choiceText": "Resignation",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "if you are not married or divorced, you are _________.||marital|single|status|temporary|widowed",
+          "questionText": "If you are not Married or Divorced, you are _________.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Temporary",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Status",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Widowed",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Marital",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Single",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:single",
+            "choiceIndex": 4,
+            "choiceText": "Single",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'personal' mean?||สาธารณะ|ส่วนบุคคล|ส่วนรวม|เกี่ยวข้อง|เป็นทางการ",
+          "questionText": "What does 'Personal' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สาธารณะ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เกี่ยวข้อง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ส่วนรวม",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เป็นทางการ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ส่วนบุคคล",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ส่วนบุคคล",
+            "choiceIndex": 4,
+            "choiceText": "ส่วนบุคคล",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'divorced' mean?||หย่าร้าง|เกี่ยวกับเชื้อชาติ|เป็นหม้าย|แต่งงานแล้ว|โสด",
+          "questionText": "What does 'Divorced' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "โสด",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "หย่าร้าง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เกี่ยวกับเชื้อชาติ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เป็นหม้าย",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "แต่งงานแล้ว",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:หย่าร้าง",
+            "choiceIndex": 1,
+            "choiceText": "หย่าร้าง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'identity' mean?||ข้อมูล|ศาสนา|สถานภาพ|สัญชาติ|อัตลักษณ์ / ตัวตน",
+          "questionText": "What does 'Identity' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ศาสนา",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สัญชาติ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "อัตลักษณ์ / ตัวตน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ข้อมูล",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สถานภาพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:อัตลักษณ์ / ตัวตน",
+            "choiceIndex": 2,
+            "choiceText": "อัตลักษณ์ / ตัวตน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'operation' mean?||การจัดการ|การดำเนินงาน|การหมดอายุ|การเจ็บป่วย|ชั่วคราว",
+          "questionText": "What does 'Operation' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การดำเนินงาน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การเจ็บป่วย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การหมดอายุ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ชั่วคราว",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การจัดการ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การดำเนินงาน",
+            "choiceIndex": 0,
+            "choiceText": "การดำเนินงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'guarantor' mean?||บุคคลอ้างอิง|ผู้ค้ำประกัน|ผู้ดูแล / หัวหน้า|ผู้สมัคร|พนักงาน",
+          "questionText": "What does 'Guarantor' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ผู้สมัคร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "พนักงาน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ผู้ดูแล / หัวหน้า",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ผู้ค้ำประกัน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "บุคคลอ้างอิง",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ผู้ค้ำประกัน",
+            "choiceIndex": 3,
+            "choiceText": "ผู้ค้ำประกัน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'background' mean?||ความสัมพันธ์|คุณสมบัติ|ภูมิหลัง / ประวัติ|สถานภาพ|เงินเดือน",
+          "questionText": "What does 'Background' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ภูมิหลัง / ประวัติ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สถานภาพ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เงินเดือน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "คุณสมบัติ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ความสัมพันธ์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ภูมิหลัง / ประวัติ",
+            "choiceIndex": 0,
+            "choiceText": "ภูมิหลัง / ประวัติ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'occupation' mean?||การจ้างงาน|การลาออก|ตำแหน่ง|อาชีพ|เงินเดือน",
+          "questionText": "What does 'Occupation' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การจ้างงาน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "อาชีพ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การลาออก",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ตำแหน่ง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เงินเดือน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:อาชีพ",
+            "choiceIndex": 1,
+            "choiceText": "อาชีพ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'experience' mean?||ความสามารถ|ความเป็นผู้นำ|ทักษะ|ประกาศนียบัตร|ประสบการณ์",
+          "questionText": "What does 'Experience' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ประสบการณ์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ความเป็นผู้นำ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทักษะ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ประกาศนียบัตร",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ความสามารถ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ประสบการณ์",
+            "choiceIndex": 0,
+            "choiceText": "ประสบการณ์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the document shows the _________ date of her passport.||additional|expiry|issued|permanent|present",
+          "questionText": "The document shows the _________ date of her passport.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Issued",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Expiry",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Present",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Additional",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Permanent",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:expiry",
+            "choiceIndex": 1,
+            "choiceText": "Expiry",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'education' mean?||การจ้างงาน|การศึกษา|ความสัมพันธ์|ความสามารถ|ประสบการณ์",
+          "questionText": "What does 'Education' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ความสัมพันธ์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ประสบการณ์",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ความสามารถ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การศึกษา",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การจ้างงาน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การศึกษา",
+            "choiceIndex": 3,
+            "choiceText": "การศึกษา",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "i plan to _________ the seminar on career development next week.||attend|issue|manage|rotate|specify",
+          "questionText": "I plan to _________ the seminar on career development next week.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Manage",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Rotate",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Specify",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Issue",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Attend",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:attend",
+            "choiceIndex": 4,
+            "choiceText": "Attend",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'position' mean?||การจ้างงาน|ตำแหน่ง|สถานที่|อาชีพ|เงินเดือน",
+          "questionText": "What does 'Position' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เงินเดือน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การจ้างงาน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สถานที่",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ตำแหน่ง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "อาชีพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ตำแหน่ง",
+            "choiceIndex": 3,
+            "choiceText": "ตำแหน่ง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'ethnic' mean?||สัญชาติ|เกี่ยวกับทหาร|เกี่ยวกับสมรส|เกี่ยวกับอาชีวะ|เกี่ยวกับเชื้อชาติ",
+          "questionText": "What does 'Ethnic' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เกี่ยวกับสมรส",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เกี่ยวกับเชื้อชาติ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เกี่ยวกับอาชีวะ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เกี่ยวกับทหาร",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สัญชาติ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เกี่ยวกับเชื้อชาติ",
+            "choiceIndex": 1,
+            "choiceText": "เกี่ยวกับเชื้อชาติ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'nationality' mean?||ศาสนา|สถานภาพ|สัญชาติ|อัตลักษณ์ / ตัวตน|เชื้อชาติ",
+          "questionText": "What does 'Nationality' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "อัตลักษณ์ / ตัวตน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สัญชาติ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เชื้อชาติ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ศาสนา",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สถานภาพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สัญชาติ",
+            "choiceIndex": 1,
+            "choiceText": "สัญชาติ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'issued' mean?||ระบุ / ชี้เฉพาะ|สลับ|หมดอายุ|ออกให้ (เอกสาร)|เข้าร่วม",
+          "questionText": "What does 'Issued' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "หมดอายุ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สลับ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ระบุ / ชี้เฉพาะ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เข้าร่วม",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ออกให้ (เอกสาร)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ออกให้ (เอกสาร)",
+            "choiceIndex": 4,
+            "choiceText": "ออกให้ (เอกสาร)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'description' mean?||การจัดการ|การลาออก|คำบรรยายลักษณะงาน|จุดประสงค์|เกี่ยวกับทหาร",
+          "questionText": "What does 'Description' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การลาออก",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การจัดการ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "จุดประสงค์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "คำบรรยายลักษณะงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เกี่ยวกับทหาร",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:คำบรรยายลักษณะงาน",
+            "choiceIndex": 3,
+            "choiceText": "คำบรรยายลักษณะงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'ability' mean?||การจ้างงาน|ความสามารถ|ประกาศนียบัตร|ประสบการณ์|ภูมิหลัง",
+          "questionText": "What does 'Ability' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การจ้างงาน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ประกาศนียบัตร",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ประสบการณ์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ภูมิหลัง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ความสามารถ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ความสามารถ",
+            "choiceIndex": 4,
+            "choiceText": "ความสามารถ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'leadership' mean?||การจัดการ|ความเป็นผู้นำ|คุณสมบัติ|ทักษะ|ประสบการณ์",
+          "questionText": "What does 'Leadership' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ทักษะ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ประสบการณ์",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ความเป็นผู้นำ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การจัดการ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "คุณสมบัติ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ความเป็นผู้นำ",
+            "choiceIndex": 2,
+            "choiceText": "ความเป็นผู้นำ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'information' mean?||ข้อมูล|ความสามารถ|คำบรรยาย|คุณสมบัติ|ประสบการณ์",
+          "questionText": "What does 'Information' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ความสามารถ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "คำบรรยาย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ข้อมูล",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "คุณสมบัติ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ประสบการณ์",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ข้อมูล",
+            "choiceIndex": 2,
+            "choiceText": "ข้อมูล",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'license' mean?||บัตรประชาชน|ประกาศนียบัตร|หนังสือเดินทาง|เอกสารรับรอง|ใบอนุญาต",
+          "questionText": "What does 'License' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ใบอนุญาต",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "หนังสือเดินทาง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "บัตรประชาชน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เอกสารรับรอง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ประกาศนียบัตร",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ใบอนุญาต",
+            "choiceIndex": 0,
+            "choiceText": "ใบอนุญาต",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what is your _________ to the person listed above (e.g., friend, former colleague)?||background|nationality|position|relationship|status",
+          "questionText": "What is your _________ to the person listed above (e.g., friend, former colleague)?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Status",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Relationship",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Position",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Nationality",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Background",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:relationship",
+            "choiceIndex": 1,
+            "choiceText": "Relationship",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "he holds a master's _________ in business administration.||degree|faculty|institute|license|major",
+          "questionText": "He holds a Master's _________ in Business Administration.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Degree",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Institute",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Faculty",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Major",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "License",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:degree",
+            "choiceIndex": 0,
+            "choiceText": "Degree",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'employment' mean?||การจ้างงาน|การลาออก|ตำแหน่ง|อาชีพ|เงินเดือน",
+          "questionText": "What does 'Employment' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ตำแหน่ง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "อาชีพ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การลาออก",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การจ้างงาน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เงินเดือน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การจ้างงาน",
+            "choiceIndex": 3,
+            "choiceText": "การจ้างงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'present' mean?||ชั่วคราว|ถาวร|ปัจจุบัน|อดีต|อนาคต",
+          "questionText": "What does 'Present' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ปัจจุบัน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ถาวร",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ชั่วคราว",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "อดีต",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "อนาคต",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ปัจจุบัน",
+            "choiceIndex": 0,
+            "choiceText": "ปัจจุบัน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "please list your professional _________ when applying for this job.||qualification|reference|requirement|resignation|salary",
+          "questionText": "Please list your professional _________ when applying for this job.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Requirement",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Resignation",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Reference",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Salary",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Qualification",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:qualification",
+            "choiceIndex": 4,
+            "choiceText": "Qualification",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'illness' mean?||การผ่าตัด|การเจ็บป่วย|ความเครียด|ภาวะฉุกเฉิน|อุบัติเหตุ",
+          "questionText": "What does 'illness' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การเจ็บป่วย",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ความเครียด",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "อุบัติเหตุ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การผ่าตัด",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ภาวะฉุกเฉิน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การเจ็บป่วย",
+            "choiceIndex": 0,
+            "choiceText": "การเจ็บป่วย",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'application' mean?||การผ่าตัด|การสมัคร / แบบฟอร์ม|ความเป็นผู้นำ|สาขาวิชาหลัก|อาชีพ",
+          "questionText": "What does 'Application' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "อาชีพ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ความเป็นผู้นำ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สาขาวิชาหลัก",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การสมัคร / แบบฟอร์ม",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การผ่าตัด",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การสมัคร / แบบฟอร์ม",
+            "choiceIndex": 3,
+            "choiceText": "การสมัคร / แบบฟอร์ม",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what is the expected monthly _________ you are seeking?||duration|purpose|qualification|salary|shift",
+          "questionText": "What is the expected monthly _________ you are seeking?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Purpose",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Qualification",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Salary",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Shift",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Duration",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:salary",
+            "choiceIndex": 2,
+            "choiceText": "Salary",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what is the _________ of the meeting scheduled for next week?||employment|information|position|qualification|relationship",
+          "questionText": "What is the _________ of the meeting scheduled for next week?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Relationship",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Employment",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Information",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Qualification",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Position",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:information",
+            "choiceIndex": 2,
+            "choiceText": "Information",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'faculty' mean?||การจัดการ|คณะ (ในมหาวิทยาลัย)|ผู้ดูแล / หัวหน้า|สถาบัน|สาขาวิชาหลัก",
+          "questionText": "What does 'Faculty' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การจัดการ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สาขาวิชาหลัก",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "คณะ (ในมหาวิทยาลัย)",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สถาบัน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ผู้ดูแล / หัวหน้า",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:คณะ (ในมหาวิทยาลัย)",
+            "choiceIndex": 2,
+            "choiceText": "คณะ (ในมหาวิทยาลัย)",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'degree' mean?||การศึกษา|คำบรรยายลักษณะงาน|ปริญญา / ระดับ|เกี่ยวกับการสมรส|เกี่ยวกับเชื้อชาติ",
+          "questionText": "What does 'Degree' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เกี่ยวกับการสมรส",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ปริญญา / ระดับ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การศึกษา",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เกี่ยวกับเชื้อชาติ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "คำบรรยายลักษณะงาน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ปริญญา / ระดับ",
+            "choiceIndex": 1,
+            "choiceText": "ปริญญา / ระดับ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "we are looking for someone with advanced knowledge of graphic design _________.||accounting|machanic|machine|operation|software",
+          "questionText": "We are looking for someone with advanced knowledge of graphic design _________.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Accounting",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Machine",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Operation",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Machanic",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Software",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:software",
+            "choiceIndex": 4,
+            "choiceText": "Software",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'additional' mean?||ฉุกเฉิน|ถาวร|ปัจจุบัน|ร้ายแรง|เพิ่มเติม",
+          "questionText": "What does 'Additional' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ร้ายแรง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เพิ่มเติม",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ฉุกเฉิน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ถาวร",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ปัจจุบัน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เพิ่มเติม",
+            "choiceIndex": 1,
+            "choiceText": "เพิ่มเติม",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'military' mean?||เกี่ยวกับทหาร|เกี่ยวกับพลเรือน|เกี่ยวกับสมรส|เกี่ยวกับอาชีวะ|เกี่ยวกับเชื้อชาติ",
+          "questionText": "What does 'Military' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เกี่ยวกับทหาร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เกี่ยวกับพลเรือน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เกี่ยวกับอาชีวะ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เกี่ยวกับสมรส",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เกี่ยวกับเชื้อชาติ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เกี่ยวกับทหาร",
+            "choiceIndex": 0,
+            "choiceText": "เกี่ยวกับทหาร",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'flexible' mean?||ถาวร|มาตรฐาน|มีประสิทธิภาพ|ยืดหยุ่น|ร้ายแรง",
+          "questionText": "What does 'Flexible' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ยืดหยุ่น",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ถาวร",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "มีประสิทธิภาพ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ร้ายแรง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "มาตรฐาน",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ยืดหยุ่น",
+            "choiceIndex": 0,
+            "choiceText": "ยืดหยุ่น",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "tell us about your educational _________.||background|emergency|identity|illness|occupation",
+          "questionText": "Tell us about your educational _________.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Emergency",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Background",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Illness",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Identity",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Occupation",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:background",
+            "choiceIndex": 1,
+            "choiceText": "Background",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "her husband passed away last year, making her _________.||divorced|married|separated|single|widowed",
+          "questionText": "Her husband passed away last year, making her _________.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Single",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Separated",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Divorced",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Widowed",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Married",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:widowed",
+            "choiceIndex": 3,
+            "choiceText": "Widowed",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'married' mean?||หมั้นหมาย|หย่าร้าง|เป็นหม้าย|แต่งงานแล้ว|โสด",
+          "questionText": "What does 'Married' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "แต่งงานแล้ว",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "หมั้นหมาย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โสด",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เป็นหม้าย",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "หย่าร้าง",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:แต่งงานแล้ว",
+            "choiceIndex": 0,
+            "choiceText": "แต่งงานแล้ว",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "please write your full _________ (last name) clearly.||application|family|name|occupation|operation",
+          "questionText": "Please write your full _________ (Last Name) clearly.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "application",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "name",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "operation",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "family",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "occupation",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:name",
+            "choiceIndex": 1,
+            "choiceText": "name",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'emergency' mean?||การเจ็บป่วย|ฉุกเฉิน|ปัจจุบัน|ส่วนบุคคล|เพิ่มเติม",
+          "questionText": "What does 'Emergency' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ฉุกเฉิน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เพิ่มเติม",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ส่วนบุคคล",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ปัจจุบัน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การเจ็บป่วย",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ฉุกเฉิน",
+            "choiceIndex": 0,
+            "choiceText": "ฉุกเฉิน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "please indicate your current _________ (e.g., student, employed, unemployed).||background|identity|nationality|religion|status",
+          "questionText": "Please indicate your current _________ (e.g., student, employed, unemployed).",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Status",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Religion",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Identity",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Background",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Nationality",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:status",
+            "choiceIndex": 0,
+            "choiceText": "Status",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "the job _________ requires working on weekends.||description|purpose|qualification|requirement|salary",
+          "questionText": "The job _________ requires working on weekends.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Purpose",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Qualification",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Description",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Salary",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Requirement",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:requirement",
+            "choiceIndex": 4,
+            "choiceText": "Requirement",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'attend' mean?||ระบุ / ชี้เฉพาะ|สลับ / หมุนเวียน|หมดอายุ|ออกให้ (เอกสาร)|เข้าเรียน / เข้าร่วม",
+          "questionText": "What does 'Attend' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เข้าเรียน / เข้าร่วม",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สลับ / หมุนเวียน",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ระบุ / ชี้เฉพาะ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ออกให้ (เอกสาร)",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "หมดอายุ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เข้าเรียน / เข้าร่วม",
+            "choiceIndex": 0,
+            "choiceText": "เข้าเรียน / เข้าร่วม",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'permanent' mean?||ฉุกเฉิน|ชั่วคราว|ถาวร|ปัจจุบัน|ยืดหยุ่น",
+          "questionText": "What does 'Permanent' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ชั่วคราว",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ถาวร",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ฉุกเฉิน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ปัจจุบัน",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ยืดหยุ่น",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ถาวร",
+            "choiceIndex": 1,
+            "choiceText": "ถาวร",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'institute' mean?||การจัดการ|คณะ (ในมหาวิทยาลัย)|มหาวิทยาลัย|สถาบัน|สาขาวิชาหลัก",
+          "questionText": "What does 'Institute' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "สาขาวิชาหลัก",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "มหาวิทยาลัย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สถาบัน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การจัดการ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "คณะ (ในมหาวิทยาลัย)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สถาบัน",
+            "choiceIndex": 2,
+            "choiceText": "สถาบัน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'marital' mean?||ส่วนบุคคล|เกี่ยวกับการสมรส|เกี่ยวกับทหาร|เกี่ยวกับอาชีวะ|เกี่ยวกับเชื้อชาติ",
+          "questionText": "What does 'Marital' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เกี่ยวกับทหาร",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ส่วนบุคคล",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "เกี่ยวกับเชื้อชาติ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เกี่ยวกับการสมรส",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เกี่ยวกับอาชีวะ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เกี่ยวกับการสมรส",
+            "choiceIndex": 3,
+            "choiceText": "เกี่ยวกับการสมรส",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what is your _________ status with the previous employer?||employment|information|marital|status|temporary",
+          "questionText": "What is your _________ status with the previous employer?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Marital",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Status",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Information",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Temporary",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Employment",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:employment",
+            "choiceIndex": 4,
+            "choiceText": "Employment",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'major' mean?||การศึกษา|คณะ (ในมหาวิทยาลัย)|ปริญญา / ระดับ|สาขาวิชาหลัก|อาชีพ",
+          "questionText": "What does 'Major' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "อาชีพ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ปริญญา / ระดับ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "สาขาวิชาหลัก",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การศึกษา",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "คณะ (ในมหาวิทยาลัย)",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:สาขาวิชาหลัก",
+            "choiceIndex": 2,
+            "choiceText": "สาขาวิชาหลัก",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'efficient' mean?||ถาวร|มาตรฐาน|มีประสิทธิภาพ|ยืดหยุ่น|ร้ายแรง",
+          "questionText": "What does 'Efficient' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "มีประสิทธิภาพ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ถาวร",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "มาตรฐาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ร้ายแรง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ยืดหยุ่น",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:มีประสิทธิภาพ",
+            "choiceIndex": 0,
+            "choiceText": "มีประสิทธิภาพ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "complete the job _________ before the deadline.||advertisement|reference|requirement|specify|sperated",
+          "questionText": "Complete the job _________ before the deadline.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Specify",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Reference",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Advertisement",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Sperated",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Requirement",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:requirement",
+            "choiceIndex": 4,
+            "choiceText": "Requirement",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'purpose' mean?||ความสัมพันธ์|ความสามารถ|คำบรรยาย|คุณสมบัติ|จุดประสงค์",
+          "questionText": "What does 'Purpose' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ความสัมพันธ์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "คุณสมบัติ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "จุดประสงค์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ความสามารถ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "คำบรรยาย",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:จุดประสงค์",
+            "choiceIndex": 2,
+            "choiceText": "จุดประสงค์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'management' mean?||การควบคุม|การจัดการ|การดำเนินงาน|การผ่าตัด|ความเป็นผู้นำ",
+          "questionText": "What does 'Management' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การดำเนินงาน",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การผ่าตัด",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การควบคุม",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ความเป็นผู้นำ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การจัดการ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การจัดการ",
+            "choiceIndex": 4,
+            "choiceText": "การจัดการ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "she received a _________ in engineering from the technical institute.||certificate|guarantor|license|reference|relation",
+          "questionText": "She received a _________ in engineering from the technical institute.",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Certificate",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Guarantor",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Relation",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Reference",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "License",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:certificate",
+            "choiceIndex": 0,
+            "choiceText": "Certificate",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "what does 'machine' mean?||ซอฟต์แวร์|ระบบปฏิบัติการ|อุปกรณ์|เครื่องจักร|เครื่องมือ",
+          "questionText": "What does 'Machine' mean?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ซอฟต์แวร์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "ระบบปฏิบัติการ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "อุปกรณ์",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เครื่องมือ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "เครื่องจักร",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เครื่องจักร",
+            "choiceIndex": 4,
+            "choiceText": "เครื่องจักร",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}

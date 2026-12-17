@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "6314",
+  "quizId": "866913",
+  "lessonTitle": "หน่วยที่ 4 การวัดการกระจาย (สัปดาห์ที่ 5-6) - posttestการวัดการกระจายสัมบูรณ์และการวัดการกระจายสัมพัทธ์",
+  "subjectCode": "1014",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 70,
+      "questions": [
+        {
+          "signature": "แผนกขายบันทึกยอดขายสินค้า (ชิ้น) ใน 6 วัน ได้ดังนี้: 45, 52, 38, 60, 55, 72 พิสัยของยอดขายสินค้าคือข้อใด?||24|30|34|38|72",
+          "questionText": "แผนกขายบันทึกยอดขายสินค้า (ชิ้น) ใน 6 วัน ได้ดังนี้: 45, 52, 38, 60, 55, 72 พิสัยของยอดขายสินค้าคือข้อใด?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "30",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "72",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "34",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "24",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "38",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:34",
+            "choiceIndex": 2,
+            "choiceText": "34",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "หากข้อมูลชุดหนึ่งคือ 10, 10, 10, 10, 10 ข้อใดสรุปเกี่ยวกับพิสัยของข้อมูลชุดนี้ได้อย่างถูกต้อง?||พิสัยมีค่าติดลบ|พิสัยมีค่าเท่ากับ 0|พิสัยมีค่าเท่ากับ 1|พิสัยมีค่าเท่ากับ 10|พิสัยหาค่าไม่ได้",
+          "questionText": "หากข้อมูลชุดหนึ่งคือ 10, 10, 10, 10, 10 ข้อใดสรุปเกี่ยวกับพิสัยของข้อมูลชุดนี้ได้อย่างถูกต้อง?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "พิสัยมีค่าเท่ากับ 0",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "พิสัยมีค่าติดลบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "พิสัยมีค่าเท่ากับ 10",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "พิสัยมีค่าเท่ากับ 1",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "พิสัยหาค่าไม่ได้",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:พิสัยมีค่าเท่ากับ 0",
+            "choiceIndex": 0,
+            "choiceText": "พิสัยมีค่าเท่ากับ 0",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "สัญลักษณ์ทางสถิติในข้อใด ใช้แทน \"ส่วนเบี่ยงเบนมาตรฐานของประชากร\" และ \"ส่วนเบี่ยงเบนมาตรฐานของกลุ่มตัวอย่าง\" ตามลำดับ?||https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-1.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-2.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-3.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-4.jpg|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c.jpg",
+          "questionText": "สัญลักษณ์ทางสถิติในข้อใด ใช้แทน \"ส่วนเบี่ยงเบนมาตรฐานของประชากร\" และ \"ส่วนเบี่ยงเบนมาตรฐานของกลุ่มตัวอย่าง\" ตามลำดับ?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c.jpg"
+              ]
+            },
+            {
+              "index": 1,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-3.jpg"
+              ]
+            },
+            {
+              "index": 2,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-2.jpg"
+              ]
+            },
+            {
+              "index": 3,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-4.jpg"
+              ]
+            },
+            {
+              "index": 4,
+              "text": "",
+              "images": [
+                "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-1.jpg"
+              ]
+            }
+          ],
+          "answer": {
+            "choiceKey": "img:https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-4.jpg",
+            "choiceIndex": 3,
+            "choiceText": "",
+            "choiceImages": [
+              "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1/4909/fd4c8e59b8a7add298869bd9fef2417c-4.jpg"
+            ]
+          }
+        },
+        {
+          "signature": "กำหนดข้อมูลกลุ่มตัวอย่าง: 3, 5, 7, 9, 11 ส่วนเบี่ยงเบนมาตรฐานของข้อมูลชุดนี้มีค่าประมาณเท่าใด?||10.00|2.50|2.83|3.16|8.00",
+          "questionText": "กำหนดข้อมูลกลุ่มตัวอย่าง: 3, 5, 7, 9, 11 ส่วนเบี่ยงเบนมาตรฐานของข้อมูลชุดนี้มีค่าประมาณเท่าใด?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "2.83",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "10.00",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "2.50",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "3.16",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "8.00",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:2.83",
+            "choiceIndex": 0,
+            "choiceText": "2.83",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "บริษัทแห่งหนึ่งปรับขึ้นเงินเดือนให้พนักงานทุกคน คนละ 1,500 บาท ข้อใดกล่าวถูกต้องเกี่ยวกับการกระจายของเงินเดือนพนักงาน?||ความแปรปรวนของเงินเดือนเพิ่มขึ้น 2,250,000|พิสัยของเงินเดือนเพิ่มขึ้น 1,500 บาท|ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนมีค่าเท่าเดิม|ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนลดลง 1,500 บาท|ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนเพิ่มขึ้น 1,500 บาท",
+          "questionText": "บริษัทแห่งหนึ่งปรับขึ้นเงินเดือนให้พนักงานทุกคน คนละ 1,500 บาท ข้อใดกล่าวถูกต้องเกี่ยวกับการกระจายของเงินเดือนพนักงาน?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนลดลง 1,500 บาท",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "พิสัยของเงินเดือนเพิ่มขึ้น 1,500 บาท",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ความแปรปรวนของเงินเดือนเพิ่มขึ้น 2,250,000",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนเพิ่มขึ้น 1,500 บาท",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนมีค่าเท่าเดิม",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนมีค่าเท่าเดิม",
+            "choiceIndex": 4,
+            "choiceText": "ส่วนเบี่ยงเบนมาตรฐานของเงินเดือนมีค่าเท่าเดิม",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ร้านกาแฟเก็บข้อมูลจำนวนแก้วที่ขายได้ต่อใบเสร็จของลูกค้ากลุ่มตัวอย่าง 50 คน พบว่าค่าเฉลี่ยคือ 3 แก้ว และความแปรปรวน เท่ากับ 2.25 ส่วนเบี่ยงเบนมาตรฐานคือข้อใด?|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1//fd4c8e59b8a7add298869bd9fef2417c-6.jpg|1.125 แก้ว|1.25 แก้ว|1.50 แก้ว|2.25 แก้ว|5.06 แก้ว",
+          "questionText": "ร้านกาแฟเก็บข้อมูลจำนวนแก้วที่ขายได้ต่อใบเสร็จของลูกค้ากลุ่มตัวอย่าง 50 คน พบว่าค่าเฉลี่ยคือ 3 แก้ว และความแปรปรวน เท่ากับ 2.25 ส่วนเบี่ยงเบนมาตรฐานคือข้อใด?",
+          "questionImages": [
+            "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1//fd4c8e59b8a7add298869bd9fef2417c-6.jpg"
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "text": "5.06 แก้ว",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "1.50 แก้ว",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "1.125 แก้ว",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "2.25 แก้ว",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "1.25 แก้ว",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:1.50 แก้ว",
+            "choiceIndex": 1,
+            "choiceText": "1.50 แก้ว",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ตารางแสดงอายุของลูกค้า จำนวน 100 คน มีค่าเฉลี่ยเลขคณิต 30 ปี และค่า (สมมติเป็นประชากร) ส่วนเบี่ยงเบนมาตรฐานของอายุลูกค้าคือข้อใด?|https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1//fd4c8e59b8a7add298869bd9fef2417c-7.jpg|36 ปี|360 ปี|6 ปี|60 ปี|600 ปี",
+          "questionText": "ตารางแสดงอายุของลูกค้า จำนวน 100 คน มีค่าเฉลี่ยเลขคณิต 30 ปี และค่า (สมมติเป็นประชากร) ส่วนเบี่ยงเบนมาตรฐานของอายุลูกค้าคือข้อใด?",
+          "questionImages": [
+            "https://e-sis.e-tech.ac.th/etech/Moduls/Academics/SubjectModules/course_file/2567_1//fd4c8e59b8a7add298869bd9fef2417c-7.jpg"
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "text": "6 ปี",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "60 ปี",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "36 ปี",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "360 ปี",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "600 ปี",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:6 ปี",
+            "choiceIndex": 0,
+            "choiceText": "6 ปี",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ราคาหุ้นของบริษัท a ในสัปดาห์ที่ผ่านมา มีราคาสูงสุดที่ 45 บาท และต่ำสุดที่ 35 บาท สัมประสิทธิ์พิสัยของราคาหุ้นบริษัท a คือเท่าใด?||0.125|0.222|0.285|1.285|8.000",
+          "questionText": "ราคาหุ้นของบริษัท A ในสัปดาห์ที่ผ่านมา มีราคาสูงสุดที่ 45 บาท และต่ำสุดที่ 35 บาท สัมประสิทธิ์พิสัยของราคาหุ้นบริษัท A คือเท่าใด?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "0.125",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "8.000",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "0.285",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "0.222",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "1.285",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:0.285",
+            "choiceIndex": 2,
+            "choiceText": "0.285",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "หลอดไฟยี่ห้อ a มีอายุการใช้งานเฉลี่ย 1,200 ชั่วโมง ส่วนเบี่ยงเบนมาตรฐาน 120 ชั่วโมง สัมประสิทธิ์การแปรผันของอายุการใช้งานหลอดไฟยี่ห้อ a คือร้อยละเท่าใด?||1 %|10 %|100 %|12 %|5 %",
+          "questionText": "หลอดไฟยี่ห้อ A มีอายุการใช้งานเฉลี่ย 1,200 ชั่วโมง ส่วนเบี่ยงเบนมาตรฐาน 120 ชั่วโมง สัมประสิทธิ์การแปรผันของอายุการใช้งานหลอดไฟยี่ห้อ A คือร้อยละเท่าใด?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "100 %",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "1 %",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "5 %",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "12 %",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "10 %",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:10 %",
+            "choiceIndex": 4,
+            "choiceText": "10 %",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ถ้ารายได้ของประชากรในเมืองหนึ่งมีค่าเฉลี่ย 25,000 บาท และมีสัมประสิทธิ์การแปรผัน 12% ส่วนเบี่ยงเบนมาตรฐานของรายได้คือเท่าใด?||12,000 บาท|2,500 บาท|20,833 บาท|3,000 บาท|3,500 บาท",
+          "questionText": "ถ้ารายได้ของประชากรในเมืองหนึ่งมีค่าเฉลี่ย 25,000 บาท และมีสัมประสิทธิ์การแปรผัน 12% ส่วนเบี่ยงเบนมาตรฐานของรายได้คือเท่าใด?",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "3,500 บาท",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "3,000 บาท",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "12,000 บาท",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "20,833 บาท",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "2,500 บาท",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:3,000 บาท",
+            "choiceIndex": 1,
+            "choiceText": "3,000 บาท",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}

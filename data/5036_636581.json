@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "subjectId": "5036",
+  "quizId": "636581",
+  "lessonTitle": "แบบทดสอบหลังเรียน",
+  "subjectCode": "NT29",
+  "passedAnswerSets": [
+    {
+      "scorePercent": 100,
+      "questions": [
+        {
+          "signature": "ข้อใดคือจุดเริ่มต้นของการทำโครงงาน it ที่ถูกต้อง||การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี|การทดสอบระบบ|การออกแบบหน้าจอ|การเขียนโปรแกรมทันที|การเลือกสีของระบบ",
+          "questionText": "ข้อใดคือจุดเริ่มต้นของการทำโครงงาน IT ที่ถูกต้อง",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การเขียนโปรแกรมทันที",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การทดสอบระบบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การเลือกสีของระบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การออกแบบหน้าจอ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+            "choiceIndex": 1,
+            "choiceText": "การค้นหาปัญหาที่สามารถแก้ด้วยเทคโนโลยี",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ขั้นตอนแรกของ design thinking คือข้อใด||define|empathize|ideate|prototype|test",
+          "questionText": "ขั้นตอนแรกของ Design Thinking คือข้อใด",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Prototype",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Ideate",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Test",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Empathize",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Define",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:empathize",
+            "choiceIndex": 3,
+            "choiceText": "Empathize",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "empathize มีจุดประสงค์หลักเพื่ออะไร||ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบโลโก้|เขียนโค้ดโปรแกรม|เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+          "questionText": "Empathize มีจุดประสงค์หลักเพื่ออะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เขียนโค้ดโปรแกรม",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทดสอบระบบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ออกแบบโลโก้",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "สร้างฐานข้อมูล",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+            "choiceIndex": 1,
+            "choiceText": "เข้าใจผู้ใช้งานและปัญหาที่แท้จริง",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ข้อใดคือรูปแบบของ user story ที่ถูกต้อง||ผู้ใช้ต้องพอใจ|ระบบต้องทำงานเร็ว|แอปต้องใช้ง่าย|โปรแกรมต้องสวย|ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+          "questionText": "ข้อใดคือรูปแบบของ User Story ที่ถูกต้อง",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ผู้ใช้ต้องพอใจ",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "โปรแกรมต้องสวย",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "แอปต้องใช้ง่าย",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "ระบบต้องทำงานเร็ว",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+            "choiceIndex": 4,
+            "choiceText": "ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ต้องการ] เพื่อ [ผลลัพธ์]",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "hmw statement ใช้สำหรับอะไร||ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it|ทดสอบระบบ|สร้างฐานข้อมูล|ออกแบบสี|เขียนโค้ด",
+          "questionText": "HMW Statement ใช้สำหรับอะไร",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "ออกแบบสี",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "เขียนโค้ด",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ทดสอบระบบ",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "สร้างฐานข้อมูล",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย IT",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย it",
+            "choiceIndex": 4,
+            "choiceText": "ตั้งคำถามเพื่อหาแนวทางแก้ปัญหาด้วย IT",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ข้อใดคือเครื่องมือที่ใช้ในขั้น empathize||การทำ animation|การสร้างแอป|การสัมภาษณ์และแบบสอบถาม|การออกแบบโลโก้|การเขียนโค้ด",
+          "questionText": "ข้อใดคือเครื่องมือที่ใช้ในขั้น Empathize",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "การออกแบบโลโก้",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "การทำ Animation",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "การสัมภาษณ์และแบบสอบถาม",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "การสร้างแอป",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "การเขียนโค้ด",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:การสัมภาษณ์และแบบสอบถาม",
+            "choiceIndex": 2,
+            "choiceText": "การสัมภาษณ์และแบบสอบถาม",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "moscow ใช้ในขั้นตอนไหน||define เพื่อเขียนปัญหา|empathize เพื่อสัมภาษณ์|ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์|prototype เพื่อสร้างระบบ|test เพื่อทดสอบระบบ",
+          "questionText": "MoSCoW ใช้ในขั้นตอนไหน",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Empathize เพื่อสัมภาษณ์",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Define เพื่อเขียนปัญหา",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Test เพื่อทดสอบระบบ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Prototype เพื่อสร้างระบบ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+            "choiceIndex": 0,
+            "choiceText": "Ideate เพื่อจัดลำดับความสำคัญของฟีเจอร์",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ข้อใดคือประเภทของโครงงาน it||หนังสือ นิตยสาร และโปสเตอร์|ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ|เกม ภาพยนตร์ และเพลง|เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ|โลโก้ แบนเนอร์ และอินโฟกราฟิก",
+          "questionText": "ข้อใดคือประเภทของโครงงาน IT",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "เกม ภาพยนตร์ และเพลง",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "หนังสือ นิตยสาร และโปสเตอร์",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "โลโก้ แบนเนอร์ และอินโฟกราฟิก",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "ฮาร์ดแวร์ คอมพิวเตอร์ และจอภาพ",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+            "choiceIndex": 3,
+            "choiceText": "เว็บแอปพลิเคชัน แอปพลิเคชัน และระบบสารสนเทศ",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "ข้อใดคือองค์ประกอบของ it proposal||ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน|รูปภาพตกแต่ง|สีของระบบ|อธิปรายผล|โลโก้บริษัท",
+          "questionText": "ข้อใดคือองค์ประกอบของ IT Proposal",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "อธิปรายผล",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "สีของระบบ",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "รูปภาพตกแต่ง",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "โลโก้บริษัท",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+            "choiceIndex": 2,
+            "choiceText": "ชื่อโครงงาน วัตถุประสงค์ เทคโนโลยี และแผนงาน",
+            "choiceImages": []
+          }
+        },
+        {
+          "signature": "wireframe และ mockup ถูกสร้างในขั้นตอนไหน||define|deploy|empathize|prototype|test",
+          "questionText": "Wireframe และ Mockup ถูกสร้างในขั้นตอนไหน",
+          "questionImages": [],
+          "choices": [
+            {
+              "index": 0,
+              "text": "Prototype",
+              "images": []
+            },
+            {
+              "index": 1,
+              "text": "Deploy",
+              "images": []
+            },
+            {
+              "index": 2,
+              "text": "Test",
+              "images": []
+            },
+            {
+              "index": 3,
+              "text": "Define",
+              "images": []
+            },
+            {
+              "index": 4,
+              "text": "Empathize",
+              "images": []
+            }
+          ],
+          "answer": {
+            "choiceKey": "txt:prototype",
+            "choiceIndex": 0,
+            "choiceText": "Prototype",
+            "choiceImages": []
+          }
+        }
+      ]
+    }
+  ]
+}
